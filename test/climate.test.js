@@ -46,3 +46,42 @@ test('climate stats: the 30-year window, departures, extremes and axis ticks are
   assert.deepEqual(niceTicks(1100),[0,250,500,750,1000,1250])
   assert.ok(niceTicks(3609)[niceTicks(3609).length-1]>=3609)
 })
+
+test('climate stats: agreement between two sources',async()=>{
+  const { agreement, pearson }=await import('../src/climate-stats.js')
+  const ref=new Map(),same=new Map(),wet=new Map(),noise=new Map()
+  for(let y=1981;y<=2010;y++){const v=800+((y*37)%300);ref.set(y,v);same.set(y,v);wet.set(y,v+100);noise.set(y,800+((y*91)%300))}
+  const exact=agreement(ref,same);assert.equal(exact.n,30);assert.ok(Math.abs(exact.r-1)<1e-9);assert.equal(exact.bias,0);assert.equal(exact.rmse,0)
+  const w=agreement(ref,wet);assert.ok(Math.abs(w.r-1)<1e-9,'a constant offset keeps r at 1');assert.equal(Math.round(w.bias),100);assert.ok(w.biasPct>0)
+  assert.ok(agreement(ref,noise).r<0.9)
+  assert.equal(agreement(ref,new Map([[1990,1]])),null,'fewer than five shared years gives no statistic')
+  assert.equal(agreement(ref,same,1990,1999).n,10,'a window limits the years compared')
+  assert.ok(Math.abs(pearson([1,2,3],[3,2,1])+1)<1e-9)
+})
+
+test('rainfall sources: GPCC and CRU district series are complete, credited and licensed',async()=>{
+  const sources=JSON.parse(await readFile(new URL('../public/data/climate/karnataka-rainfall-sources.json',import.meta.url),'utf8'))
+  assert.deepEqual(Object.keys(sources.meta.sources).sort(),['cru','gpcc'])
+  assert.match(sources.meta.sources.gpcc.citation,/10\.5676\/DWD_GPCC\/MONTHLY_V2025_050/);assert.match(sources.meta.sources.cru.citation,/10\.1038\/s41597-020-0453-3/)
+  assert.match(sources.meta.sources.cru.licence,/ODbL/);assert.ok(sources.meta.sources.gpcc.licence)
+  assert.equal(sources.districts.length,31);assert.deepEqual(sources.districts.map(d=>d.name).sort(),[...districts].sort())
+  assert.equal(sources.meta.sources.gpcc.from,1891);assert.ok(sources.meta.sources.gpcc.to>=2024);assert.equal(sources.meta.sources.cru.from,1901)
+  for(const d of sources.districts)for(const key of ['gpcc','cru']){
+    const rows=d[key].rows,first=sources.meta.sources[key].from
+    assert.ok(d[key].cells.used>=1,`${d.name} ${key} uses at least one cell`)
+    rows.forEach(([y,pre,sw,ne,win,g],i)=>{
+      assert.equal(y,first+i,`${d.name} ${key} has a gap at ${y}`)
+      const total=pre+sw+ne+win
+      assert.ok(total>150&&total<9000,`${d.name} ${key} ${y}: ${total} mm`)
+      assert.ok(sw>=0&&ne>=0&&pre>=0&&win>=0)
+      if(key==='gpcc')assert.ok(g==null||g>=0)
+    })
+  }
+  // Both gauge-based grids see the coast as far wetter than the dry interior, and they broadly agree with NASA POWER.
+  const mean=rows=>rows.filter(r=>r[0]>=1991&&r[0]<=2020).reduce((s,r)=>s+r[1]+r[2]+r[3]+r[4],0)/30
+  const find=n=>sources.districts.find(d=>d.name===n)
+  for(const key of ['gpcc','cru']){assert.ok(mean(find('Dakshina Kannada')[key].rows)>2500);assert.ok(mean(find('Dakshina Kannada')[key].rows)>mean(find('Ballari')[key].rows)*4)}
+  // GPCC has more gauges per cell in the middle of the twentieth century than recently: the page tells readers so.
+  const g=y=>find('Uttara Kannada').gpcc.rows.find(r=>r[0]===y)[5]
+  assert.ok(g(1960)>g(2015))
+})

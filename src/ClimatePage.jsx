@@ -3,7 +3,7 @@ import { GeoJSON, MapContainer, TileLayer } from 'react-leaflet'
 import 'leaflet/dist/leaflet.css'
 import { loadDistricts } from './DynastyAreasLayer'
 import MapAutoSize from './MapAutoSize'
-import { lastYears, niceTicks, trendSummary } from './climate-stats'
+import { agreement, lastYears, niceTicks, trendSummary } from './climate-stats'
 import './climate.css'
 
 const BASE=import.meta.env.BASE_URL
@@ -19,6 +19,12 @@ const copy={
     trendTitle:'ಕಳೆದ ೩೦ ವರ್ಷಗಳ ಮಳೆ',trendIntro:'ಪ್ರತಿ ವರ್ಷದ ಮಳೆ, ಆ ೩೦ ವರ್ಷಗಳ ಸರಾಸರಿಗಿಂತ ಎಷ್ಟು ಹೆಚ್ಚು ಅಥವಾ ಕಡಿಮೆ ಎಂದು ಮೂರು ನೋಟಗಳಲ್ಲಿ. ಮೇಲಿನ ಜಿಲ್ಲೆ ಆಯ್ಕೆಗೆ ಇದೂ ಬದಲಾಗುತ್ತದೆ.',
     avg30:'೩೦ ವರ್ಷಗಳ ಸರಾಸರಿ',wettest:'ಅತ್ಯಧಿಕ ಮಳೆಯ ವರ್ಷ',driest:'ಅತ್ಯಲ್ಪ ಮಳೆಯ ವರ್ಷ',variation:'ವರ್ಷದಿಂದ ವರ್ಷಕ್ಕೆ ಏರಿಳಿತ',yearsOf:'ವರ್ಷಗಳಲ್ಲಿ',cYearly:'ವರ್ಷದ ಮಳೆ (ಮಿ.ಮೀ.)',cDeparture:'೩೦ ವರ್ಷಗಳ ಸರಾಸರಿಯಿಂದ ವ್ಯತ್ಯಾಸ (%)',cSeasons:'ಋತುವಾರು ಮಳೆ (ಮಿ.ಮೀ.)',avgLine:'ಸರಾಸರಿ',
     trendNote:'ಈ ವಿಭಾಗ ಪ್ರತಿ ವರ್ಷವನ್ನು ಈ ೩೦ ವರ್ಷಗಳ ಸ್ವಂತ ಸರಾಸರಿಗೆ ಹೋಲಿಸುತ್ತದೆ; ಮೇಲಿನ ನಕ್ಷೆ ೧೯೯೧–೨೦೨೦ರ ಸಾಮಾನ್ಯವನ್ನು ಬಳಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಸಂಖ್ಯೆಗಳು ಸ್ವಲ್ಪ ಬೇರೆ. ೩೦ ವರ್ಷಗಳು ಹವಾಮಾನ ಬದಲಾವಣೆಯ ಪ್ರವೃತ್ತಿ ಹೇಳಲು ಸಾಲದು.',
+    srcLabel:'ಮಳೆಯ ಆಕರ',srcNames:{gpcc:'ಜಿಪಿಸಿಸಿ: ಮಳೆ ಮಾಪಕ ವಿಶ್ಲೇಷಣೆ (೧೮೯೧ರಿಂದ)',cru:'ಸಿಆರ್‌ಯು ಟಿಎಸ್: ಮಳೆ ಮಾಪಕ ಜಾಲ (೧೯೦೧ರಿಂದ)',nasa:'ನಾಸಾ ಪವರ್: ಮಾದರಿ (೧೯೮೧ರಿಂದ)'},srcShort:{gpcc:'ಜಿಪಿಸಿಸಿ',cru:'ಸಿಆರ್‌ಯು ಟಿಎಸ್',nasa:'ನಾಸಾ ಪವರ್'},
+    noTemp:'ತಾಪಮಾನ ನಾಸಾ ಪವರ್‌ನಲ್ಲಿ ೧೯೮೧ರಿಂದ ಮಾತ್ರ ಇದೆ.',
+    cmpTitle:'ಆಕರಗಳ ಹೋಲಿಕೆ',cmpIntro:'ಮೂರು ಬೇರೆ ಆಕರಗಳು ಒಂದೇ ಜಿಲ್ಲೆಯ ಮಳೆಯನ್ನು ಹೇಗೆ ಹೇಳುತ್ತವೆ. ಮೇಲಿನ ಜಿಲ್ಲೆ ಆಯ್ಕೆಗೆ ಬದಲಾಗುತ್ತದೆ.',cmpLine:'ವರ್ಷದ ಮಳೆ (ಮಿ.ಮೀ.), ಮೂರು ಆಕರಗಳು',cmpGauge:'ಜಿಪಿಸಿಸಿ: ಪ್ರತಿ ಜಾಲಕೋಶದ ಸರಾಸರಿ ಮಳೆ ಮಾಪಕಗಳು',
+    th:{src:'ಆಕರ',span:'ಅವಧಿ',normal:'೧೯೯೧–೨೦೨೦ ಸರಾಸರಿ',r:'ಜಿಪಿಸಿಸಿಯೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆ (r)',bias:'ಜಿಪಿಸಿಸಿಗಿಂತ ವ್ಯತ್ಯಾಸ',years:'ಹೋಲಿಸಿದ ವರ್ಷ'},
+    cmpNote:'r = ವರ್ಷದಿಂದ ವರ್ಷಕ್ಕೆ ಏರಿಳಿತ ಎಷ್ಟು ಒಂದೇ ರೀತಿ ಇದೆ (೧ = ಪೂರ್ತಿ ಒಂದೇ). ವ್ಯತ್ಯಾಸ = ಆ ಆಕರದ ಸರಾಸರಿ ಮೈನಸ್ ಜಿಪಿಸಿಸಿಯ ಸರಾಸರಿ, ಎರಡೂ ಇರುವ ವರ್ಷಗಳಲ್ಲಿ. ಜಿಪಿಸಿಸಿ ಇಲ್ಲಿ ಹೋಲಿಕೆಯ ಮೂಲ, ಅದು “ಸರಿ” ಎಂದು ಅರ್ಥವಲ್ಲ. ಮಳೆ ಮಾಪಕಗಳು ಕಡಿಮೆ ಇರುವ ಹಳೆಯ ವರ್ಷಗಳು ಹೆಚ್ಚು ಅನಿಶ್ಚಿತ.',
+    caveatGauge:'ಜಿಪಿಸಿಸಿ ಮತ್ತು ಸಿಆರ್‌ಯು ಮಳೆ ಮಾಪಕಗಳ ಅಂಕಿಗಳನ್ನು ೦.೫° (ಸುಮಾರು ೫೦ ಕಿ.ಮೀ.) ಜಾಲಕ್ಕೆ ಇಂಟರ್‌ಪೋಲೇಟ್ ಮಾಡಿದ್ದು. ಜಿಲ್ಲೆಯ ಮೌಲ್ಯ ಅದರ ಒಳಗಿರುವ ಕೋಶಗಳ ಸರಾಸರಿ; ಯಾವುದೂ ಇಲ್ಲದಿದ್ದರೆ ಹತ್ತಿರದ ಕೋಶ. ಜಿಪಿಸಿಸಿಯಲ್ಲಿ ಕರ್ನಾಟಕಕ್ಕೆ ಪ್ರತಿ ಜಾಲಕೋಶದ ಮಳೆ ಮಾಪಕಗಳು ಸುಮಾರು ೧೯೩೦–೧೯೯೦ರ ನಡುವೆ ಹೆಚ್ಚು (೨–೫) ಮತ್ತು ೧೯೯೦ರ ನಂತರ ತೀರಾ ಕಡಿಮೆ (೦.೧–೦.೮); ಹಾಗಾಗಿ “ಮಳೆ ಮಾಪಕ ಆಧಾರಿತ” ಎಂಬುದು ಹಳೆಯ ದಾಖಲೆಗೆ ಹೆಚ್ಚು ಸರಿ, ಇತ್ತೀಚಿನ ವರ್ಷಗಳಿಗೆ ಕಡಿಮೆ. ಮೂರು ಆಕರಗಳು ಕೆಲವು ವರ್ಷಗಳಲ್ಲಿ ಒಪ್ಪುವುದಿಲ್ಲ (ಉದಾ. ೨೦೧೮): ಯಾವುದು ಸರಿ ಎಂದು ಇಲ್ಲಿ ಹೇಳುವುದಿಲ್ಲ. ಇವು ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಜಿಲ್ಲಾ ಅಂಕಿಗಳಲ್ಲ.',
     legend:'ನಕ್ಷೆಯ ಬಣ್ಣ: ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಕಡಿಮೆ = ಕಂದು, ಹೆಚ್ಚು = ನೀಲಿ',chart:'ಜಿಲ್ಲೆಯ ವರ್ಷದ ಮಳೆ, ೧೯೮೧–',loading:'ಹವಾಮಾನ ದತ್ತಾಂಶ ಲೋಡ್ ಆಗುತ್ತಿದೆ…',failed:'ಹವಾಮಾನ ದತ್ತಾಂಶ ಲೋಡ್ ಆಗಲಿಲ್ಲ.',
     caveat:'ಇವು ಮಳೆ ಮಾಪಕಗಳ ದಾಖಲೆ ಅಲ್ಲ. ನಾಸಾ ಪವರ್ ಎಂಬ ಮಾದರಿ ಉತ್ಪನ್ನದ ಮೌಲ್ಯಗಳು, ಪ್ರತಿ ಜಿಲ್ಲೆಯ ಮಧ್ಯದ ಒಂದು ಬಿಂದುವಿಗೆ ಸುಮಾರು ೦.೫ ಡಿಗ್ರಿ (೫೦ ಕಿ.ಮೀ.) ಜಾಲದಲ್ಲಿ. ಪಶ್ಚಿಮ ಘಟ್ಟದ ಬಳಿಯ ಜಿಲ್ಲೆಗಳು (ಉದಾ. ಮೈಸೂರು, ಚಾಮರಾಜನಗರ) ಹೆಚ್ಚು ತೇವವಾಗಿ ಕಾಣಬಹುದು. ಸ್ಥಳೀಯ ಅಥವಾ ಕೃಷಿ ನಿರ್ಧಾರಕ್ಕೆ ಬಳಸಬೇಡಿ; ಅದಕ್ಕೆ ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆ ಮತ್ತು ಕೆ.ಎಸ್.ಎನ್.ಡಿ.ಎಂ.ಸಿ ದಾಖಲೆ ನೋಡಿ. ಪರಿಶೀಲನೆ ಬಾಕಿ. ಕನ್ನಡ ಪಠ್ಯ ಸ್ಥಳೀಯ ಪರಿಶೀಲನೆ ಬಾಕಿ.',
     source:'ಆಕರ: ನಾಸಾ ಪವರ್ (power.larc.nasa.gov)',normalNote:'ಸಾಮಾನ್ಯ = ೧೯೯೧–೨೦೨೦ರ ಸರಾಸರಿ. ವರ್ಗ (ಹೆಚ್ಚು, ಸಾಮಾನ್ಯ, ಕಡಿಮೆ, ತೀರಾ ಕಡಿಮೆ) ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆಯ ಶೇಕಡಾ ಮಿತಿಗಳನ್ನು ಬಳಸುತ್ತದೆ.',
@@ -32,6 +38,12 @@ const copy={
     trendTitle:'Rainfall over the last 30 years',trendIntro:'Each year’s rain against the average of those 30 years, in three views. It follows the district chosen above.',
     avg30:'30-year average',wettest:'Wettest year',driest:'Driest year',variation:'Year-to-year swing',yearsOf:'years of',cYearly:'Yearly rain (mm)',cDeparture:'Difference from the 30-year average (%)',cSeasons:'Rain by season (mm)',avgLine:'average',
     trendNote:'This section compares each year with the average of these 30 years; the map above uses the 1991–2020 normal, so the numbers differ a little. Thirty years are too few to say anything about a climate trend.',
+    srcLabel:'Rainfall source',srcNames:{gpcc:'GPCC: rain-gauge analysis (from 1891)',cru:'CRU TS: rain-gauge network (from 1901)',nasa:'NASA POWER: modelled (from 1981)'},srcShort:{gpcc:'GPCC',cru:'CRU TS',nasa:'NASA POWER'},
+    noTemp:'Temperature is only available from NASA POWER, from 1981.',
+    cmpTitle:'Comparing the sources',cmpIntro:'How three separate sources describe the rain of the same district. It follows the district chosen above.',cmpLine:'Yearly rain (mm), three sources',cmpGauge:'GPCC: average rain gauges per grid cell',
+    th:{src:'Source',span:'Years',normal:'1991–2020 average',r:'Agreement with GPCC (r)',bias:'Difference from GPCC',years:'Years compared'},
+    cmpNote:'r = how closely the year-to-year ups and downs match (1 = identical). Difference = that source’s average minus GPCC’s, over the years both cover. GPCC is the reference here for comparison, which does not make it “right”. Early years, with few gauges, are the most uncertain.',
+    caveatGauge:'GPCC and CRU TS rain-gauge figures are interpolated onto a 0.5 degree grid (about 50 km). A district’s value is the average of the grid cells inside it, or the nearest cell if none is. In GPCC the number of rain gauges per grid cell for Karnataka is highest between about 1930 and 1990 (2 to 5) and falls to about 0.1 to 0.8 after 1990, so “gauge-based” describes the older record best and the recent years less so. The three sources disagree in some years (2018, for example); this page does not say which is right. These are not the India Meteorological Department’s official district figures.',
     legend:'Map colour: below normal = brown, above normal = blue',chart:'Yearly rain for the district, 1981–',loading:'Loading climate data…',failed:'The climate data could not be loaded.',
     caveat:'These are not rain-gauge records. They are values from NASA POWER, a modelled product, for one point at the centre of each district on a grid about 0.5 degrees (50 km) wide. Districts near the Western Ghats (for example Mysuru and Chamarajanagar) can read wetter than they are. Do not use them for local or farming decisions; for those use India Meteorological Department and KSNDMC records. Not yet reviewed. The Kannada text needs a native proofread.',
     source:'Source: NASA POWER (power.larc.nasa.gov)',normalNote:'Normal = the 1991–2020 average. The classes (excess, normal, deficient, large deficient) use the India Meteorological Department’s percentage limits.',
@@ -93,62 +105,122 @@ function TrendCharts({selected,name,t,locale}){
   </section>
 }
 
+const SRC_COLOR={gpcc:'#1d6b4a',cru:'#a43d72',nasa:'#2b6cb0'}
+const SOURCE_KEYS=['gpcc','cru','nasa']
+// One model per source: the same shape for each, so the page can switch between them.
+function buildModel(districts){
+  const keys=['year','sw','ne','pre','win','tmax','tmin']
+  const byId=new Map()
+  for(const d of districts){
+    const normalRows=d.years.filter(r=>r.y>=NORMAL[0]&&r.y<=NORMAL[1])
+    byId.set(d.name,{...d,normal:Object.fromEntries(keys.map(k=>[k,avg(normalRows,k)])),rows:new Map(d.years.map(r=>[r.y,r]))})
+  }
+  // Karnataka = the plain average of the districts, year by year.
+  const years=[...new Set(districts.flatMap(d=>d.years.map(r=>r.y)))].sort((a,b)=>a-b)
+  const stateRows=years.map(y=>{const rows=districts.map(d=>d.years.find(q=>q.y===y)).filter(Boolean);return {y,...Object.fromEntries(keys.map(k=>[k,rows.every(r=>Number.isFinite(r[k]))?avg(rows,k):NaN])),g:avg(rows.filter(r=>Number.isFinite(r.g)),'g')}}).filter(r=>Number.isFinite(r.year))
+  const normalRows=stateRows.filter(r=>r.y>=NORMAL[0]&&r.y<=NORMAL[1])
+  const state={name:'all',years:stateRows,rows:new Map(stateRows.map(r=>[r.y,r])),normal:Object.fromEntries(keys.map(k=>[k,avg(normalRows,k)]))}
+  return {byId,state,list:[...byId.values()].sort((a,b)=>a.name.localeCompare(b.name))}
+}
+const fromArrays=(source,key)=>source.districts.map(d=>({id:d.id,name:d.name,years:d[key].rows.map(([y,pre,sw,ne,win,g])=>({y,pre,sw,ne,win,year:pre+sw+ne+win,g}))}))
+
+// The three records side by side for one district: lines, agreement with GPCC, and the gauges behind GPCC.
+function CompareSources({entities,name,year,t,locale}){
+  const W=640,H=230,L=46,R=8,T=14,B=26,pw=W-L-R,ph=H-T-B
+  const active=SOURCE_KEYS.filter(k=>entities[k])
+  const y0=Math.min(...active.map(k=>entities[k].years[0].y)),y1=Math.max(...active.map(k=>entities[k].years[entities[k].years.length-1].y))
+  const maxRain=Math.max(...active.flatMap(k=>entities[k].years.map(r=>r.year))),ticks=niceTicks(maxRain),yMax=ticks[ticks.length-1]
+  const X=y=>L+((y-y0)/(y1-y0))*pw,Y=v=>T+ph-(v/yMax)*ph
+  const fmt=v=>num(v,locale)
+  const maps=Object.fromEntries(active.map(k=>[k,new Map(entities[k].years.map(r=>[r.y,r.year]))]))
+  const gauges=(entities.gpcc?.years||[]).filter(r=>Number.isFinite(r.g)),gMax=Math.max(1,...gauges.map(r=>r.g)),gTicks=niceTicks(gMax,4),gTop=gTicks[gTicks.length-1]
+  const xLabels=[];for(let y=Math.ceil(y0/20)*20;y<=y1;y+=20)xLabels.push(y)
+  const stat=k=>{const own=entities[k].years,span=`${own[0].y}–${own[own.length-1].y}`,normal=entities[k].normal.year;if(k==='gpcc')return {k,span,normal,ref:true};const a=agreement(maps.gpcc,maps[k]);return {k,span,normal,a}}
+  return <section className="climate-compare" aria-labelledby="cmp-title">
+    <h3 id="cmp-title">{name}: {t.cmpTitle}</h3><p>{t.cmpIntro}</p>
+    <figure><figcaption>{t.cmpLine}</figcaption>
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t.cmpLine}>
+        {ticks.map(v=><g key={v}><line x1={L} x2={W-R} y1={Y(v)} y2={Y(v)} stroke="#e5e5ee" strokeWidth=".6"/><text x={L-5} y={Y(v)+3} textAnchor="end" fontSize="9" fill="#6a6a86">{fmt(v)}</text></g>)}
+        {active.map(k=><polyline key={k} fill="none" stroke={SRC_COLOR[k]} strokeWidth={k==='gpcc'?1.6:1.2} strokeOpacity={k==='gpcc'?1:.85} points={entities[k].years.map(r=>`${X(r.y).toFixed(1)},${Y(r.year).toFixed(1)}`).join(' ')}/>)}
+        {year>=y0&&year<=y1&&<line x1={X(year)} x2={X(year)} y1={T} y2={T+ph} stroke="#1a1a2e" strokeDasharray="3 3" strokeWidth=".8"/>}
+        {xLabels.map(y=><text key={y} x={X(y)} y={H-8} textAnchor="middle" fontSize="9" fill="#6a6a86">{y}</text>)}
+      </svg>
+      <div className="climate-key">{active.map(k=><span key={k}><i style={{background:SRC_COLOR[k]}}/>{t.srcShort[k]}</span>)}</div></figure>
+    <div className="climate-table-wrap"><table className="climate-table"><thead><tr><th>{t.th.src}</th><th>{t.th.span}</th><th>{t.th.normal}</th><th>{t.th.r}</th><th>{t.th.bias}</th><th>{t.th.years}</th></tr></thead>
+      <tbody>{active.map(stat).map(x=><tr key={x.k}><td><i className="climate-dot" style={{background:SRC_COLOR[x.k]}}/>{t.srcNames[x.k]}</td><td>{x.span}</td><td>{fmt(x.normal)} {t.mm}</td>
+        <td>{x.ref?'—':x.a?x.a.r.toFixed(2):'—'}</td><td>{x.ref?'—':x.a?`${x.a.bias>0?'+':''}${fmt(x.a.bias)} ${t.mm} (${x.a.biasPct>0?'+':''}${Math.round(x.a.biasPct)}%)`:'—'}</td><td>{x.ref?'—':x.a?`${x.a.n} (${x.a.from}–${x.a.to})`:'—'}</td></tr>)}</tbody></table></div>
+    {gauges.length>0&&<figure><figcaption>{t.cmpGauge}</figcaption>
+      <svg viewBox={`0 0 ${W} 120`} role="img" aria-label={t.cmpGauge}>
+        {gTicks.map(v=><g key={v}><line x1={L} x2={W-R} y1={10+80-(v/gTop)*80} y2={10+80-(v/gTop)*80} stroke="#e5e5ee" strokeWidth=".6"/><text x={L-5} y={10+80-(v/gTop)*80+3} textAnchor="end" fontSize="9" fill="#6a6a86">{v}</text></g>)}
+        {gauges.map(r=><rect key={r.y} x={X(r.y)-pw/(y1-y0)/2+.3} width={Math.max(1,pw/(y1-y0)-.6)} y={10+80-(r.g/gTop)*80} height={(r.g/gTop)*80} fill="#1d6b4a" fillOpacity=".75"><title>{r.y}: {r.g.toFixed(1)}</title></rect>)}
+        {xLabels.map(y=><text key={y} x={X(y)} y={112} textAnchor="middle" fontSize="9" fill="#6a6a86">{y}</text>)}
+      </svg></figure>}
+    <p className="press-note">{t.cmpNote}</p>
+  </section>
+}
+
 export default function ClimatePage({locale='kn'}){
   const t=copy[locale]||copy.kn
-  const [data,setData]=useState(null),[failed,setFailed]=useState(false),[geo,setGeo]=useState(null)
-  const [district,setDistrict]=useState('all'),[year,setYear]=useState(null),[measure,setMeasure]=useState('year')
-  useEffect(()=>{fetch(`${BASE}data/climate/karnataka-districts.json`).then(r=>r.ok?r.json():Promise.reject(new Error(String(r.status)))).then(d=>{setData(d);setYear(d.meta.end)}).catch(()=>setFailed(true));loadDistricts().then(setGeo).catch(()=>{})},[])
-  const model=useMemo(()=>{
-    if(!data)return null
-    const byId=new Map()
-    for(const d of data.districts){
-      const normalRows=d.years.filter(r=>r.y>=NORMAL[0]&&r.y<=NORMAL[1])
-      const normal=Object.fromEntries(['year','sw','ne','pre','win','tmax','tmin'].map(k=>[k,avg(normalRows,k)]))
-      byId.set(d.name,{...d,normal,rows:new Map(d.years.map(r=>[r.y,r]))})
-    }
-    // Karnataka = the plain average of the districts, year by year; the normal is taken from that average the same way.
-    const years=data.districts[0].years.map(r=>r.y)
-    const stateRows=years.map(y=>{const rows=data.districts.map(d=>d.years.find(q=>q.y===y)).filter(Boolean);return {y,...Object.fromEntries(['year','sw','ne','pre','win','tmax','tmin'].map(k=>[k,avg(rows,k)]))}}).filter(r=>Number.isFinite(r.year))
-    const stateNormalRows=stateRows.filter(r=>r.y>=NORMAL[0]&&r.y<=NORMAL[1])
-    const state={name:'all',years:stateRows,rows:new Map(stateRows.map(r=>[r.y,r])),normal:Object.fromEntries(['year','sw','ne','pre','win','tmax','tmin'].map(k=>[k,avg(stateNormalRows,k)]))}
-    return {byId,state,list:[...byId.values()].sort((a,b)=>a.name.localeCompare(b.name))}
-  },[data])
+  const [nasa,setNasa]=useState(null),[sources,setSources]=useState(null),[failed,setFailed]=useState(false),[geo,setGeo]=useState(null)
+  const [district,setDistrict]=useState('all'),[source,setSource]=useState('gpcc'),[year,setYear]=useState(null),[measure,setMeasure]=useState('year')
+  useEffect(()=>{
+    const get=name=>fetch(`${BASE}data/climate/${name}`).then(r=>r.ok?r.json():Promise.reject(new Error(String(r.status))))
+    Promise.all([get('karnataka-districts.json'),get('karnataka-rainfall-sources.json').catch(()=>null)]).then(([n,s])=>{setNasa(n);setSources(s);setYear(n.meta.end)}).catch(()=>setFailed(true))
+    loadDistricts().then(setGeo).catch(()=>{})
+  },[])
+  const models=useMemo(()=>{
+    if(!nasa)return null
+    const m={nasa:buildModel(nasa.districts)}
+    if(sources){for(const k of ['gpcc','cru'])if(sources.districts[0]?.[k])m[k]=buildModel(fromArrays(sources,k))}
+    return m
+  },[nasa,sources])
   if(failed)return <main className="portal-page climate-page"><p>{t.failed}</p></main>
-  if(!model||year==null)return <main className="portal-page climate-page"><p>{t.loading}</p></main>
-  const selected=district==='all'?model.state:model.byId.get(district)
-  const row=selected.rows.get(year)
+  if(!models||year==null)return <main className="portal-page climate-page"><p>{t.loading}</p></main>
+  const available=SOURCE_KEYS.filter(k=>models[k])
+  const src=models[source]?source:'nasa',model=models[src]
+  const pick=m=>district==='all'?m.state:m.byId.get(district)
+  const selected=pick(model)
+  const spanFrom=selected.years[0].y,spanTo=selected.years[selected.years.length-1].y
+  const shownYear=Math.min(Math.max(year,spanFrom),spanTo)
+  const row=selected.rows.get(shownYear)
+  const nasaRow=pick(models.nasa).rows.get(shownYear),nasaNormal=pick(models.nasa).normal
   const dep=(value,normal)=>normal?((value-normal)/normal)*100:NaN
-  const first=data.meta.start,last=data.meta.end
+  const first=spanFrom,last=spanTo
   const maxRain=Math.max(...selected.years.map(r=>r.year))
   const mapKey=measure
-  const style=feature=>{const d=model.byId.get(feature.properties.district);const r=d?.rows.get(year);const pct=r?dep(r[mapKey],d.normal[mapKey]):NaN;const on=district===feature.properties.district;return {fillColor:colorOf(pct),fillOpacity:.85,color:on?'#1a1a2e':'#fff',weight:on?3:1}}
-  const onEach=(feature,layer)=>{const d=model.byId.get(feature.properties.district);const r=d?.rows.get(year);const pct=r?dep(r[mapKey],d.normal[mapKey]):NaN;layer.bindTooltip(`${feature.properties.district}: ${num(r?.[mapKey],locale)} ${t.mm}${Number.isFinite(pct)?` (${pct>0?'+':''}${Math.round(pct)}%)`:''}`,{sticky:true});layer.on('click',()=>setDistrict(feature.properties.district))}
+  const style=feature=>{const d=model.byId.get(feature.properties.district);const r=d?.rows.get(shownYear);const pct=r?dep(r[mapKey],d.normal[mapKey]):NaN;const on=district===feature.properties.district;return {fillColor:colorOf(pct),fillOpacity:.85,color:on?'#1a1a2e':'#fff',weight:on?3:1}}
+  const onEach=(feature,layer)=>{const d=model.byId.get(feature.properties.district);const r=d?.rows.get(shownYear);const pct=r?dep(r[mapKey],d.normal[mapKey]):NaN;layer.bindTooltip(`${feature.properties.district}: ${num(r?.[mapKey],locale)} ${t.mm}${Number.isFinite(pct)?` (${pct>0?'+':''}${Math.round(pct)}%)`:''}`,{sticky:true});layer.on('click',()=>setDistrict(feature.properties.district))}
   const barW=100/selected.years.length
+  const entities=Object.fromEntries(available.map(k=>[k,pick(models[k])]))
+  const gaugeSource=src==='gpcc'||src==='cru'
   return <main className="portal-page climate-page" id="climate">
     <section className="climate-hero explore-hero"><div><p className="eyebrow">{t.eyebrow}</p><h2>{t.title}</h2><p>{t.intro}</p></div></section>
     <section className="climate-controls">
       <label>{t.district} <select value={district} onChange={e=>setDistrict(e.target.value)}><option value="all">{t.all}</option>{model.list.map(d=><option key={d.name} value={d.name}>{d.name}</option>)}</select></label>
-      <label className="climate-year">{t.year} <b>{year}</b> <input type="range" min={first} max={last} value={year} onChange={e=>setYear(Number(e.target.value))} aria-label={t.year}/></label>
+      {available.length>1&&<label>{t.srcLabel} <select value={src} onChange={e=>setSource(e.target.value)}>{available.map(k=><option key={k} value={k}>{t.srcNames[k]}</option>)}</select></label>}
+      <label className="climate-year">{t.year} <b>{shownYear}</b> <input type="range" min={first} max={last} value={shownYear} onChange={e=>setYear(Number(e.target.value))} aria-label={t.year}/></label>
       <label>{t.measure} <select value={measure} onChange={e=>setMeasure(e.target.value)}>{['year',...SEASONS].map(k=><option key={k} value={k}>{k==='year'?t.annual:t[k]}</option>)}</select></label>
     </section>
     <section className="climate-layout">
       <div className="climate-map"><MapContainer center={[14.8,76.2]} zoom={7} scrollWheelZoom={false} style={{height:'100%',minHeight:380}}>
         <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
         <MapAutoSize/>
-        {geo&&<GeoJSON key={`${year}-${mapKey}-${district}`} data={geo} style={style} onEachFeature={onEach}/>}
+        {geo&&<GeoJSON key={`${src}-${shownYear}-${mapKey}-${district}`} data={geo} style={style} onEachFeature={onEach}/>}
       </MapContainer><div className="climate-legend"><span style={{background:'#8e3d12'}}/><span style={{background:'#c97f2a'}}/><span style={{background:'#e0b25a'}}/><span style={{background:'#b9d6a8'}}/><span style={{background:'#4b8bd0'}}/><span style={{background:'#1f4e8c'}}/><small>{t.legend}</small></div></div>
       <div className="climate-side">
-        <h3>{district==='all'?t.all:district} · {year}</h3>
+        <h3>{district==='all'?t.all:district} · {shownYear} · {t.srcShort[src]}</h3>
         <div className="climate-seasons">{['year',...SEASONS].map(k=>{const pct=dep(row[k],selected.normal[k]);const c=category(pct);return <article key={k} className={k==='year'?'big':''}><strong>{k==='year'?t.annual:t[k]}</strong><b>{num(row[k],locale)} <small>{t.mm}</small></b><span>{t.normal}: {num(selected.normal[k],locale)} {t.mm}</span><i style={{background:CAT_COLOR[c]}}>{pct>0?'+':''}{Math.round(pct)}% · {t.cat[c]}</i></article>})}</div>
-        <p className="climate-temps"><b>{t.tmax}:</b> {row.tmax.toFixed(1)}°C ({row.tmax-selected.normal.tmax>=0?'+':''}{(row.tmax-selected.normal.tmax).toFixed(1)}° {t.vs}) · <b>{t.tmin}:</b> {row.tmin.toFixed(1)}°C ({row.tmin-selected.normal.tmin>=0?'+':''}{(row.tmin-selected.normal.tmin).toFixed(1)}° {t.vs})</p>
+        <p className="climate-temps">{nasaRow?<><b>{t.tmax}:</b> {nasaRow.tmax.toFixed(1)}°C ({nasaRow.tmax-nasaNormal.tmax>=0?'+':''}{(nasaRow.tmax-nasaNormal.tmax).toFixed(1)}° {t.vs}) · <b>{t.tmin}:</b> {nasaRow.tmin.toFixed(1)}°C ({nasaRow.tmin-nasaNormal.tmin>=0?'+':''}{(nasaRow.tmin-nasaNormal.tmin).toFixed(1)}° {t.vs}) <small>(NASA POWER)</small></>:t.noTemp}</p>
         <div className="climate-chart" role="img" aria-label={`${t.chart}${last}`}><strong>{t.chart}{last}</strong>
-          <svg viewBox="0 0 100 44" preserveAspectRatio="none"><line x1="0" x2="100" y1={40-(selected.normal.year/maxRain)*36} y2={40-(selected.normal.year/maxRain)*36} stroke="#1a1a2e" strokeDasharray="1.5 1" strokeWidth=".3"/>{selected.years.map((r,i)=><rect key={r.y} x={i*barW+barW*.1} width={barW*.8} y={40-(r.year/maxRain)*36} height={(r.year/maxRain)*36} fill={r.y===year?'#1a1a2e':CAT_COLOR[category(dep(r.year,selected.normal.year))]} onClick={()=>setYear(r.y)}><title>{r.y}: {num(r.year,locale)} {t.mm}</title></rect>)}</svg>
+          <svg viewBox="0 0 100 44" preserveAspectRatio="none"><line x1="0" x2="100" y1={40-(selected.normal.year/maxRain)*36} y2={40-(selected.normal.year/maxRain)*36} stroke="#1a1a2e" strokeDasharray="1.5 1" strokeWidth=".3"/>{selected.years.map((r,i)=><rect key={r.y} x={i*barW+barW*.1} width={barW*.8} y={40-(r.year/maxRain)*36} height={(r.year/maxRain)*36} fill={r.y===shownYear?'#1a1a2e':CAT_COLOR[category(dep(r.year,selected.normal.year))]} onClick={()=>setYear(r.y)}><title>{r.y}: {num(r.year,locale)} {t.mm}</title></rect>)}</svg>
           <small>{first} … {last} · {t.normal} ({NORMAL[0]}–{NORMAL[1]}): {num(selected.normal.year,locale)} {t.mm}</small></div>
       </div>
     </section>
-    <TrendCharts selected={selected} name={district==='all'?t.all:district} t={t} locale={locale}/>
+    <TrendCharts selected={selected} name={`${district==='all'?t.all:district} · ${t.srcShort[src]}`} t={t} locale={locale}/>
+    {available.length>1&&<CompareSources entities={entities} name={district==='all'?t.all:district} year={shownYear} t={t} locale={locale}/>}
     <p className="press-note climate-note">{t.normalNote}</p>
-    <p className="press-note climate-note">{t.caveat}</p>
-    <p className="press-note climate-note">{t.source} · {data.meta.apiVersion||''} · {data.meta.generated}. {data.meta.citation}</p>
+    <p className="press-note climate-note">{gaugeSource?t.caveatGauge:t.caveat}</p>
+    <p className="press-note climate-note">{t.source} · {nasa.meta.apiVersion||''} · {nasa.meta.generated}. {nasa.meta.citation}</p>
+    {sources&&['gpcc','cru'].filter(k=>sources.meta.sources[k]).map(k=><p key={k} className="press-note climate-note">{t.srcShort[k]}: {sources.meta.sources[k].citation}</p>)}
   </main>
 }

@@ -93,7 +93,7 @@ edits do not appear on GitHub Pages until this approved export occurs.
 
 ## Rain and climate
 
-`#climate` shows district rainfall and temperature since 1981 against the 1991–2020 normal, from NASA POWER (modelled, not gauge data). See `docs/land-climate.md` for sources, the crop-data plan and what is still needed.
+`#climate` shows district rainfall from 1891 (GPCC rain-gauge analysis), 1901 (CRU TS) and 1981 (NASA POWER, modelled) against the 1991–2020 normal, with a side-by-side comparison of the three, and temperature from 1981. See `docs/land-climate.md` for sources, the crop-data plan and what is still needed.
 
 ## Kannada poets and writers
 

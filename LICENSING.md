@@ -172,6 +172,13 @@ The list of Kannada award winners (1955 to 2025: main award, translation, Bhasha
 
 The Education page uses names, founding years, towns and map points (facts) for Karnataka's universities and institutes from Wikipedia's "List of universities in Karnataka" and the articles it links, with Kannada names and some points from Wikidata (CC0), read by `scripts/import-karnataka-universities.mjs`. The historical entries (Salotgi college, Sringeri, Mahmud Gawan Madrasa, Central College and others) are written in our own words from articles that were opened, each cited on its card; the Salotgi account relies on A. S. Altekar's *Education in Ancient India* as quoted by Wikipedia, and the book itself has not been opened. Wikipedia prose is CC BY-SA 4.0; only facts are used, and anyone copying our notes should credit Wikipedia. A year in the list is not a verified date. Still to add from official lists (UGC, AISHE): colleges and schools.
 
+### 3.17 Rain-gauge grids (GPCC, CRU TS)
+
+The Rain and climate page also shows two gauge-based gridded rainfall records for comparison, read by `scripts/import-rainfall-sources.py` into `public/data/climate/karnataka-rainfall-sources.json` (district averages of the 0.5 degree cells inside each district; about 2 GB of NetCDF is downloaded once and is not kept in the repository).
+
+- **GPCC** Full Data Monthly, Version 2025, 0.5 degree, from 1891: Global Precipitation Climatology Centre at Deutscher Wetterdienst, opendata.dwd.de. DWD asks all users to refer to GPCC and the product DOI; the citation on the page is "Rustemeier, E.; Finger, P.; Schirmeister, Z.; Ziese, M. (2025): GPCC Precipitation Analysis Monthly Version 2025 at 0.50°, DOI 10.5676/DWD_GPCC/MONTHLY_V2025_050". **Owner action:** read DWD's terms of use for the product and confirm that republishing district averages is allowed; the licence stays "check" until then.
+- **CRU TS v4.10** precipitation, 0.5 degree, from 1901: Climatic Research Unit, University of East Anglia, published under the Open Database Licence (ODbL 1.0) with the Database Contents Licence: attribution and **share-alike**. Our district series are a derived database, so the file is offered under ODbL 1.0 and says so in its metadata. Credit: "Climatic Research Unit, University of East Anglia"; cite Harris, I., Osborn, T.J., Jones, P., Lister, D. (2020), Scientific Data 7, 109, doi:10.1038/s41597-020-0453-3.
+
 ## 4. How to cite
 
 > Karnataka Historical Atlas (Sanchaya, Sanchi Foundation). *<record or page title>*. https://karnata.sanchaya.net/<page>.

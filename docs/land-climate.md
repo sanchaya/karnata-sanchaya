@@ -6,6 +6,28 @@ The **Rain and climate** page (Nature menu; `src/ClimatePage.jsx`, data `public/
 
 Refresh with `node scripts/import-nasa-power.mjs` (about a minute; set `POWER_END_YEAR` for the last full year). It needs the network and is not part of `npm run build` or the tests.
 
+## Three sources, side by side
+
+The page now has a **Rainfall source** choice and a **Comparing the sources** section. The map, season cards, year slider and the 30-year charts follow the chosen source; temperature is always NASA POWER (the others have rainfall only) and is shown from 1981.
+
+| Source | From | What it is |
+|---|---|---|
+| **GPCC** Full Data Monthly V2025 (Deutscher Wetterdienst) | 1891 | Rain-gauge analysis on a 0.5° grid. Default. |
+| **CRU TS v4.10** (University of East Anglia) | 1901 | Station data interpolated to a 0.5° grid. |
+| **NASA POWER** | 1981 | Modelled, centre-point of each district. |
+
+`python3 scripts/import-rainfall-sources.py --cache <dir>` (needs `pip install netCDF4 numpy`; downloads about 2 GB once, keeps it in `--cache`, and checks each download's size and retries) writes `public/data/climate/karnataka-rainfall-sources.json` (206 KB). For GPCC and CRU a district's value is the average of the 0.5° cells whose centres lie inside it (the nearest cell if none does; every Karnataka district has at least one), which avoids the centre-point problem that makes NASA POWER read wet for Mysuru (NASA 1,754 mm, CRU 1,298, GPCC 848 for 1991–2020).
+
+What the comparison shows (checked on 29 November 2026):
+
+- **Agreement is moderate, not tight.** Over the years they share, annual totals for a district correlate at roughly 0.4 to 0.9 with GPCC. For the Karnataka average (equal weight per district): GPCC with CRU r = 0.81, GPCC with NASA POWER r = 0.83. The three 1991–2020 state averages are 1,234 (GPCC), 1,245 (CRU) and 1,260 mm (NASA).
+- **They disagree in particular years.** 2018: GPCC and NASA POWER both say about 27% below normal, CRU says 12% below. 2019: CRU +26%, GPCC −7%. The page does not say which is right.
+- **GPCC's gauges thin out.** Mean gauges per grid cell for Karnataka: about 2.4 in 1901, 2.7 in 1931, 5.0 in 1961, 0.8 in 1991, 0.1 in 2011, 0.2 in 2024. So the record is most strongly gauge-based from about 1930 to 1990; after that, recent years rest on very few gauges. The page draws the gauge count by year under the comparison and says so.
+- **Real extremes appear in both gauge records**, for example the very wet 1961 monsoon on the coast (7,361 mm GPCC and 7,500 mm CRU in Udupi).
+- Still not the India Meteorological Department's official district figures. The IMD gridded files (0.25°, 1901 on; data request needed) remain the best further source.
+
+Licences: CRU TS is ODbL 1.0 with share-alike, so the extract is offered under ODbL (stated in the file and in `LICENSING.md` 3.17); GPCC asks users to cite it and the product DOI, and its terms of use still need the owner's reading.
+
 ## The last 30 years section
 
 Under the map, a section shows the last 30 years (1995–2024) for the chosen district or for Karnataka (the average of the districts): four figures (the 30-year average with its spread, the wettest year, the driest year, and how many years were excess, normal or deficient), then three charts: **yearly rainfall** with the average line, the **difference from the 30-year average in percent** with the IMD ±20% limits, and **rain by season** stacked (south-west monsoon, north-east monsoon, pre-monsoon, winter). The sums live in `src/climate-stats.js` (tested in `test/climate.test.js`). Each year is compared with the average of those same 30 years, while the map above uses the 1991–2020 normal; the page says so. Thirty years are too few for a climate trend, and the page says that too.
@@ -27,7 +49,7 @@ Tested from the development Mac with plain HTTPS (no certificate bypass):
 | DA&FW data.desagri.gov.in and aps.dac.gov.in, ICRISAT data.icrisat.org/dld, KSNDMC (ksndmc.org), opendata.karnataka.gov.in | no answer | the owner can download the files in a browser and drop them in `src/data/imports/` |
 | data.gov.in API | needs an API key | only the owner can create one |
 
-The IMD gridded files (1901 on, NetCDF, 0.25° rain) are the proper next climate layer: they are observation-based and finer than NASA POWER. IMD asks for a data request and its terms limit redistribution, so confirm the terms before publishing derived values.
+The IMD gridded files (1901 on, NetCDF, 0.25° rain) are the proper next climate layer: they are observation-based and finer than all three sources now on the page. IMD asks for a data request and its terms limit redistribution, so confirm the terms before publishing derived values.
 
 ## Planned crop join (not built)
 

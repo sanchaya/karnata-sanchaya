@@ -20,3 +20,13 @@ export function niceTicks(max,target=5){
   if(ticks[ticks.length-1]<max)ticks.push(ticks[ticks.length-1]+step)
   return ticks
 }
+
+// Agreement between two yearly series (maps of year -> total in mm) over the years both have.
+export const pearson=(a,b)=>{const ma=mean(a),mb=mean(b);let num=0,da=0,db=0;for(let i=0;i<a.length;i++){num+=(a[i]-ma)*(b[i]-mb);da+=(a[i]-ma)**2;db+=(b[i]-mb)**2}return da&&db?num/Math.sqrt(da*db):NaN}
+export function agreement(reference,other,from=-Infinity,to=Infinity){
+  const years=[...reference.keys()].filter(y=>y>=from&&y<=to&&other.has(y)).sort((x,y)=>x-y)
+  if(years.length<5)return null
+  const a=years.map(y=>reference.get(y)),b=years.map(y=>other.get(y))
+  const bias=mean(b.map((v,i)=>v-a[i]))
+  return {n:years.length,from:years[0],to:years[years.length-1],r:pearson(a,b),bias,biasPct:(bias/mean(a))*100,rmse:Math.sqrt(mean(b.map((v,i)=>(v-a[i])**2)))}
+}
