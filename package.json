@@ -43,9 +43,6 @@
     "app:ios": "npm run app:sync && cap open ios"
   },
   "dependencies": {
-    "@capacitor/android": "^8.6.3",
-    "@capacitor/core": "^8.6.3",
-    "@capacitor/ios": "^8.6.3",
     "@vitejs/plugin-react": "latest",
     "express": "^5.2.1",
     "jquery": "^3.7.1",
@@ -59,6 +56,9 @@
     "vite": "latest"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.6.3"
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/ios": "^8.6.3"
   }
 }

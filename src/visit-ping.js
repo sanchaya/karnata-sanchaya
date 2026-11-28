@@ -5,7 +5,7 @@ const KEY='karnataka-atlas-visitor'
 const randomId=()=>globalThis.crypto?.randomUUID?.()||`${Date.now().toString(16)}-${Math.random().toString(16).slice(2)}-${Math.random().toString(16).slice(2)}`
 // Needs storage that works: without it every page load would look like a new visitor, so nothing is counted.
 const stored=(which,key)=>{let value=safeStorage.get(key,which);if(!value){value=randomId();if(!safeStorage.set(key,value,which))return null}return value}
-export const trackingAllowed=()=>import.meta.env?.VITE_STATIC_DATASET!=='true'&&navigator?.doNotTrack!=='1'&&!navigator?.globalPrivacyControl
+export const trackingAllowed=()=>import.meta.env?.VITE_STATIC_DATASET!=='true'&&globalThis.navigator?.doNotTrack!=='1'&&!globalThis.navigator?.globalPrivacyControl
 export function sendPing(view,kind){
   if(!trackingAllowed())return
   const v=stored('localStorage',KEY),s=stored('sessionStorage',`${KEY}:session`)

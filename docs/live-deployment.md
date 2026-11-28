@@ -42,6 +42,15 @@ After a release that adds records to `src/data` (for example the dynasty politie
 
 Existing administrator dataset snapshots are not overwritten during deployment. That separation protects edits already made on the live server: the public application uses the reviewed bundled release, while MariaDB keeps its own permanent revision history until an administrator deliberately imports, reconciles and saves a newer complete dataset revision.
 
+### Why a deploy can leave the old site running
+
+A deploy builds and tests the new revision first; if anything fails, the old version keeps serving and the site looks unchanged. Two causes have happened:
+
+- **Node older than 22.** Use Node 22 (the Dockerfile does). Node 20 and earlier have no global `navigator`, which broke a test (`src/visit-ping.js` now reads it through `globalThis`), and the Capacitor tools for the mobile apps need Node 22 too. Check with `node -v` on the server.
+- **Stale `node_modules`.** After pulling a change to `package.json`, run `npm ci`. The Capacitor packages are development dependencies only (the web app does not import them), so a server that installs with `--omit=dev` is fine.
+
+When the site does not change after a deploy, read the first failing line of the build or `update-live.sh` output: a failing test, a failed install or a failed migration all stop the new version.
+
 ### Coolify deployment and discovery synchronization
 
 **Automatic deploys and migrations.** Pushing to `main` can deploy and migrate the live server with no manual step, in either of two ways:
