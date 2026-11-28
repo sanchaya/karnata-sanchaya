@@ -232,3 +232,7 @@ The atlas "Compare two years" button is hidden because it is little used. The fe
 ## Timeline cards: category at the bottom
 
 Each timeline story card shows year, title, then its category at the bottom (with a "+N" count for grouped cards). Research-candidate cards show no category line ("research candidate, not yet published") to save space; their colour and the map layer already mark them.
+
+## Maps fill their column
+
+A map beside a taller column used to stop at a fixed height and leave white space (Rain and climate, Press, Poets and writers, Education, Epigraphy). The cause: the map's inline `height:100%` overrode the CSS height, so it fell back to a 420 px minimum while the column beside it was taller. Now the layout stretches, the map column is a flex column, and the Leaflet box takes the rest (`flex:1 1 auto; height:auto!important`), with a minimum height; below 900 px it goes back to a fixed height. `src/MapAutoSize.jsx` (a child of the map) calls `invalidateSize()` through a `ResizeObserver` so the tiles fill the box when the column's height changes (for example when a district is picked). New map pages should use the same pattern. Checked at 1400 px and 390 px; the other map pages (People, Relations, Coins, Freedom, District history, Geography) already fill their rows, and Who ruled here has the map plus a mini chart in its left column, so it needs nothing.

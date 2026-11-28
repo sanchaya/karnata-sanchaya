@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { CircleMarker, MapContainer, Popup, TileLayer, useMap } from 'react-leaflet'
 import 'leaflet/dist/leaflet.css'
 import { EDUCATION_CATEGORIES, EDUCATION_KINDS, educationAccessed, educationInstitutions } from './data/education'
+import MapAutoSize from './MapAutoSize'
 import './education.css'
 
 const copy={
@@ -59,7 +60,7 @@ export default function EducationPage({locale='kn'}){
     <section className="education-layout">
       <div className="education-map"><MapContainer center={[14.8,76.2]} zoom={7} scrollWheelZoom={false} style={{height:'100%',minHeight:420}}>
         <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
-        <Focus target={focus}/>
+        <MapAutoSize/><Focus target={focus}/>
         {rows.map(r=>{const town=r.precision==='town',sel=r.id===focusId;return <CircleMarker key={r.id} center={[r.lat,r.lng]} radius={sel?11:r.kind==='university'?6:7} pathOptions={{color:town?'#c98f1a':'#fff',weight:town?3:1.5,fillColor:KIND_COLOR[r.kind]||'#555',fillOpacity:.9}} eventHandlers={{click:()=>setFocusId(r.id)}}>
           <Popup><strong>{text(r.name,locale)}</strong><br/>{yearOf(r)?`${(typeof r.foundedText==='object'?text(r.foundedText,locale):r.foundedText)||yearOf(r)}`:''}<br/><small>{text(r.place,locale)}, {r.district}</small></Popup></CircleMarker>})}
       </MapContainer><small className="press-note">{t.legend}</small></div>

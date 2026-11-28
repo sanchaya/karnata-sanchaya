@@ -5,6 +5,7 @@ import { atlasData } from './data/atlas'
 import { AUTHOR_ROLES, kannadaAuthors } from './data/kannada-authors'
 import { awardsByAuthorId } from './data/sahitya-akademi-kannada'
 import SahityaAwards from './SahityaAwards'
+import MapAutoSize from './MapAutoSize'
 import './authors.css'
 
 const copy={
@@ -78,7 +79,7 @@ export default function AuthorsPage({locale='kn'}){
     <section className="authors-layout">
       <div className="authors-map"><MapContainer center={[14.8,76.2]} zoom={7} scrollWheelZoom={false} style={{height:'100%',minHeight:420}}>
         <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
-        <Focus target={focus}/>
+        <MapAutoSize/><Focus target={focus}/>
         {rows.map(a=>{const uncertain=a.birth.precision!=='place';const sel=a.id===focusId;return <CircleMarker key={a.id} center={[a.birth.lat,a.birth.lng]} radius={sel?11:a.gender==='female'?8:6} pathOptions={{color:uncertain?'#c98f1a':'#fff',weight:uncertain?3:1.5,fillColor:COLOR[a.gender],fillOpacity:.9}} eventHandlers={{click:()=>setFocusId(a.id)}}>
           <Popup><strong>{text(a.name,locale)}</strong><br/>{text(a.birth.place,locale)}<br/><small>{a.works.slice(0,3).map(x=>(kn?x.kn:null)||x.en).join(' · ')}</small></Popup></CircleMarker>})}
       </MapContainer><small className="press-note">{t.legend}</small></div>

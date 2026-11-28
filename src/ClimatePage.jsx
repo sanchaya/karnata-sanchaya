@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { GeoJSON, MapContainer, TileLayer } from 'react-leaflet'
 import 'leaflet/dist/leaflet.css'
 import { loadDistricts } from './DynastyAreasLayer'
+import MapAutoSize from './MapAutoSize'
 import { lastYears, niceTicks, trendSummary } from './climate-stats'
 import './climate.css'
 
@@ -133,6 +134,7 @@ export default function ClimatePage({locale='kn'}){
     <section className="climate-layout">
       <div className="climate-map"><MapContainer center={[14.8,76.2]} zoom={7} scrollWheelZoom={false} style={{height:'100%',minHeight:380}}>
         <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
+        <MapAutoSize/>
         {geo&&<GeoJSON key={`${year}-${mapKey}-${district}`} data={geo} style={style} onEachFeature={onEach}/>}
       </MapContainer><div className="climate-legend"><span style={{background:'#8e3d12'}}/><span style={{background:'#c97f2a'}}/><span style={{background:'#e0b25a'}}/><span style={{background:'#b9d6a8'}}/><span style={{background:'#4b8bd0'}}/><span style={{background:'#1f4e8c'}}/><small>{t.legend}</small></div></div>
       <div className="climate-side">

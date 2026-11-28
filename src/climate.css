@@ -4,8 +4,10 @@
 .climate-controls label{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--sanchaya-muted)}
 .climate-controls select{padding:7px 10px;border:1px solid var(--sanchaya-border);border-radius:10px;background:#fff;font-size:14px}
 .climate-year{flex:1 1 280px}.climate-year input{flex:1;min-width:120px}.climate-year b{min-width:3em;color:var(--sanchaya-ink)}
-.climate-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1fr);gap:16px;align-items:start}
-.climate-map .leaflet-container{height:min(66vh,600px);min-height:380px;border-radius:14px;border:1px solid var(--sanchaya-border)}
+.climate-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1fr);gap:16px;align-items:stretch}
+/* The map column is as tall as the side column, so the map fills the section instead of stopping short. */
+.climate-map{display:flex;flex-direction:column;min-width:0}
+.climate-map .leaflet-container{flex:1 1 auto;height:auto!important;min-height:min(66vh,600px);border-radius:14px;border:1px solid var(--sanchaya-border)}
 .climate-legend{display:flex;align-items:center;gap:0;margin-top:6px}.climate-legend span{width:26px;height:12px}.climate-legend small{margin-left:10px;color:var(--sanchaya-muted);font-size:12px}
 .climate-side h3{margin:0 0 8px;font-size:20px}
 .climate-seasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -17,7 +19,7 @@
 .climate-temps{font-size:14px;line-height:1.55;margin:10px 0}
 .climate-chart{margin-top:6px}.climate-chart strong{font-size:14px}.climate-chart svg{display:block;width:100%;height:150px;margin:6px 0 2px;background:#fafafa;border-radius:8px}.climate-chart rect{cursor:pointer}.climate-chart small{color:var(--sanchaya-muted);font-size:12px}
 .climate-note{margin-top:12px}
-@media(max-width:900px){.climate-layout{grid-template-columns:1fr}}
+@media(max-width:900px){.climate-layout{grid-template-columns:1fr}.climate-map .leaflet-container{min-height:380px;height:min(60vh,460px)!important;flex:none}}
 
 .climate-trend{margin-top:26px;padding-top:18px;border-top:1px solid var(--sanchaya-border)}
 .climate-trend h3{margin:0 0 4px;font-size:22px}

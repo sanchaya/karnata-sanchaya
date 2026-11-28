@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { CircleMarker, MapContainer, Popup, TileLayer } from 'react-leaflet'
+import MapAutoSize from './MapAutoSize'
 import { atlasData } from './data/atlas'
 import { genderStats, placeGroups, pressPeople } from './periodicals'
 import PrintingHistory from './PrintingHistory'
@@ -49,7 +50,7 @@ export default function PressExplorer({locale}){
       <input type="range" min={MIN} max={MAX} value={to} onChange={e=>setTo(Math.max(from,Number(e.target.value)))} aria-label={kn?'ವರ್ಷದ ಮಿತಿ':'Last year'}/>
       <button type="button" onClick={()=>{setFrom(MIN);setTo(MAX)}}>{kn?'ಎಲ್ಲ ವರ್ಷ':'All years'}</button></section>
     <section className="press-layout"><div className="press-map"><MapContainer center={[14.8,76.2]} zoom={7} scrollWheelZoom={false} style={{height:'100%',minHeight:420}}>
-      <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
+      <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/><MapAutoSize/>
       {groups.map(g=>{const w=g.items.filter(splitWomen).length;const r=n=>3+Math.min(Math.sqrt(n)*1.8,22);const pop=<Popup><strong>{g.place?.[locale]||g.place?.kn}</strong><br/>{g.items.length} {kn?'ಪತ್ರಿಕೆಗಳು':'titles'}{w?` · ${w} ${kn?'ಮಹಿಳಾ ಸಂಪಾದಕರೊಂದಿಗೆ (ಅಂದಾಜು)':'with a woman editor (inferred)'}`:''}<ul className="press-pop">{g.items.slice(0,8).map(i=><li key={i.id}>{i.name[locale]||i.name.kn} {Number.isFinite(i.date?.from)?`(${i.date.from})`:''}</li>)}</ul>{g.items.length>8&&<small>+{g.items.length-8}</small>}</Popup>;return <span key={g.key}><CircleMarker center={g.coords} radius={r(g.items.length)} pathOptions={{color:'#2f5f9e',weight:1,fillColor:'#2f5f9e',fillOpacity:.35}}>{pop}</CircleMarker>{w>0&&<CircleMarker center={g.coords} radius={r(w)} pathOptions={{color:'#7a2f4d',weight:1,fillColor:'#a43d72',fillOpacity:.8}}>{pop}</CircleMarker>}</span>})}
     </MapContainer><small className="press-note">{kn?'ನೀಲಿ ವೃತ್ತ = ಪತ್ರಿಕೆಗಳ ಸಂಖ್ಯೆ; ಒಳಗಿನ ನೇರಳೆ ವೃತ್ತ = ಮಹಿಳಾ ಸಂಪಾದಕರಿರುವ ಪತ್ರಿಕೆಗಳು (ಅಂದಾಜು).':'Blue circle = number of titles; magenta circle inside = titles with a woman editor (inferred).'} {noLocation>0&&`${noLocation} ${kn?'ಪತ್ರಿಕೆಗಳಿಗೆ ಸ್ಥಳ ಇಲ್ಲ.':'titles have no place yet.'}`}</small></div>
       <aside className="press-side"><Bars data={stats.editors} kn={kn} title={kn?'ಸಂಪಾದಕರು (ವ್ಯಕ್ತಿಗಳು)':'Editors (people)'}/><Bars data={stats.publishers} kn={kn} title={kn?'ಪ್ರಕಾಶಕರು (ವ್ಯಕ್ತಿ/ಸಂಸ್ಥೆ)':'Publishers (people and bodies)'}/>

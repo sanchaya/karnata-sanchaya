@@ -9,9 +9,9 @@
 .authors-chips button.on{border-color:#c8d0ff;background:var(--sanchaya-active);color:var(--sanchaya-blue);font-weight:700}
 .authors-chips button.women.on{border-color:#e6a9cb;background:#fbeef5;color:#a43d72}
 .authors-filters input[type=search]{flex:1 1 220px;min-width:0;padding:8px 12px;border:1px solid var(--sanchaya-border);border-radius:10px}
-.authors-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,1fr);gap:16px;align-items:start}
-.authors-map{position:sticky;top:12px;min-width:0}
-.authors-map .leaflet-container{height:min(72vh,680px);min-height:420px;border-radius:14px;border:1px solid var(--sanchaya-border)}
+.authors-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,1fr);gap:16px;align-items:stretch}
+.authors-map{display:flex;flex-direction:column;min-width:0}
+.authors-map .leaflet-container{flex:1 1 auto;height:auto!important;min-height:420px;border-radius:14px;border:1px solid var(--sanchaya-border)}
 .authors-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-height:min(72vh,680px);overflow:auto;padding-right:4px}
 .author-card{border:1px solid var(--sanchaya-border);border-left:6px solid #2f5f9e;border-radius:12px;padding:12px 14px;background:#fff}
 .author-card.female{border-left-color:#a43d72;background:linear-gradient(90deg,#fbeef5,#fff 40%)}
@@ -30,7 +30,7 @@
 .author-actions details{font-size:13px}.author-actions details ul{margin:6px 0 0;padding-left:18px;color:var(--sanchaya-muted)}
 .authors-empty{padding:18px;color:var(--sanchaya-muted)}
 .authors-foot{margin-top:16px}
-@media(max-width:900px){.authors-layout{grid-template-columns:1fr}.authors-map{position:static}.authors-list{max-height:none}}
+@media(max-width:900px){.authors-layout{grid-template-columns:1fr}.authors-map .leaflet-container{flex:none;height:min(60vh,460px)!important}.authors-list{max-height:none}}
 .author-atlas a,.author-works a{color:#2b3a8c;font-weight:600}
 .author-atlas{font-size:13px!important}
 .authors-others{margin:14px 0;font-size:14px}.authors-others ul{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;padding:8px 0 0;margin:0}
