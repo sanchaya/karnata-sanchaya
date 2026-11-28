@@ -1,6 +1,9 @@
 // Features worth pointing readers to. Add the newest first; an item is "seen" once the reader opens it or visits its page.
 // `view` is the page hash, `href` where "Try it" goes, `param` (optional) a query string the visit must carry to count.
 export const WHATS_NEW=[
+  {id:'education',view:'education',href:'#education',date:'2026-11-28',
+    kn:['ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು (ಹೊಸ ಪುಟ)','ಹತ್ತನೇ ಶತಮಾನದ ಸಾಲೋಟಗಿ ಕಾಲೇಜಿನಿಂದ ಇಂದಿನ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳವರೆಗೆ, ಸ್ಥಾಪನೆ ಮತ್ತು ಸ್ಥಳದೊಂದಿಗೆ ನಕ್ಷೆಯಲ್ಲಿ.'],
+    en:['Educational institutions and universities (new page)','From the Salotgi college of the tenth century to today’s universities, with founding year and place on a map.']},
   {id:'rain-climate',view:'climate',href:'#climate',date:'2026-11-28',
     kn:['ಮಳೆ ಮತ್ತು ಹವಾಮಾನ (ಹೊಸ ಪುಟ)','ಜಿಲ್ಲೆವಾರು ಮಳೆ ಮತ್ತು ತಾಪಮಾನ, ೧೯೮೧ರಿಂದ: ವರ್ಷ ಆರಿಸಿ, ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಎಷ್ಟು ಹೆಚ್ಚು ಅಥವಾ ಕಡಿಮೆ ಎಂದು ನಕ್ಷೆಯಲ್ಲಿ ನೋಡಿ.'],
     en:['Rain and climate (new page)','District rainfall and temperature since 1981: pick a year and see on the map how far above or below normal it was.']},

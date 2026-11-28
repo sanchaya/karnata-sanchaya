@@ -87,6 +87,10 @@ npm run publish:static
 Commit the generated publication artifacts before the Pages build. Live Admin
 edits do not appear on GitHub Pages until this approved export occurs.
 
+## Educational institutions
+
+`#education` maps 87 universities, institutes and older centres of learning (the Salotgi college, Sringeri, the Bidar madrasa, Central College and others) with founding year and place, each with its source. See `docs/education.md`.
+
 ## Rain and climate
 
 `#climate` shows district rainfall and temperature since 1981 against the 1991–2020 normal, from NASA POWER (modelled, not gauge data). See `docs/land-climate.md` for sources, the crop-data plan and what is still needed.

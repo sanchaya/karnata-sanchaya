@@ -168,6 +168,10 @@ District rainfall and temperature on the Rain and climate page (`public/data/cli
 
 The list of Kannada award winners (1955 to 2025: main award, translation, Bhasha Samman, Bala Sahitya Puraskar and Yuva Puraskar) on the Sahitya Akademi awards tab comes from a CSV supplied by the owner (`src/data/imports/sahitya-akademi-kannada.csv`, read by `scripts/import-sahitya-akademi.mjs`). Winner names, years and work titles are plain facts about public awards, recorded in our own table. The file's festival columns (whether a winner was matched by name to the speaker lists of five literature festivals) are the file author's own analysis and are shown as such. **Owner action:** record where the list was compiled from, confirm that the festival analysis may be published, and spell out the festival codes (BLF, BPF, KLF) the file uses.
 
+### 3.16 Educational institutions and universities
+
+The Education page uses names, founding years, towns and map points (facts) for Karnataka's universities and institutes from Wikipedia's "List of universities in Karnataka" and the articles it links, with Kannada names and some points from Wikidata (CC0), read by `scripts/import-karnataka-universities.mjs`. The historical entries (Salotgi college, Sringeri, Mahmud Gawan Madrasa, Central College and others) are written in our own words from articles that were opened, each cited on its card; the Salotgi account relies on A. S. Altekar's *Education in Ancient India* as quoted by Wikipedia, and the book itself has not been opened. Wikipedia prose is CC BY-SA 4.0; only facts are used, and anyone copying our notes should credit Wikipedia. A year in the list is not a verified date. Still to add from official lists (UGC, AISHE): colleges and schools.
+
 ## 4. How to cite
 
 > Karnataka Historical Atlas (Sanchaya, Sanchi Foundation). *<record or page title>*. https://karnata.sanchaya.net/<page>.
