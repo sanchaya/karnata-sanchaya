@@ -6,6 +6,10 @@ The **Rain and climate** page (Nature menu; `src/ClimatePage.jsx`, data `public/
 
 Refresh with `node scripts/import-nasa-power.mjs` (about a minute; set `POWER_END_YEAR` for the last full year). It needs the network and is not part of `npm run build` or the tests.
 
+## The last 30 years section
+
+Under the map, a section shows the last 30 years (1995–2024) for the chosen district or for Karnataka (the average of the districts): four figures (the 30-year average with its spread, the wettest year, the driest year, and how many years were excess, normal or deficient), then three charts: **yearly rainfall** with the average line, the **difference from the 30-year average in percent** with the IMD ±20% limits, and **rain by season** stacked (south-west monsoon, north-east monsoon, pre-monsoon, winter). The sums live in `src/climate-stats.js` (tested in `test/climate.test.js`). Each year is compared with the average of those same 30 years, while the map above uses the 1991–2020 normal; the page says so. Thirty years are too few for a climate trend, and the page says that too.
+
 ## What the numbers are, and are not
 
 - **Source:** NASA POWER monthly point data, API v2.10.1, at the centre of each district (area-weighted centroid of the largest polygon). It is a **modelled** product on a grid about 0.5° (50 km) wide, **not** rain-gauge or IMD station records. Sanity checks: coast about 3,600 mm a year, Ghats districts 2,200–3,000, Bengaluru about 860, Ballari about 600, Bidar about 870.

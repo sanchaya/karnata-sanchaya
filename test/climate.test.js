@@ -32,3 +32,17 @@ test('climate page: wired in, with the caveat and the licence entry',async()=>{
   const { LICENCES }=await import('../src/data/licences.js')
   assert.equal(LICENCES.find(i=>i.id==='nasa-power').used,'data')
 })
+
+test('climate stats: the 30-year window, departures, extremes and axis ticks are right',async()=>{
+  const { departureClass, lastYears, trendSummary, niceTicks, mean }=await import('../src/climate-stats.js')
+  const rows=Array.from({length:44},(_,i)=>({y:1981+i,year:1000+(i%2?200:-200)}))
+  const window=lastYears(rows)
+  assert.equal(window.length,30);assert.equal(window[0].y,1995);assert.equal(window[29].y,2024)
+  const s=trendSummary(window)
+  assert.equal(s.average,1000);assert.equal(s.wettest.year,1200);assert.equal(s.driest.year,800)
+  assert.equal(s.classes.excess,15,'+20% exactly counts as excess');assert.equal(s.classes.deficient,15,'-20% exactly counts as deficient');assert.equal(s.classes.normal,0)
+  assert.equal(departureClass(19.9),'normal');assert.equal(departureClass(20),'excess');assert.equal(departureClass(-20),'deficient');assert.equal(departureClass(-60),'large')
+  assert.equal(Math.round(mean(s.rows.map(r=>r.departure))),0,'departures from the window’s own average sum to zero')
+  assert.deepEqual(niceTicks(1100),[0,250,500,750,1000,1250])
+  assert.ok(niceTicks(3609)[niceTicks(3609).length-1]>=3609)
+})
