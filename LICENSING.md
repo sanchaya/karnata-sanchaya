@@ -154,6 +154,7 @@ Production dependencies and their licences (from `package.json`; transitive depe
 | **jquery.ime 0.2** (Wikimedia) | **GPL-2.0-or-later OR MIT** | used under the MIT option; the project's Kannada transliteration rule for it is MIT |
 | mariadb (Node connector) | LGPL-2.1-or-later | server only, used as an unmodified library |
 | d3-geo, topojson-client, world-atlas | ISC | the Globe page; world-atlas packages Natural Earth land outlines, which are public domain (§3.7) |
+| maplibre-gl 6 | BSD-3-Clause | draws the Globe page, as Palimpsest does; its worker file is served from this site, so the script policy needs no change |
 
 PolyForm Noncommercial applies to the project's own code, not to these packages, which keep their licences.
 

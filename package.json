@@ -49,6 +49,7 @@
     "jquery": "^3.7.1",
     "jquery.ime": "^0.2.0-2",
     "leaflet": "latest",
+    "maplibre-gl": "^6.20.0",
     "mariadb": "^3.5.3",
     "multer": "^2.2.0",
     "react": "latest",

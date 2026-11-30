@@ -39,3 +39,10 @@ test('Palimpsest is credited as a resource and only linked, never copied',async(
   assert.ok(c&&c.contribution.en&&c.contribution.kn&&/CC BY-SA/.test(c.contribution.en)&&/not copied/.test(c.contribution.en))
   assert.match(await read('LICENSING.md'),/3\.18 Palimpsest/)
 })
+
+test('the globe is drawn by MapLibre with its worker served from this site, so the script policy stays strict',async()=>{
+  const page=await read('src/GlobePage.jsx'),app=await read('server/app.js')
+  assert.match(page,/from 'maplibre-gl'/);assert.match(page,/maplibre-gl-worker\.mjs\?url/);assert.match(page,/setWorkerUrl\(workerUrl\)/);assert.match(page,/projection:\{type:'globe'\}/)
+  const policy=app.match(/'Content-Security-Policy':"([^"]+)"/)[1]
+  assert.equal(policy.match(/script-src ([^;]*)/)[1],"'self'");assert.doesNotMatch(policy,/blob:|unsafe-eval/)
+})
