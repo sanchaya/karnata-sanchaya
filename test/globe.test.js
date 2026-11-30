@@ -28,3 +28,14 @@ test('the ruler credits the design it follows and the dependency licences are re
   const doc=await read('LICENSING.md')
   assert.match(doc,/d3-geo, topojson-client, world-atlas/);assert.match(doc,/bebhuvan\/Palimpsest/)
 })
+
+test('Palimpsest is credited as a resource and only linked, never copied',async()=>{
+  const { PALIMPSEST_LINKS } = await import('../src/data/palimpsest-links.js')
+  const { collaborations } = await import('../src/data/collaborations.js')
+  const all=[...PALIMPSEST_LINKS.dynasties,...PALIMPSEST_LINKS.stories]
+  assert.equal(all.length,21);assert.equal(new Set(all.map(x=>x.url)).size,21)
+  assert.ok(all.every(x=>/^https:\/\/palimpsest\.world\/(polity|dossier|trail)\/[a-z0-9-]+$/.test(x.url)&&x.title))
+  const c=collaborations.find(x=>x.id==='collaboration-palimpsest-world-atlas')
+  assert.ok(c&&c.contribution.en&&c.contribution.kn&&/CC BY-SA/.test(c.contribution.en)&&/not copied/.test(c.contribution.en))
+  assert.match(await read('LICENSING.md'),/3\.18 Palimpsest/)
+})

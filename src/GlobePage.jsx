@@ -4,6 +4,7 @@ import { feature } from 'topojson-client'
 import land50 from 'world-atlas/land-50m.json'
 import { relationColors, relationRecords } from './GlobalRelationsExplorer'
 import TimeRuler from './TimeRuler'
+import { PALIMPSEST_LINKS } from './data/palimpsest-links'
 import { timeEras } from './time-eras'
 import './globe.css'
 // An orthographic globe of the atlas's dated global relations (trade, diplomacy, travel, war, political ties, territory).
@@ -14,10 +15,12 @@ const copy={
   kn:{title:'ಸಂಬಂಧಗಳ ಭೂಗೋಳ',intro:'ವರ್ಷ ಆರಿಸಿ ಭೂಗೋಳವನ್ನು ತಿರುಗಿಸಿ: ಆ ಕಾಲದ ಕರ್ನಾಟಕದ ವ್ಯಾಪಾರ, ರಾಜತಾಂತ್ರಿಕ, ಪ್ರಯಾಣ, ಯುದ್ಧ ಮತ್ತು ರಾಜಕೀಯ ಸಂಬಂಧಗಳು. ಸಂಬಂಧದ ಮೇಲೆ ಒತ್ತಿದರೆ ಭೂಗೋಳ ಅತ್ತ ತಿರುಗುತ್ತದೆ.',
     cats:{trade:'ವ್ಯಾಪಾರ',diplomacy:'ರಾಜತಾಂತ್ರಿಕ',travel:'ಪ್ರಯಾಣ, ಜ್ಞಾನ',war:'ಯುದ್ಧ',political:'ರಾಜಕೀಯ',territory:'ಪ್ರದೇಶ'},
     near:'ಈ ವರ್ಷದ ಸುತ್ತ',none:'ಈ ಕಾಲದ ಹತ್ತಿರ ಯಾವ ಸಂಬಂಧವೂ ದಾಖಲಾಗಿಲ್ಲ.',centre:'ಕರ್ನಾಟಕಕ್ಕೆ ತಿರುಗಿಸಿ',zoomIn:'ದೊಡ್ಡದು',zoomOut:'ಚಿಕ್ಕದು',aria:'ಸಂಬಂಧಗಳ ಭೂಗೋಳ; ಎಳೆದು ತಿರುಗಿಸಿ',year:'ವರ್ಷ',
+    more:'ವಿಶ್ವ ಇತಿಹಾಸ ಭೂಗೋಳದಲ್ಲಿ ಇನ್ನಷ್ಟು',moreIntro:'ಪ್ಯಾಲಿಂಪ್ಸೆಸ್ಟ್ (palimpsest.world) ಎಂಬ ಮುಕ್ತ ಯೋಜನೆಯ ಈ ಪುಟಗಳು ಕರ್ನಾಟಕದ ರಾಜವಂಶಗಳನ್ನು ಜಗತ್ತಿನ ಸಂದರ್ಭದಲ್ಲಿ ತೋರಿಸುತ್ತವೆ. ಪುಟಗಳು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿವೆ; ಅವುಗಳ ಬರಹವನ್ನು ನಾವು ನಕಲಿಸಿಲ್ಲ, ಕೊಂಡಿ ಮಾತ್ರ.',dyn:'ರಾಜವಂಶಗಳು ಮತ್ತು ರಾಜ್ಯಗಳು',stories:'ಕಥೆಗಳು ಮತ್ತು ಹಾದಿಗಳು',
     note:`ಸಂಬಂಧಗಳು ಈ ಭೂಪಟದ ದಾಖಲೆಗಳಿಂದ, ಇನ್ನೂ ಪರಿಶೀಲನೆಗೆ ಬಾಕಿ. ಹತ್ತಿರದ ಅವಧಿ: ±${WINDOW} ವರ್ಷ. ನೆಲ: ನ್ಯಾಚುರಲ್ ಅರ್ಥ್ (ಸಾರ್ವಜನಿಕ), ಇಂದಿನ ತೀರರೇಖೆ; ಗಡಿಗಳನ್ನು ಬರೆಯಿಲ್ಲ.`},
   en:{title:'Globe of connections',intro:'Pick a year and turn the globe: Karnataka’s trade, diplomatic, travel, war and political ties of that time. Press a connection to turn the globe towards it.',
     cats:{trade:'Trade',diplomacy:'Diplomacy',travel:'Travel and learning',war:'War',political:'Political',territory:'Territory'},
     near:'Around this year',none:'No connection is recorded near this year.',centre:'Turn to Karnataka',zoomIn:'Zoom in',zoomOut:'Zoom out',aria:'Globe of connections; drag to turn',year:'Year',
+    more:'More on a world-history globe',moreIntro:'These pages of Palimpsest (palimpsest.world), an open project, place Karnataka’s dynasties in a world setting. They are in English; we link to them and have not copied their text.',dyn:'Dynasties and realms',stories:'Stories and trails',
     note:`Connections are the atlas's own records, not yet reviewed. Window: within ${WINDOW} years of the year read. Land: Natural Earth (public domain), modern coastlines; the globe draws no borders.`}
 }
 const span=r=>{const from=r.date?.from??r.year,to=r.date?.to??from;return [from,Math.max(from,to)]}
@@ -68,10 +71,12 @@ export default function GlobePage({locale='kn'}){
         <div className="globe-cats" role="group">{Object.keys(t.cats).map(c=><button key={c} type="button" aria-pressed={!off.has(c)} className={off.has(c)?'off':''} onClick={()=>setOff(s=>{const n=new Set(s);n.has(c)?n.delete(c):n.add(c);return n})}><i style={{background:relationColors[c]}}/>{t.cats[c]}</button>)}</div>
         <h3>{t.near} · {format(year)}</h3>
         {active.length===0?<p className="globe-none">{t.none}</p>:<ul className="globe-list">{active.slice(0,14).map(r=><li key={r.id}><button type="button" className={picked===r.id?'on':''} onClick={()=>choose(r)}><i style={{background:relationColors[r.category]}}/><span>{text(r.name,locale)}</span><small>{format(span(r)[0])}{span(r)[1]>span(r)[0]?` – ${format(span(r)[1])}`:''}</small></button></li>)}</ul>}
-        {active.length>14&&<p className="globe-more">+{active.length-14}</p>}
+        {active.length>14&&<p className="globe-count">+{active.length-14}</p>}
       </aside>
     </div>
     <section className="globe-ruler"><TimeRuler year={year} min={min} max={max} onChange={setYear} format={format} marks={marks} eras={timeEras(locale)} ariaLabel={t.year} onMark={m=>{const r=records.find(x=>x.id===m.id);if(r)choose(r)}} locale={locale}/></section>
+    <section className="globe-more"><h3>{t.more}</h3><p>{t.moreIntro}</p>
+      {[['dyn',PALIMPSEST_LINKS.dynasties],['stories',PALIMPSEST_LINKS.stories]].map(([k,list])=><div key={k}><h4>{t[k]}</h4><ul>{list.map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer">{x.title}</a></li>)}</ul></div>)}</section>
     <p className="globe-note">{t.note}</p>
   </main>
 }

@@ -231,3 +231,13 @@ These could not be confirmed from the repository and should be settled with coun
 8. **Logos:** confirm that the Sanchaya and Sanchi Foundation logos and the donation QR may be published in the public repository.
 9. **Public repository:** the repository and the GitHub Pages site are public. A non-commercial licence makes the source
    *available*, not open source in the OSI sense; say so in the README.
+
+### 3.18 Palimpsest (palimpsest.world), linked and credited
+
+Palimpsest, an open world-history globe by Bhuvanesh (code at github.com/bebhuvan/Palimpsest), is listed among the atlas's acknowledged resources. Its software is MIT (the year ruler follows its design, §3.12). Its writing, story dossiers, trails and compiled data are **CC BY-SA 4.0** (share-alike), and the licence file says third-party material inside it keeps its own licence (Wikipedia text CC BY-SA, Cliopatria borders CC BY 4.0, Wikidata CC0, museum images by their own terms).
+
+- **What the atlas does:** the Globe page links to 12 Palimpsest realm pages and 9 story or trail pages about Karnataka and India, with each page's own title. Links are pointers; no text, data or image is copied.
+- **Why nothing is copied:** CC BY-SA requires an adaptation to be offered under the same licence, and this atlas's data is under CC BY-NC-SA, which adds a non-commercial condition that BY-SA does not allow. Merging would breach one licence or the other.
+- **To reuse more:** ask the author for written permission, or take the underlying open datasets directly from their own publishers (for example Cliopatria borders and Reba, Reitsma and Seto city data, both CC BY 4.0), with their credit lines.
+- Being listed as a resource is an acknowledgement, not a claim that the author has agreed to anything.
+

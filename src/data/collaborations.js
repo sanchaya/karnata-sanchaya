@@ -33,6 +33,12 @@ export const collaborations=[
     contactPath:'#research',review:review('published'),
   },
   {
+    id:'collaboration-palimpsest-world-atlas',name:name('Palimpsest, an open world-history globe (Bhuvanesh)','ಪ್ಯಾಲಿಂಪ್ಸೆಸ್ಟ್, ಮುಕ್ತ ವಿಶ್ವ ಇತಿಹಾಸ ಭೂಗೋಳ (ಭುವನೇಶ್)'),entityKind:'individual',stage:'complete',
+    collaborationType:'open-world-history-resource',url:'https://palimpsest.world/',
+    contribution:name('Acknowledged as an open historical globe whose year-ruler timeline inspired ours (its code is MIT) and whose realm, story and trail pages on Karnataka and India we link to from the Globe page. Its own writing and compiled data are CC BY-SA 4.0 and are linked, not copied, because share-alike cannot be merged into this atlas’s non-commercial terms; any reuse waits for the author’s written permission.','ಇದರ ವರ್ಷ-ಮಾಪಕ ಕಾಲರೇಖೆ ನಮ್ಮ ವಿನ್ಯಾಸಕ್ಕೆ ಸ್ಫೂರ್ತಿ (ಇದರ ಸಂಕೇತ MIT), ಮತ್ತು ಕರ್ನಾಟಕ ಹಾಗೂ ಭಾರತದ ರಾಜ್ಯ, ಕಥೆ, ಹಾದಿ ಪುಟಗಳಿಗೆ ಭೂಗೋಳ ಪುಟದಿಂದ ಕೊಂಡಿ ನೀಡಲಾಗಿದೆ. ಇದರ ಬರಹ ಮತ್ತು ಸಂಕಲಿತ ದತ್ತಾಂಶ CC BY-SA 4.0; ಅವುಗಳನ್ನು ನಕಲಿಸದೆ ಕೊಂಡಿಯಾಗಿ ಮಾತ್ರ ನೀಡಲಾಗಿದೆ, ಏಕೆಂದರೆ ಶೇರ್-ಅಲೈಕ್ ಈ ಅಟ್ಲಾಸ್‌ನ ವಾಣಿಜ್ಯೇತರ ನಿಯಮಗಳೊಂದಿಗೆ ಬೆರೆಯುವುದಿಲ್ಲ; ಮರುಬಳಕೆ ಲೇಖಕರ ಲಿಖಿತ ಅನುಮತಿಯ ನಂತರ ಮಾತ್ರ.'),
+    contactPath:'#globe',review:review('published'),
+  },
+  {
     id:'collaboration-sanchaya-steward',name:name('Sanchaya','ಸಂಚಯ'),entityKind:'organization',stage:'steward',
     collaborationType:'platform-stewardship',url:'https://sanchaya.org/',
     contribution:name('Product stewardship, Kannada-first digital knowledge practice and community coordination.','ಉತ್ಪನ್ನದ ಮಾರ್ಗದರ್ಶನ, ಕನ್ನಡ-ಪ್ರಥಮ ಡಿಜಿಟಲ್ ಜ್ಞಾನ ಪದ್ಧತಿ ಮತ್ತು ಸಮುದಾಯ ಸಂಯೋಜನೆ.'),
