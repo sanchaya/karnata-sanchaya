@@ -11,7 +11,7 @@ const NORMAL=[1991,2020]
 const SEASONS=['sw','ne','pre','win']
 const copy={
   kn:{
-    eyebrow:'ಭೂಮಿ ಮತ್ತು ಹವಾಮಾನ',title:'ಕರ್ನಾಟಕದ ಮಳೆ ಮತ್ತು ತಾಪಮಾನ, ಜಿಲ್ಲೆವಾರು, ೧೯೮೧ರಿಂದ',
+    eyebrow:'ಭೂಮಿ ಮತ್ತು ಹವಾಮಾನ',title:'ಕರ್ನಾಟಕದ ಮಳೆ ಮತ್ತು ತಾಪಮಾನ, ಜಿಲ್ಲೆವಾರು',
     intro:'ವರ್ಷ ಮತ್ತು ಜಿಲ್ಲೆ ಆರಿಸಿ: ಆ ವರ್ಷ ಮಳೆ ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಎಷ್ಟು ಹೆಚ್ಚು ಅಥವಾ ಕಡಿಮೆ ಇತ್ತು. ಬೆಳೆ ಮತ್ತು ಮಳೆಯ ಹೋಲಿಕೆಗೆ ಇದು ಮೊದಲ ಹೆಜ್ಜೆ; ಬೆಳೆ ವಿವರಗಳು ಆಕರ ಕಡತಗಳು ಸಿಕ್ಕಂತೆ ಬರುತ್ತವೆ.',
     district:'ಜಿಲ್ಲೆ',all:'ಕರ್ನಾಟಕ (ಜಿಲ್ಲೆಗಳ ಸರಾಸರಿ)',year:'ವರ್ಷ',measure:'ನಕ್ಷೆಯಲ್ಲಿ',annual:'ವರ್ಷದ ಮಳೆ',sw:'ನೈಋತ್ಯ ಮಾನ್ಸೂನ್ (ಜೂನ್–ಸೆಪ್ಟೆಂಬರ್)',ne:'ಈಶಾನ್ಯ ಮಾನ್ಸೂನ್ (ಅಕ್ಟೋಬರ್–ಡಿಸೆಂಬರ್)',pre:'ಮಾನ್ಸೂನ್ ಪೂರ್ವ (ಮಾರ್ಚ್–ಮೇ)',win:'ಚಳಿಗಾಲ (ಜನವರಿ–ಫೆಬ್ರವರಿ)',
     rain:'ಮಳೆ',normal:'ಸಾಮಾನ್ಯ',departure:'ಸಾಮಾನ್ಯಕ್ಕಿಂತ',mm:'ಮಿ.ಮೀ.',tmax:'ಗರಿಷ್ಠ ತಾಪಮಾನ (ವರ್ಷದ ಸರಾಸರಿ)',tmin:'ಕನಿಷ್ಠ ತಾಪಮಾನ (ವರ್ಷದ ಸರಾಸರಿ)',vs:'ಸಾಮಾನ್ಯಕ್ಕಿಂತ',
@@ -25,12 +25,12 @@ const copy={
     th:{src:'ಆಕರ',span:'ಅವಧಿ',normal:'೧೯೯೧–೨೦೨೦ ಸರಾಸರಿ',r:'ಜಿಪಿಸಿಸಿಯೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆ (r)',bias:'ಜಿಪಿಸಿಸಿಗಿಂತ ವ್ಯತ್ಯಾಸ',years:'ಹೋಲಿಸಿದ ವರ್ಷ'},
     cmpNote:'r = ವರ್ಷದಿಂದ ವರ್ಷಕ್ಕೆ ಏರಿಳಿತ ಎಷ್ಟು ಒಂದೇ ರೀತಿ ಇದೆ (೧ = ಪೂರ್ತಿ ಒಂದೇ). ವ್ಯತ್ಯಾಸ = ಆ ಆಕರದ ಸರಾಸರಿ ಮೈನಸ್ ಜಿಪಿಸಿಸಿಯ ಸರಾಸರಿ, ಎರಡೂ ಇರುವ ವರ್ಷಗಳಲ್ಲಿ. ಜಿಪಿಸಿಸಿ ಇಲ್ಲಿ ಹೋಲಿಕೆಯ ಮೂಲ, ಅದು “ಸರಿ” ಎಂದು ಅರ್ಥವಲ್ಲ. ಮಳೆ ಮಾಪಕಗಳು ಕಡಿಮೆ ಇರುವ ಹಳೆಯ ವರ್ಷಗಳು ಹೆಚ್ಚು ಅನಿಶ್ಚಿತ.',
     caveatGauge:'ಜಿಪಿಸಿಸಿ ಮತ್ತು ಸಿಆರ್‌ಯು ಮಳೆ ಮಾಪಕಗಳ ಅಂಕಿಗಳನ್ನು ೦.೫° (ಸುಮಾರು ೫೦ ಕಿ.ಮೀ.) ಜಾಲಕ್ಕೆ ಇಂಟರ್‌ಪೋಲೇಟ್ ಮಾಡಿದ್ದು. ಜಿಲ್ಲೆಯ ಮೌಲ್ಯ ಅದರ ಒಳಗಿರುವ ಕೋಶಗಳ ಸರಾಸರಿ; ಯಾವುದೂ ಇಲ್ಲದಿದ್ದರೆ ಹತ್ತಿರದ ಕೋಶ. ಜಿಪಿಸಿಸಿಯಲ್ಲಿ ಕರ್ನಾಟಕಕ್ಕೆ ಪ್ರತಿ ಜಾಲಕೋಶದ ಮಳೆ ಮಾಪಕಗಳು ಸುಮಾರು ೧೯೩೦–೧೯೯೦ರ ನಡುವೆ ಹೆಚ್ಚು (೨–೫) ಮತ್ತು ೧೯೯೦ರ ನಂತರ ತೀರಾ ಕಡಿಮೆ (೦.೧–೦.೮); ಹಾಗಾಗಿ “ಮಳೆ ಮಾಪಕ ಆಧಾರಿತ” ಎಂಬುದು ಹಳೆಯ ದಾಖಲೆಗೆ ಹೆಚ್ಚು ಸರಿ, ಇತ್ತೀಚಿನ ವರ್ಷಗಳಿಗೆ ಕಡಿಮೆ. ಮೂರು ಆಕರಗಳು ಕೆಲವು ವರ್ಷಗಳಲ್ಲಿ ಒಪ್ಪುವುದಿಲ್ಲ (ಉದಾ. ೨೦೧೮): ಯಾವುದು ಸರಿ ಎಂದು ಇಲ್ಲಿ ಹೇಳುವುದಿಲ್ಲ. ಇವು ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಜಿಲ್ಲಾ ಅಂಕಿಗಳಲ್ಲ.',
-    legend:'ನಕ್ಷೆಯ ಬಣ್ಣ: ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಕಡಿಮೆ = ಕಂದು, ಹೆಚ್ಚು = ನೀಲಿ',chart:'ಜಿಲ್ಲೆಯ ವರ್ಷದ ಮಳೆ, ೧೯೮೧–',loading:'ಹವಾಮಾನ ದತ್ತಾಂಶ ಲೋಡ್ ಆಗುತ್ತಿದೆ…',failed:'ಹವಾಮಾನ ದತ್ತಾಂಶ ಲೋಡ್ ಆಗಲಿಲ್ಲ.',
+    legend:'ನಕ್ಷೆಯ ಬಣ್ಣ: ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಕಡಿಮೆ = ಕಂದು, ಹೆಚ್ಚು = ನೀಲಿ',chart:'ಜಿಲ್ಲೆಯ ವರ್ಷದ ಮಳೆ, ',loading:'ಹವಾಮಾನ ದತ್ತಾಂಶ ಲೋಡ್ ಆಗುತ್ತಿದೆ…',failed:'ಹವಾಮಾನ ದತ್ತಾಂಶ ಲೋಡ್ ಆಗಲಿಲ್ಲ.',
     caveat:'ಇವು ಮಳೆ ಮಾಪಕಗಳ ದಾಖಲೆ ಅಲ್ಲ. ನಾಸಾ ಪವರ್ ಎಂಬ ಮಾದರಿ ಉತ್ಪನ್ನದ ಮೌಲ್ಯಗಳು, ಪ್ರತಿ ಜಿಲ್ಲೆಯ ಮಧ್ಯದ ಒಂದು ಬಿಂದುವಿಗೆ ಸುಮಾರು ೦.೫ ಡಿಗ್ರಿ (೫೦ ಕಿ.ಮೀ.) ಜಾಲದಲ್ಲಿ. ಪಶ್ಚಿಮ ಘಟ್ಟದ ಬಳಿಯ ಜಿಲ್ಲೆಗಳು (ಉದಾ. ಮೈಸೂರು, ಚಾಮರಾಜನಗರ) ಹೆಚ್ಚು ತೇವವಾಗಿ ಕಾಣಬಹುದು. ಸ್ಥಳೀಯ ಅಥವಾ ಕೃಷಿ ನಿರ್ಧಾರಕ್ಕೆ ಬಳಸಬೇಡಿ; ಅದಕ್ಕೆ ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆ ಮತ್ತು ಕೆ.ಎಸ್.ಎನ್.ಡಿ.ಎಂ.ಸಿ ದಾಖಲೆ ನೋಡಿ. ಪರಿಶೀಲನೆ ಬಾಕಿ. ಕನ್ನಡ ಪಠ್ಯ ಸ್ಥಳೀಯ ಪರಿಶೀಲನೆ ಬಾಕಿ.',
     source:'ಆಕರ: ನಾಸಾ ಪವರ್ (power.larc.nasa.gov)',normalNote:'ಸಾಮಾನ್ಯ = ೧೯೯೧–೨೦೨೦ರ ಸರಾಸರಿ. ವರ್ಗ (ಹೆಚ್ಚು, ಸಾಮಾನ್ಯ, ಕಡಿಮೆ, ತೀರಾ ಕಡಿಮೆ) ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆಯ ಶೇಕಡಾ ಮಿತಿಗಳನ್ನು ಬಳಸುತ್ತದೆ.',
   },
   en:{
-    eyebrow:'Land and climate',title:'Karnataka rainfall and temperature by district, from 1981',
+    eyebrow:'Land and climate',title:'Karnataka rainfall and temperature by district',
     intro:'Pick a year and a district to see how far the rain was above or below normal. This is the first step towards setting crops beside rain; crop figures follow as the source files arrive.',
     district:'District',all:'Karnataka (average of districts)',year:'Year',measure:'On the map',annual:'Yearly rain',sw:'South-west monsoon (June–September)',ne:'North-east monsoon (October–December)',pre:'Pre-monsoon (March–May)',win:'Winter (January–February)',
     rain:'Rain',normal:'Normal',departure:'Against normal',mm:'mm',tmax:'Highest temperature (yearly mean)',tmin:'Lowest temperature (yearly mean)',vs:'against normal',
@@ -44,7 +44,7 @@ const copy={
     th:{src:'Source',span:'Years',normal:'1991–2020 average',r:'Agreement with GPCC (r)',bias:'Difference from GPCC',years:'Years compared'},
     cmpNote:'r = how closely the year-to-year ups and downs match (1 = identical). Difference = that source’s average minus GPCC’s, over the years both cover. GPCC is the reference here for comparison, which does not make it “right”. Early years, with few gauges, are the most uncertain.',
     caveatGauge:'GPCC and CRU TS rain-gauge figures are interpolated onto a 0.5 degree grid (about 50 km). A district’s value is the average of the grid cells inside it, or the nearest cell if none is. In GPCC the number of rain gauges per grid cell for Karnataka is highest between about 1930 and 1990 (2 to 5) and falls to about 0.1 to 0.8 after 1990, so “gauge-based” describes the older record best and the recent years less so. The three sources disagree in some years (2018, for example); this page does not say which is right. These are not the India Meteorological Department’s official district figures.',
-    legend:'Map colour: below normal = brown, above normal = blue',chart:'Yearly rain for the district, 1981–',loading:'Loading climate data…',failed:'The climate data could not be loaded.',
+    legend:'Map colour: below normal = brown, above normal = blue',chart:'Yearly rain for the district, ',loading:'Loading climate data…',failed:'The climate data could not be loaded.',
     caveat:'These are not rain-gauge records. They are values from NASA POWER, a modelled product, for one point at the centre of each district on a grid about 0.5 degrees (50 km) wide. Districts near the Western Ghats (for example Mysuru and Chamarajanagar) can read wetter than they are. Do not use them for local or farming decisions; for those use India Meteorological Department and KSNDMC records. Not yet reviewed. The Kannada text needs a native proofread.',
     source:'Source: NASA POWER (power.larc.nasa.gov)',normalNote:'Normal = the 1991–2020 average. The classes (excess, normal, deficient, large deficient) use the India Meteorological Department’s percentage limits.',
   },
@@ -147,7 +147,7 @@ function CompareSources({entities,name,year,t,locale}){
       </svg>
       <div className="climate-key">{active.map(k=><span key={k}><i style={{background:SRC_COLOR[k]}}/>{t.srcShort[k]}</span>)}</div></figure>
     <div className="climate-table-wrap"><table className="climate-table"><thead><tr><th>{t.th.src}</th><th>{t.th.span}</th><th>{t.th.normal}</th><th>{t.th.r}</th><th>{t.th.bias}</th><th>{t.th.years}</th></tr></thead>
-      <tbody>{active.map(stat).map(x=><tr key={x.k}><td><i className="climate-dot" style={{background:SRC_COLOR[x.k]}}/>{t.srcNames[x.k]}</td><td>{x.span}</td><td>{fmt(x.normal)} {t.mm}</td>
+      <tbody>{active.map(stat).map(x=><tr key={x.k}><td><i className="climate-dot" style={{background:SRC_COLOR[x.k]}}/>{t.srcShort[x.k]}</td><td>{x.span}</td><td>{fmt(x.normal)} {t.mm}</td>
         <td>{x.ref?'—':x.a?x.a.r.toFixed(2):'—'}</td><td>{x.ref?'—':x.a?`${x.a.bias>0?'+':''}${fmt(x.a.bias)} ${t.mm} (${x.a.biasPct>0?'+':''}${Math.round(x.a.biasPct)}%)`:'—'}</td><td>{x.ref?'—':x.a?`${x.a.n} (${x.a.from}–${x.a.to})`:'—'}</td></tr>)}</tbody></table></div>
     {gauges.length>0&&<figure><figcaption>{t.cmpGauge}</figcaption>
       <svg viewBox={`0 0 ${W} 120`} role="img" aria-label={t.cmpGauge}>
@@ -211,7 +211,7 @@ export default function ClimatePage({locale='kn'}){
         <h3>{district==='all'?t.all:district} · {shownYear} · {t.srcShort[src]}</h3>
         <div className="climate-seasons">{['year',...SEASONS].map(k=>{const pct=dep(row[k],selected.normal[k]);const c=category(pct);return <article key={k} className={k==='year'?'big':''}><strong>{k==='year'?t.annual:t[k]}</strong><b>{num(row[k],locale)} <small>{t.mm}</small></b><span>{t.normal}: {num(selected.normal[k],locale)} {t.mm}</span><i style={{background:CAT_COLOR[c]}}>{pct>0?'+':''}{Math.round(pct)}% · {t.cat[c]}</i></article>})}</div>
         <p className="climate-temps">{nasaRow?<><b>{t.tmax}:</b> {nasaRow.tmax.toFixed(1)}°C ({nasaRow.tmax-nasaNormal.tmax>=0?'+':''}{(nasaRow.tmax-nasaNormal.tmax).toFixed(1)}° {t.vs}) · <b>{t.tmin}:</b> {nasaRow.tmin.toFixed(1)}°C ({nasaRow.tmin-nasaNormal.tmin>=0?'+':''}{(nasaRow.tmin-nasaNormal.tmin).toFixed(1)}° {t.vs}) <small>(NASA POWER)</small></>:t.noTemp}</p>
-        <div className="climate-chart" role="img" aria-label={`${t.chart}${last}`}><strong>{t.chart}{last}</strong>
+        <div className="climate-chart" role="img" aria-label={`${t.chart}${first}–${last}`}><strong>{t.chart}{first}–{last}</strong>
           <svg viewBox="0 0 100 44" preserveAspectRatio="none"><line x1="0" x2="100" y1={40-(selected.normal.year/maxRain)*36} y2={40-(selected.normal.year/maxRain)*36} stroke="#1a1a2e" strokeDasharray="1.5 1" strokeWidth=".3"/>{selected.years.map((r,i)=><rect key={r.y} x={i*barW+barW*.1} width={barW*.8} y={40-(r.year/maxRain)*36} height={(r.year/maxRain)*36} fill={r.y===shownYear?'#1a1a2e':CAT_COLOR[category(dep(r.year,selected.normal.year))]} onClick={()=>setYear(r.y)}><title>{r.y}: {num(r.year,locale)} {t.mm}</title></rect>)}</svg>
           <small>{first} … {last} · {t.normal} ({NORMAL[0]}–{NORMAL[1]}): {num(selected.normal.year,locale)} {t.mm}</small></div>
       </div>
