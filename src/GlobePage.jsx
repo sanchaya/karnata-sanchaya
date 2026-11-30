@@ -16,17 +16,21 @@ import './globe.css'
 // The globe is drawn by MapLibre GL (as Palimpsest does) from our own GeoJSON: no tile server, and the worker is served from this site so the script policy stays strict.
 maplibregl.setWorkerUrl(workerUrl)
 const KARNATAKA=[76.2,14.7],WINDOW=40,LAND=feature(land50,land50.objects.land),GRATICULE=geoGraticule10()
+// Three steps of framing: Karnataka alone, India when a record reaches beyond Karnataka but stays in India, then wider only when a record goes beyond India.
+const BOX={karnataka:[[73.8,11.4],[78.7,18.6]],india:[[67.5,6],[98,37.5]]}
+const inside=(box,[lng,lat])=>lng>=box[0][0]&&lng<=box[1][0]&&lat>=box[0][1]&&lat<=box[1][1]
+const tierOf=r=>lonLat(r).every(c=>inside(BOX.karnataka,c))?0:lonLat(r).every(c=>inside(BOX.india,c))?1:2
 const SEAS=[{id:'arabian',lnglat:[62,13],en:'Arabian Sea',kn:'ಅರಬ್ಬೀ ಸಮುದ್ರ'},{id:'bengal',lnglat:[90,12],en:'Bay of Bengal',kn:'ಬಂಗಾಳ ಕೊಲ್ಲಿ'},{id:'indian',lnglat:[78,-12],en:'Indian Ocean',kn:'ಹಿಂದೂ ಮಹಾಸಾಗರ'}]
 const text=(v,l)=>v?.[l]||v?.en||v?.kn||''
 const copy={
-  kn:{title:'ಸಂಬಂಧಗಳ ಭೂಗೋಳ',intro:'ವರ್ಷ ಆರಿಸಿ ಭೂಗೋಳವನ್ನು ತಿರುಗಿಸಿ: ಆ ಕಾಲದ ಕರ್ನಾಟಕದ ವ್ಯಾಪಾರ, ರಾಜತಾಂತ್ರಿಕ, ಪ್ರಯಾಣ, ಯುದ್ಧ ಮತ್ತು ರಾಜಕೀಯ ಸಂಬಂಧಗಳು. ಸಂಬಂಧದ ಮೇಲೆ ಒತ್ತಿದರೆ ಭೂಗೋಳ ಅತ್ತ ತಿರುಗುತ್ತದೆ.',
+  kn:{title:'ಸಂಬಂಧಗಳ ಭೂಗೋಳ',intro:'ವರ್ಷ ಆರಿಸಿ ಭೂಗೋಳವನ್ನು ತಿರುಗಿಸಿ. ಮೊದಲು ಕರ್ನಾಟಕ ಕಾಣುತ್ತದೆ; ಆ ಕಾಲದ ದಾಖಲೆಗಳು ಭಾರತಕ್ಕೆ, ಬಳಿಕ ವಿಶ್ವಕ್ಕೆ ಹರಡಿದಾಗ ಮಾತ್ರ ನೋಟ ದೊಡ್ಡದಾಗುತ್ತದೆ. ಆ ಕಾಲದ ಕರ್ನಾಟಕದ ವ್ಯಾಪಾರ, ರಾಜತಾಂತ್ರಿಕ, ಪ್ರಯಾಣ, ಯುದ್ಧ ಮತ್ತು ರಾಜಕೀಯ ಸಂಬಂಧಗಳು. ಸಂಬಂಧದ ಮೇಲೆ ಒತ್ತಿದರೆ ಭೂಗೋಳ ಅತ್ತ ತಿರುಗುತ್ತದೆ.',
     cats:{trade:'ವ್ಯಾಪಾರ',diplomacy:'ರಾಜತಾಂತ್ರಿಕ',travel:'ಪ್ರಯಾಣ, ಜ್ಞಾನ',war:'ಯುದ್ಧ',political:'ರಾಜಕೀಯ',territory:'ಪ್ರದೇಶ'},
-    near:'ಈ ವರ್ಷದ ಸುತ್ತ',none:'ಈ ಕಾಲದ ಹತ್ತಿರ ಯಾವ ಸಂಬಂಧವೂ ದಾಖಲಾಗಿಲ್ಲ.',centre:'ಕರ್ನಾಟಕಕ್ಕೆ ತಿರುಗಿಸಿ',nogl:'ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಭೂಗೋಳ ತೋರಿಸಲಾಗುತ್ತಿಲ್ಲ (WebGL ಬೇಕು). ಬಲಗಡೆಯ ಪಟ್ಟಿ ಇನ್ನೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.',aria:'ಸಂಬಂಧಗಳ ಭೂಗೋಳ; ಎಳೆದು ತಿರುಗಿಸಿ',year:'ವರ್ಷ',
+    near:'ಈ ವರ್ಷದ ಸುತ್ತ',none:'ಈ ಕಾಲದ ಹತ್ತಿರ ಯಾವ ಸಂಬಂಧವೂ ದಾಖಲಾಗಿಲ್ಲ.',views:{auto:'ಸ್ವಯಂ',karnataka:'ಕರ್ನಾಟಕ',india:'ಭಾರತ',world:'ವಿಶ್ವ'},viewLabel:'ನೋಟ',nogl:'ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಭೂಗೋಳ ತೋರಿಸಲಾಗುತ್ತಿಲ್ಲ (WebGL ಬೇಕು). ಬಲಗಡೆಯ ಪಟ್ಟಿ ಇನ್ನೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.',aria:'ಸಂಬಂಧಗಳ ಭೂಗೋಳ; ಎಳೆದು ತಿರುಗಿಸಿ',year:'ವರ್ಷ',
     more:'ವಿಶ್ವ ಇತಿಹಾಸ ಭೂಗೋಳದಲ್ಲಿ ಇನ್ನಷ್ಟು',moreIntro:'ಪ್ಯಾಲಿಂಪ್ಸೆಸ್ಟ್ (palimpsest.world) ಎಂಬ ಮುಕ್ತ ಯೋಜನೆಯ ಈ ಪುಟಗಳು ಕರ್ನಾಟಕದ ರಾಜವಂಶಗಳನ್ನು ಜಗತ್ತಿನ ಸಂದರ್ಭದಲ್ಲಿ ತೋರಿಸುತ್ತವೆ. ಪುಟಗಳು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿವೆ; ಅವುಗಳ ಬರಹವನ್ನು ನಾವು ನಕಲಿಸಿಲ್ಲ, ಕೊಂಡಿ ಮಾತ್ರ.',dyn:'ರಾಜವಂಶಗಳು ಮತ್ತು ರಾಜ್ಯಗಳು',stories:'ಕಥೆಗಳು ಮತ್ತು ಹಾದಿಗಳು',
     note:`ಸಂಬಂಧಗಳು ಈ ಭೂಪಟದ ದಾಖಲೆಗಳಿಂದ, ಇನ್ನೂ ಪರಿಶೀಲನೆಗೆ ಬಾಕಿ. ಹತ್ತಿರದ ಅವಧಿ: ±${WINDOW} ವರ್ಷ. ನೆಲ: ನ್ಯಾಚುರಲ್ ಅರ್ಥ್ (ಸಾರ್ವಜನಿಕ), ಇಂದಿನ ತೀರರೇಖೆ; ಗಡಿಗಳನ್ನು ಬರೆಯಿಲ್ಲ.`},
-  en:{title:'Globe of connections',intro:'Pick a year and turn the globe: Karnataka’s trade, diplomatic, travel, war and political ties of that time. Press a connection to turn the globe towards it.',
+  en:{title:'Globe of connections',intro:'Pick a year and turn the globe. It shows Karnataka first, and zooms out to India and then the world only when the records of that time reach there. Karnataka’s trade, diplomatic, travel, war and political ties of that time. Press a connection to turn the globe towards it.',
     cats:{trade:'Trade',diplomacy:'Diplomacy',travel:'Travel and learning',war:'War',political:'Political',territory:'Territory'},
-    near:'Around this year',none:'No connection is recorded near this year.',centre:'Turn to Karnataka',nogl:'The globe cannot be shown in this browser (it needs WebGL). The list beside it still works.',aria:'Globe of connections; drag to turn',year:'Year',
+    near:'Around this year',none:'No connection is recorded near this year.',views:{auto:'Auto',karnataka:'Karnataka',india:'India',world:'World'},viewLabel:'View',nogl:'The globe cannot be shown in this browser (it needs WebGL). The list beside it still works.',aria:'Globe of connections; drag to turn',year:'Year',
     more:'More on a world-history globe',moreIntro:'These pages of Palimpsest (palimpsest.world), an open project, place Karnataka’s dynasties in a world setting. They are in English; we link to them and have not copied their text.',dyn:'Dynasties and realms',stories:'Stories and trails',
     note:`Connections are the atlas's own records, not yet reviewed. Window: within ${WINDOW} years of the year read. Land: Natural Earth (public domain), modern coastlines; the globe draws no borders.`}
 }
@@ -37,7 +41,7 @@ const centroid=ring=>[ring.reduce((a,c)=>a+c[0],0)/ring.length,ring.reduce((a,c)
 const EMPTY={type:'FeatureCollection',features:[]}
 export default function GlobePage({locale='kn'}){
   const t=copy[locale]||copy.kn,boxRef=useRef(null),mapRef=useRef(null),markers=useRef([]),readyRef=useRef(false)
-  const [year,setYear]=useState(1000),[category,setCategory]=useState('all'),[query,setQuery]=useState(''),[expanded,setExpanded]=useState(()=>typeof window==='undefined'||!window.matchMedia('(max-width: 720px)').matches),[picked,setPicked]=useState(null),[ready,setReady]=useState(false),[webgl,setWebgl]=useState(true)
+  const [year,setYear]=useState(1000),[category,setCategory]=useState('all'),[query,setQuery]=useState(''),[expanded,setExpanded]=useState(()=>typeof window==='undefined'||!window.matchMedia('(max-width: 720px)').matches),[picked,setPicked]=useState(null),[view,setView]=useState('auto'),[ready,setReady]=useState(false),[webgl,setWebgl]=useState(true)
   const records=useMemo(()=>relationRecords.filter(r=>r.positions?.length&&Number.isFinite(r.year)),[])
   const [min,max]=useMemo(()=>[Math.min(...records.map(r=>span(r)[0])),Math.max(...records.map(r=>span(r)[1]))],[records])
   const marks=useMemo(()=>records.map(r=>({id:r.id,year:span(r)[0],title:text(r.name,locale)})),[records,locale])
@@ -46,8 +50,15 @@ export default function GlobePage({locale='kn'}){
   const cards=useMemo(()=>{const needle=query.trim().toLowerCase();return records.filter(r=>(category==='all'||r.category===category)&&(!needle||text(r.name,locale).toLowerCase().includes(needle))).sort((a,b)=>span(a)[0]-span(b)[0])},[records,category,query,locale])
   const trackRef=useRef(null)
   useEffect(()=>{const el=trackRef.current?.querySelector('.near');if(el&&trackRef.current)trackRef.current.scrollTo({left:el.offsetLeft-trackRef.current.clientWidth/2+el.clientWidth/2,behavior:'smooth'})},[year,category,query,expanded])
-  useEffect(()=>{mapRef.current?.setPadding({bottom:expanded?420:190,top:0,left:0,right:0})},[expanded,ready])
-  const choose=r=>{setPicked(r.id);const m=mapRef.current;if(!(year>=span(r)[0]-WINDOW&&year<=span(r)[1]+WINDOW))setYear(span(r)[0]);if(m){const [lng,lat]=lonLat(r)[Math.floor(r.positions.length/2)];m.easeTo({center:[lng,lat],duration:900})}}
+  // The step shown: the widest of the records near the year (Karnataka when there are none), or the one the reader chose.
+  const tier=view==='karnataka'?0:view==='india'?1:view==='world'?2:Math.max(0,...active.map(tierOf))
+  useEffect(()=>{
+    const map=mapRef.current;if(!map||!ready)return
+    const pts=tier===2?[...active.flatMap(lonLat),KARNATAKA]:null
+    const bounds=tier===0?BOX.karnataka:tier===1?BOX.india:pts.reduce((b,c)=>[[Math.min(b[0][0],c[0]),Math.min(b[0][1],c[1])],[Math.max(b[1][0],c[0]),Math.max(b[1][1],c[1])]],[[pts[0][0],pts[0][1]],[pts[0][0],pts[0][1]]])
+    map.fitBounds(bounds,{padding:{top:30,left:30,right:30,bottom:expanded?420:190},maxZoom:tier===0?7:tier===1?6:3.2,duration:1100})
+  },[tier,ready,expanded,tier===2?Math.round(year/25):0])
+  const choose=r=>{setPicked(r.id);const m=mapRef.current;if(!(year>=span(r)[0]-WINDOW&&year<=span(r)[1]+WINDOW))setYear(span(r)[0]);if(m){const [lng,lat]=lonLat(r)[Math.floor(r.positions.length/2)];m.easeTo({center:[lng,lat],padding:{top:30,left:30,right:30,bottom:expanded?420:190},duration:900})}}
   const chooseRef=useRef(choose);chooseRef.current=choose
   // The map is made once; its data layers are refilled when the year, filters or choice change.
   useEffect(()=>{
@@ -93,9 +104,9 @@ export default function GlobePage({locale='kn'}){
   const yearText=y=>format(y)
   return <main className="portal-page globe-page" id="globe">
     <section className="globe-hero explore-hero"><div><p className="eyebrow">{locale==='kn'?'ಅನ್ವೇಷಿಸಿ':'Explore'}</p><h2>{t.title}</h2><p>{t.intro}</p></div></section>
-    <div className="globe-stage"><div className="globe-map" ref={boxRef} role="application" aria-label={t.aria}/>
+    <div className="globe-stage" data-tier={tier}><div className="globe-map" ref={boxRef} role="application" aria-label={t.aria}/>
       {!webgl&&<p className="globe-nogl">{t.nogl}</p>}
-      <div className="globe-tools"><button type="button" className="wide" onClick={()=>mapRef.current?.easeTo({center:[KARNATAKA[0],KARNATAKA[1]-4],zoom:2.4,duration:800})}>{t.centre}</button></div>
+      <div className="globe-tools" role="group" aria-label={t.viewLabel}>{['auto','karnataka','india','world'].map(v=><button key={v} type="button" aria-pressed={view===v} className={view===v?'on':''} onClick={()=>{setView(v)}}>{t.views[v]}</button>)}</div>
       <section className={`event-rail ${expanded?'':'is-collapsed'}`}><div className="event-rail-title"><strong>{msg.timelineStories}</strong><div className="event-rail-actions">{expanded&&<label><span>{msg.searchTimeline}</span><input aria-label={msg.searchTimeline} value={query} onChange={e=>setQuery(e.target.value)} placeholder={msg.searchTimelinePlaceholder}/></label>}<button className="event-rail-toggle" type="button" aria-expanded={expanded} onClick={()=>setExpanded(v=>!v)}>{expanded?msg.minimizeTimelineStories:msg.showTimelineStories}<span aria-hidden="true">{expanded?'▾':'▴'}</span></button></div></div>
         {expanded&&<div><div className="timeline-filters">{['all',...Object.keys(t.cats)].map(c=><button key={c} type="button" className={category===c?'active':''} onClick={()=>setCategory(c)}>{c!=='all'&&<span aria-hidden="true"><i style={{background:relationColors[c]}}/></span>}{c==='all'?msg.timelineCategories.all:t.cats[c]}</button>)}</div>
           <div className="event-track" ref={trackRef}>{cards.map(r=><button key={r.id} type="button" className={`${picked===r.id?'selected':''} ${near(r)?'near':''}`} style={{'--event-color':relationColors[r.category]}} onClick={()=>{setYear(span(r)[0]);choose(r)}}><i aria-hidden="true"/><span>{yearText(span(r)[0])}{span(r)[1]>span(r)[0]?` – ${yearText(span(r)[1])}`:''}</span><strong>{text(r.name,locale)}</strong><em>{t.cats[r.category]}</em></button>)}{cards.length===0&&<p className="timeline-empty">{msg.noTimelineStories}</p>}</div></div>}

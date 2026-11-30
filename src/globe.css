@@ -1,7 +1,7 @@
 .app-shell main.globe-page{display:block;height:auto;width:min(1180px,100%);max-width:none;margin:0 auto;padding:0 clamp(16px,3vw,32px) 40px;background:#fff;color:var(--sanchaya-ink,#1a1a2e)}
 .globe-stage{position:relative;background:#0f1d33;border-radius:12px;overflow:hidden;height:clamp(640px,calc(100vh - 140px),920px);margin-top:14px}.globe-map{position:absolute;inset:0}.globe-nogl{position:absolute;inset:0;margin:0;display:grid;place-items:center;padding:20px;text-align:center;color:#fff}
 .globe-tools{position:absolute;top:10px;left:10px;display:flex;flex-direction:column;gap:6px;z-index:2}
-.globe-tools button{border:1px solid #ffffff55;background:#ffffffe6;border-radius:6px;min-width:34px;height:34px;font-size:18px;cursor:pointer}.globe-tools .wide{font-size:12px;padding:0 8px;height:auto;min-height:34px}
+.globe-tools button{border:1px solid #ffffff55;background:#ffffffe6;border-radius:6px;min-width:34px;height:auto;min-height:30px;padding:0 10px;font-size:12px;cursor:pointer}.globe-tools .on{background:#1d3a6b;color:#fff;border-color:#1d3a6b}.globe-tools .wide{font-size:12px;padding:0 8px;height:auto;min-height:34px}
 .globe-stage .timeline-panel.globe-ruler{background:rgba(247,238,216,.96);color:#1a1a2e;border:1px solid #c9b58d}
 .globe-stage .event-rail{background:rgba(247,238,216,.96);border-color:#c9b58d}
 .globe-stage .event-track .timeline-empty{margin:6px;color:#6b6258}

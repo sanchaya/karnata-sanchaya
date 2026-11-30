@@ -46,3 +46,10 @@ test('the globe is drawn by MapLibre with its worker served from this site, so t
   const policy=app.match(/'Content-Security-Policy':"([^"]+)"/)[1]
   assert.equal(policy.match(/script-src ([^;]*)/)[1],"'self'");assert.doesNotMatch(policy,/blob:|unsafe-eval/)
 })
+
+test('the globe frames Karnataka first and widens to India and the world only when records need it',async()=>{
+  const page=await read('src/GlobePage.jsx')
+  assert.match(page,/karnataka:\[\[73\.8,11\.4\],\[78\.7,18\.6\]\]/);assert.match(page,/india:\[\[67\.5,6\],\[98,37\.5\]\]/)
+  assert.match(page,/Math\.max\(0,\.\.\.active\.map\(tierOf\)\)/);assert.match(page,/data-tier=\{tier\}/);assert.match(page,/fitBounds\(bounds/)
+  for(const v of ['auto','karnataka','india','world'])assert.match(page,new RegExp(`${v}:'`))
+})
