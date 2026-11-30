@@ -1,6 +1,6 @@
 # Kannada poets and writers (`#authors`)
 
-A Research page (`src/AuthorsPage.jsx`, data `src/data/kannada-authors.js`, test `test/kannada-authors.test.js`) lists 39 Kannada writers, **11 women and 28 men**, from Pampa and the vachana poets to Banu Mushtaq. Each card has the writer's roles, years, **birthplace**, the **works** named on the cited pages, a map pin, and the sources. Women writers have a purple band and pin and a one-click "Women" filter; there is also a period filter (before or after 1800) and a search over names, works and places.
+A Research page (`src/AuthorsPage.jsx`, data `src/data/kannada-authors.js`, test `test/kannada-authors.test.js`) lists 54 Kannada writers, **11 women and 43 men**, from Pampa and the vachana poets to Banu Mushtaq. Each card has the writer's roles, years, **birthplace**, the **works** named on the cited pages, a map pin, and the sources. Women writers have a purple band and pin and a one-click "Women" filter; there is also a period filter (before or after 1800) and a search over names, works and places.
 
 ## Sources and honesty
 
@@ -34,6 +34,10 @@ The Authors page has a second tab, **Sahitya Akademi awards** (`src/SahityaAward
 - **Links to writers are made by hand** (`AUTHOR_OF` in the data file) only where the person is clearly the same one; the test checks that each link names a real card. Winners without a card (most of the 133) show no link yet.
 - **Not in the data:** the file has no gender, birthplace or ids, so none is added here. Spelling varies in the file (Kirthinath and Kirtinath Kurtakoti are one person) and is kept as given.
 - **Owner to confirm:** where the list was compiled from, that the festival analysis may be published, and what the festival codes stand for (see `LICENSING.md` 3.15).
+
+## Tatvapada poets
+
+Role `tatvapada` ("ತತ್ವಪದಕಾರ"), 14 entries. Five are well known (Shishunala Sharif, Nijaguna Shivayogi, Kaivara Tatayya, Ibrahim Sutar, Gudibande Ramachar; Sarvajna is added as a folk-wisdom poet, not a tatvapada poet) and are sourced from Kannada and English Wikipedia pages that were opened. Nine are poets of Raichur district from chapter 3 of Sarvamangala Sakri's 2008 Kannada University thesis (archive.org `kuh.246.sar.049139`), which lists 30 poets from about 1770 to 1974; the rest are not yet entered. Their villages mostly have no point here, so they sit at the centre of Raichur with a note (`precision: district`). Dates differ between scholars and the page says so. The thesis names no woman among those entered (Hanumantavva, 1904 to 1989, is in it but her birthplace is not stated, so she is left out until it is read). Other theses on archive.org (`kuh.376.ker.049269` a survey of tatvapada studies; `kuh.462.kar.049354` on Shishunala Sharif's tatvapadas) are not yet read.
 
 ## Next steps
 
