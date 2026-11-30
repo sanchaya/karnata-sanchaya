@@ -158,6 +158,8 @@ const indiaCopy={
   en:{title:'India’s Global Relations',subtitle:'India · historical corridors · foreign contact'}
 }
 
+export const relationRecords=records
+export const relationColors=colors
 export default function GlobalRelationsExplorer({locale='kn',mapTheme='modern',setMapTheme,onOpenAtlas,scope='karnataka'}){
   const t=scope==='india'?{...copy[locale],...indiaCopy[locale]}:copy[locale]
   const [query,setQuery]=useState('')

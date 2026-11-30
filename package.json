@@ -44,6 +44,7 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
+    "d3-geo": "^3.1.2",
     "express": "^5.2.1",
     "jquery": "^3.7.1",
     "jquery.ime": "^0.2.0-2",
@@ -53,7 +54,9 @@
     "react": "latest",
     "react-dom": "latest",
     "react-leaflet": "latest",
-    "vite": "latest"
+    "topojson-client": "^3.1.0",
+    "vite": "latest",
+    "world-atlas": "^2.0.2"
   },
   "devDependencies": {
     "@capacitor/android": "^8.6.3",

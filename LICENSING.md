@@ -153,8 +153,11 @@ Production dependencies and their licences (from `package.json`; transitive depe
 | @capacitor/core, @capacitor/android, @capacitor/ios 8 | MIT | wraps the static edition as the Android and iOS apps (see `docs/mobile-app.md`); the Android and iOS runtimes are MIT |
 | **jquery.ime 0.2** (Wikimedia) | **GPL-2.0-or-later OR MIT** | used under the MIT option; the project's Kannada transliteration rule for it is MIT |
 | mariadb (Node connector) | LGPL-2.1-or-later | server only, used as an unmodified library |
+| d3-geo, topojson-client, world-atlas | ISC | the Globe page; world-atlas packages Natural Earth land outlines, which are public domain (§3.7) |
 
 PolyForm Noncommercial applies to the project's own code, not to these packages, which keep their licences.
+
+The year ruler (`src/TimeRuler.jsx`) follows the design of the timeline of Palimpsest (github.com/bebhuvan/Palimpsest, code under the MIT licence, Copyright (c) 2026 Bhuvanesh). It is a new React version written for this project, not a copy of its Svelte file; the MIT notice is kept here and in the file's header. Palimpsest's content (dossiers, trails, compiled data) is CC BY-SA 4.0 and none of it is used.
 
 ### 3.13 Visitor statistics
 Anonymous counts (a hashed random browser id, no IP address or account link) are for the administrators and are not published.

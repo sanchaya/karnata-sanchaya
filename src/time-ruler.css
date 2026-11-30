@@ -1,0 +1,14 @@
+.time-ruler{--tr-ink:currentColor;--tr-dim:color-mix(in srgb,currentColor 55%,transparent);--tr-needle:#d63a24;--tr-mark:#3f5bd0;user-select:none;touch-action:pan-y}
+.time-ruler-read{display:flex;align-items:baseline;gap:12px;margin-bottom:2px}
+.time-ruler-read strong{font:600 28px/1.1 Georgia,'Times New Roman',serif;color:var(--tr-ink)}
+.time-ruler-read span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tr-dim)}
+.time-ruler svg{display:block;cursor:grab;outline-offset:2px}.time-ruler.dragging svg{cursor:grabbing}
+.time-ruler svg:focus-visible{outline:2px solid var(--tr-mark)}
+.tr-rule,.tr-tick,.tr-major{stroke:var(--tr-dim);stroke-width:1}.tr-major{stroke:var(--tr-ink)}
+.tr-edge{stroke:var(--tr-dim);stroke-width:1;stroke-dasharray:2 3;opacity:.6}
+.tr-era{fill:var(--tr-dim);font:600 10px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.tr-num{fill:var(--tr-dim);font:11px Inter,system-ui,sans-serif}
+.tr-name{fill:var(--tr-ink);font:italic 13px Georgia,serif}
+.tr-mark{stroke:var(--tr-mark);stroke-width:1.6;cursor:pointer}.tr-mark:hover{stroke-width:3}
+.tr-needle{stroke:var(--tr-needle);stroke-width:1.6}.tr-needle-head{fill:var(--tr-needle)}
+@media(prefers-reduced-motion:reduce){.time-ruler svg{scroll-behavior:auto}}
