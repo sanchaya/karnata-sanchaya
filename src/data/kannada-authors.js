@@ -150,6 +150,18 @@ const RAW=[
     [w('Tatvapadas of the Achala tradition','ಅಚಲ ಪರಂಪರೆಯ ತತ್ವಪದಗಳು')],[TH('chapter 3, poet 7')],P('Born in Raichur, third son of Rajput parents Veeramamba and Bhimasingh; took Nagayya as guru and ran a well-regarded school whose pupils became prosperous traders.','ರಜಪೂತ ದಂಪತಿ ವೀರಮಾಂಬ–ಭೀಮಸಿಂಗ್‌ರ ೩ನೇ ಮಗ; ನಾಗಯ್ಯನನ್ನು ಗುರುವಾಗಿ ಸ್ವೀಕರಿಸಿದ; ಇವನ ಶಾಲೆ ಹೆಸರಾಗಿತ್ತು, ವಿದ್ಯಾರ್ಥಿಗಳು ವ್ಯಾಪಾರದಲ್ಲಿ ಶ್ರೀಮಂತರಾದರು.')),
   a('neeralakeri-basavalinga',null,'male','Neeralakeri Basavalinga','ನೀರಲಕೇರಿ ಬಸವಲಿಂಗ',1812,1872,['tatvapada'],at(P('Gudur, Hungund taluk','ಗೂಡೂರು, ಹುನಗುಂದ ತಾಲೂಕು'),P('Bagalkot','ಬಾಗಲಕೋಟೆ'),16.0619,76.0603,'district',P('The map point is Hungund town; no point for Gudur was found. He worked at Neeralakeri and Aidanal in Lingasugur taluk, Raichur.','ನಕ್ಷೆಯಲ್ಲಿ ಹುನಗುಂದ ಪಟ್ಟಣ; ಗೂಡೂರಿಗೆ ಬಿಂದು ಸಿಗಲಿಲ್ಲ. ರಾಯಚೂರಿನ ಲಿಂಗಸೂಗೂರು ತಾಲೂಕಿನ ನೀರಲಕೇರಿ, ಐದನಾಳದಲ್ಲಿ ಕಾರ್ಯಕ್ಷೇತ್ರ.')),
     [w('Tatvapadas','ತತ್ವಪದಗಳು')],[TH('chapter 3, poet 4')],P('Son of Rachayya and Mahadevamma; the thesis gives 1812 to 1872 in one place and 1812 to 1878 in another.','ರಾಚಯ್ಯ–ಮಹಾದೇವಮ್ಮರ ಮಗ; ಪ್ರಬಂಧ ಒಂದೆಡೆ ೧೮೧೨–೧೮೭೨, ಇನ್ನೊಂದೆಡೆ ೧೮೧೨–೧೮೭೮ ಎನ್ನುತ್ತದೆ.')),
+  a('harihara','Q5657389','male','Harihara (Harisvara)','ಹರಿಹರ',null,null,['poet'],at(P('Halebidu','ಹಳೆಬೀಡು'),P('Hassan','ಹಾಸನ'),13.2169,75.9917,'place'),
+    [w('Girijakalyana (campu)','ಗಿರಿಜಾಕಲ್ಯಾಣ'),w('Ragales on the devotees of Shiva (Shivasharanara Ragalegalu)','ಶಿವಶರಣರ ರಗಳೆಗಳು')],[WP('Harihara (poet)','lead and writings'),WD('Q5657389','birthplace')],
+    P('Likely 13th century, because the Girijakalyana is quoted in an anthology dated 1245; later he moved to Hampi.','೧೩ನೇ ಶತಮಾನ ಎಂದು ಊಹೆ (ಗಿರಿಜಾಕಲ್ಯಾಣ ೧೨೪೫ರ ಸಂಕಲನದಲ್ಲಿ ಉಲ್ಲೇಖ); ನಂತರ ಹಂಪಿಗೆ ತೆರಳಿದ.'),{sortYear:1230}),
+  a('kumara-vyasa','Q6443521','male','Kumara Vyasa (Narayanappa)','ಕುಮಾರವ್ಯಾಸ (ನಾರಣಪ್ಪ)',null,null,['poet'],at(P('Gadag district','ಗದಗ ಜಿಲ್ಲೆ'),P('Gadag','ಗದಗ'),15.4,75.75,'district',P('Wikidata gives only the district as his birthplace, so the map point is the centre of Gadag district.','ವಿಕಿಡೇಟಾ ಜಿಲ್ಲೆಯನ್ನು ಮಾತ್ರ ಜನ್ಮಸ್ಥಳ ಎನ್ನುತ್ತದೆ; ನಕ್ಷೆಯ ಬಿಂದು ಗದಗ ಜಿಲ್ಲೆಯ ಕೇಂದ್ರ.')),
+    [w('Karnata Bharata Kathamanjari (Gadugina Bharata)','ಕರ್ನಾಟ ಭಾರತ ಕಥಾಮಂಜರಿ (ಗದುಗಿನ ಭಾರತ)')],[WP('Kumara Vyasa','lead and works'),WD('Q6443521','birthplace')],
+    P('Early 15th century; worked in the court of Deva Raya II, a contemporary of Chamarasa.','೧೫ನೇ ಶತಮಾನದ ಆರಂಭ; ಎರಡನೇ ದೇವರಾಯನ ಆಸ್ಥಾನ, ಚಾಮರಸನ ಸಮಕಾಲೀನ.'),{sortYear:1420}),
+  a('dinakara-desai','Q5277920','male','Dinakara Desai','ದಿನಕರ ದೇಸಾಯಿ',1909,null,['poet'],at(P('Ankola','ಅಂಕೋಲಾ'),P('Uttara Kannada','ಉತ್ತರ ಕನ್ನಡ'),14.667,74.3,'disputed',P('The Wikipedia page says Ankola; Wikidata gives Kumta. Ankola is shown.','ವಿಕಿಪೀಡಿಯಾ ಪುಟ ಅಂಕೋಲಾ ಎನ್ನುತ್ತದೆ; ವಿಕಿಡೇಟಾ ಕುಮಟಾ. ಅಂಕೋಲಾ ತೋರಿಸಲಾಗಿದೆ.')),
+    [w('Chutukas (four-line poems), for which he is known as “Chutuka Brahma”','ಚುಟುಕುಗಳು (ನಾಲ್ಕು ಸಾಲಿನ ಕವನ; “ಚುಟುಕು ಬ್ರಹ್ಮ”)')],[WP('Dinakara Desai','lead and early life'),WD('Q5277920','birthplace')],
+    P('Born 10 September 1909. The death year is not stated on the page that was read.','ಜನನ ೧೦ ಸೆಪ್ಟೆಂಬರ್ ೧೯೦೯. ಓದಿದ ಪುಟದಲ್ಲಿ ನಿಧನ ವರ್ಷ ಇಲ್ಲ.')),
+  a('idinabba','Q4834109','male','B. M. Idinabba','ಬಿ.ಎಂ. ಇದಿನಬ್ಬ',1920,2009,['poet'],at(P('Uppinangady','ಉಪ್ಪಿನಂಗಡಿ'),P('Dakshina Kannada','ದಕ್ಷಿಣ ಕನ್ನಡ'),12.77,75.22,'place'),
+    [w('Six novels, six story collections, six poetry anthologies and two children’s books (titles not named on the page)','ಆರು ಕಾದಂಬರಿ, ಆರು ಕಥಾ ಸಂಕಲನ, ಆರು ಕವನ ಸಂಕಲನ, ಎರಡು ಮಕ್ಕಳ ಪುಸ್ತಕ (ಶೀರ್ಷಿಕೆ ಪುಟದಲ್ಲಿ ಇಲ್ಲ)')],[WP('B. M. Idinabba','lead and early life'),WD('Q4834109','birthplace')],
+    P('Born 17 September 1920 in the Beary community; first president of the Beary Sahitya Sammelana; three times MLA from Ullal.','೧೭ ಸೆಪ್ಟೆಂಬರ್ ೧೯೨೦ರಂದು ಬ್ಯಾರಿ ಸಮುದಾಯದಲ್ಲಿ ಜನನ; ಬ್ಯಾರಿ ಸಾಹಿತ್ಯ ಸಮ್ಮೇಳನದ ಮೊದಲ ಅಧ್ಯಕ್ಷ; ಉಳ್ಳಾಲದಿಂದ ಮೂರು ಬಾರಿ ಶಾಸಕ.')),
 ]
 
 // Links to the atlas's own records, by id: the person record and the work records that are the same work as one named above.
@@ -164,6 +176,10 @@ const LINKS={
   dvg:{person:'person-dvg',works:{'Mankuthimmana Kagga':'work-mankuthimmana-kagga'}},
   bendre:{person:'person-ff-18',works:{}},
   karanth:{person:'person-ff-19',works:{}},
+  harihara:{person:'person-harihara',works:{}},
+  'kumara-vyasa':{person:'person-kumaravyasa',works:{}},
+  'dinakara-desai':{person:'person-ff-226',works:{}},
+  idinabba:{person:'person-ff-230',works:{}},
 }
 // Basavanna's vachanas are one atlas work for the whole collection.
 LINKS.basavanna.works[RAW.find(x=>x.id==='basavanna').works[0].en]='work-basavanna-vachanas'

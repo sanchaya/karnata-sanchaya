@@ -1,6 +1,6 @@
 # Kannada poets and writers (`#authors`)
 
-A Research page (`src/AuthorsPage.jsx`, data `src/data/kannada-authors.js`, test `test/kannada-authors.test.js`) lists 62 Kannada writers, **12 women and 50 men**, from Pampa and the vachana poets to Banu Mushtaq. Each card has the writer's roles, years, **birthplace**, the **works** named on the cited pages, a map pin, and the sources. Women writers have a purple band and pin and a one-click "Women" filter; there is also a period filter (before or after 1800) and a search over names, works and places.
+A Research page (`src/AuthorsPage.jsx`, data `src/data/kannada-authors.js`, test `test/kannada-authors.test.js`) lists 66 Kannada writers, **12 women and 54 men**, from Pampa and the vachana poets to Banu Mushtaq. Each card has the writer's roles, years, **birthplace**, the **works** named on the cited pages, a map pin, and the sources. Women writers have a purple band and pin and a one-click "Women" filter; there is also a period filter (before or after 1800) and a search over names, works and places.
 
 ## Sources and honesty
 
@@ -41,7 +41,7 @@ Role `tatvapada` ("ತತ್ವಪದಕಾರ"), 22 entries. Five are well know
 
 ## Next steps
 
-- Add the other atlas poets above to the writer list once a birthplace is sourced, and link them the same way (add them to `LINKS` in `src/data/kannada-authors.js`).
+- Twelve atlas poets are still not on the writer list because no birthplace is sourced for them (Shivakotiacharya, Ponna, Chavundaraya, Durgasimha, Keshiraja, Lakshmisha, Tirumalarya, Kempu Narayana, Madivala Machayya, Ambigara Chowdaiah, Kumara Valmiki, Shivaswamy Cheenakeri; Wikidata has none for the first nine). Add them when a printed or catalogue source gives one, and link them in `LINKS` in `src/data/kannada-authors.js`. Harihara, Kumara Vyasa, Dinakara Desai and B. M. Idinabba were added this way.
 - Link the remaining works the page names (Kanaka Dasa's other works, Kuvempu, Karanth's novels and others) to atlas work records, or add atlas work records for them.
 - Add places where they lived and worked (not only where they were born) from a printed biography.
 - Read printed sources (Sahitya Akademi and Kannada Sahitya Parishat biographies) to confirm birthplaces and fill the works lists.

@@ -97,7 +97,7 @@ edits do not appear on GitHub Pages until this approved export occurs.
 
 ## Kannada poets and writers
 
-`#authors` maps 62 Kannada writers (12 women, 50 men), among them 22 tatvapada poets (folk-mystic verse) with their works and birthplaces, women highlighted. See `docs/kannada-authors.md` for sources and the doubts shown on the page.
+`#authors` maps 66 Kannada writers (12 women, 54 men), among them 22 tatvapada poets (folk-mystic verse) with their works and birthplaces, women highlighted. See `docs/kannada-authors.md` for sources and the doubts shown on the page.
 
 ## Mobile apps
 
