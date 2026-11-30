@@ -8,6 +8,7 @@ import land50 from 'world-atlas/land-50m.json'
 import { relationColors, relationRecords } from './GlobalRelationsExplorer'
 import TimeRuler from './TimeRuler'
 import { PALIMPSEST_LINKS } from './data/palimpsest-links'
+import { messages } from './i18n'
 import { timeEras } from './time-eras'
 import './globe.css'
 // An orthographic globe of the atlas's dated global relations (trade, diplomacy, travel, war, political ties, territory).
@@ -36,12 +37,17 @@ const centroid=ring=>[ring.reduce((a,c)=>a+c[0],0)/ring.length,ring.reduce((a,c)
 const EMPTY={type:'FeatureCollection',features:[]}
 export default function GlobePage({locale='kn'}){
   const t=copy[locale]||copy.kn,boxRef=useRef(null),mapRef=useRef(null),markers=useRef([]),readyRef=useRef(false)
-  const [year,setYear]=useState(1000),[off,setOff]=useState(()=>new Set()),[picked,setPicked]=useState(null),[ready,setReady]=useState(false),[webgl,setWebgl]=useState(true)
+  const [year,setYear]=useState(1000),[category,setCategory]=useState('all'),[query,setQuery]=useState(''),[expanded,setExpanded]=useState(()=>typeof window==='undefined'||!window.matchMedia('(max-width: 720px)').matches),[picked,setPicked]=useState(null),[ready,setReady]=useState(false),[webgl,setWebgl]=useState(true)
   const records=useMemo(()=>relationRecords.filter(r=>r.positions?.length&&Number.isFinite(r.year)),[])
   const [min,max]=useMemo(()=>[Math.min(...records.map(r=>span(r)[0])),Math.max(...records.map(r=>span(r)[1]))],[records])
   const marks=useMemo(()=>records.map(r=>({id:r.id,year:span(r)[0],title:text(r.name,locale)})),[records,locale])
-  const active=useMemo(()=>records.filter(r=>{const [a,b]=span(r);return year>=a-WINDOW&&year<=b+WINDOW&&!off.has(r.category)}).sort((x,y2)=>Math.abs(span(x)[0]-year)-Math.abs(span(y2)[0]-year)),[records,year,off])
-  const choose=r=>{setPicked(r.id);const m=mapRef.current;if(m){const [lng,lat]=lonLat(r)[Math.floor(r.positions.length/2)];m.easeTo({center:[lng,lat],duration:900})}}
+  const active=useMemo(()=>records.filter(r=>{const [a,b]=span(r);return year>=a-WINDOW&&year<=b+WINDOW&&(category==='all'||r.category===category)}).sort((x,y2)=>Math.abs(span(x)[0]-year)-Math.abs(span(y2)[0]-year)),[records,year,category])
+  // The cards run along the whole timeline, like the main atlas; the globe draws only those near the year read.
+  const cards=useMemo(()=>{const needle=query.trim().toLowerCase();return records.filter(r=>(category==='all'||r.category===category)&&(!needle||text(r.name,locale).toLowerCase().includes(needle))).sort((a,b)=>span(a)[0]-span(b)[0])},[records,category,query,locale])
+  const trackRef=useRef(null)
+  useEffect(()=>{const el=trackRef.current?.querySelector('.near');if(el&&trackRef.current)trackRef.current.scrollTo({left:el.offsetLeft-trackRef.current.clientWidth/2+el.clientWidth/2,behavior:'smooth'})},[year,category,query,expanded])
+  useEffect(()=>{mapRef.current?.setPadding({bottom:expanded?420:190,top:0,left:0,right:0})},[expanded,ready])
+  const choose=r=>{setPicked(r.id);const m=mapRef.current;if(!(year>=span(r)[0]-WINDOW&&year<=span(r)[1]+WINDOW))setYear(span(r)[0]);if(m){const [lng,lat]=lonLat(r)[Math.floor(r.positions.length/2)];m.easeTo({center:[lng,lat],duration:900})}}
   const chooseRef=useRef(choose);chooseRef.current=choose
   // The map is made once; its data layers are refilled when the year, filters or choice change.
   useEffect(()=>{
@@ -83,21 +89,19 @@ export default function GlobePage({locale='kn'}){
     markers.current=[...labels.map(l=>({at:l.at,text:l.text,cls:'globe-label realm',color:l.color})),...SEAS.map(x=>({at:x.lnglat,text:x[locale]||x.en,cls:'globe-label sea'}))].map(l=>{const d=document.createElement('div');d.className=l.cls;d.textContent=l.text;if(l.color)d.style.color=l.color;return new maplibregl.Marker({element:d}).setLngLat(l.at).addTo(map)})
   },[active,picked,year,ready,locale])
   const format=y=>`${Math.abs(y)} ${y<0?(locale==='kn'?'ಕ್ರಿ.ಪೂ.':'BCE'):(locale==='kn'?'ಕ್ರಿ.ಶ.':'CE')}`
+  const msg=messages[locale]||messages.kn,near=r=>Math.abs(span(r)[0]-year)<=18
+  const yearText=y=>format(y)
   return <main className="portal-page globe-page" id="globe">
     <section className="globe-hero explore-hero"><div><p className="eyebrow">{locale==='kn'?'ಅನ್ವೇಷಿಸಿ':'Explore'}</p><h2>{t.title}</h2><p>{t.intro}</p></div></section>
-    <div className="globe-layout">
-      <div className="globe-stage"><div className="globe-map" ref={boxRef} role="application" aria-label={t.aria}/>
-        {!webgl&&<p className="globe-nogl">{t.nogl}</p>}
-        <div className="globe-tools"><button type="button" className="wide" onClick={()=>mapRef.current?.easeTo({center:[KARNATAKA[0],KARNATAKA[1]-4],zoom:2.4,duration:800})}>{t.centre}</button></div>
-      </div>
-      <aside className="globe-side">
-        <div className="globe-cats" role="group">{Object.keys(t.cats).map(c=><button key={c} type="button" aria-pressed={!off.has(c)} className={off.has(c)?'off':''} onClick={()=>setOff(s=>{const n=new Set(s);n.has(c)?n.delete(c):n.add(c);return n})}><i style={{background:relationColors[c]}}/>{t.cats[c]}</button>)}</div>
-        <h3>{t.near} · {format(year)}</h3>
-        {active.length===0?<p className="globe-none">{t.none}</p>:<ul className="globe-list">{active.slice(0,14).map(r=><li key={r.id}><button type="button" className={picked===r.id?'on':''} onClick={()=>choose(r)}><i style={{background:relationColors[r.category]}}/><span>{text(r.name,locale)}</span><small>{format(span(r)[0])}{span(r)[1]>span(r)[0]?` – ${format(span(r)[1])}`:''}</small></button></li>)}</ul>}
-        {active.length>14&&<p className="globe-count">+{active.length-14}</p>}
-      </aside>
+    <div className="globe-stage"><div className="globe-map" ref={boxRef} role="application" aria-label={t.aria}/>
+      {!webgl&&<p className="globe-nogl">{t.nogl}</p>}
+      <div className="globe-tools"><button type="button" className="wide" onClick={()=>mapRef.current?.easeTo({center:[KARNATAKA[0],KARNATAKA[1]-4],zoom:2.4,duration:800})}>{t.centre}</button></div>
+      <section className={`event-rail ${expanded?'':'is-collapsed'}`}><div className="event-rail-title"><strong>{msg.timelineStories}</strong><div className="event-rail-actions">{expanded&&<label><span>{msg.searchTimeline}</span><input aria-label={msg.searchTimeline} value={query} onChange={e=>setQuery(e.target.value)} placeholder={msg.searchTimelinePlaceholder}/></label>}<button className="event-rail-toggle" type="button" aria-expanded={expanded} onClick={()=>setExpanded(v=>!v)}>{expanded?msg.minimizeTimelineStories:msg.showTimelineStories}<span aria-hidden="true">{expanded?'▾':'▴'}</span></button></div></div>
+        {expanded&&<div><div className="timeline-filters">{['all',...Object.keys(t.cats)].map(c=><button key={c} type="button" className={category===c?'active':''} onClick={()=>setCategory(c)}>{c!=='all'&&<span aria-hidden="true"><i style={{background:relationColors[c]}}/></span>}{c==='all'?msg.timelineCategories.all:t.cats[c]}</button>)}</div>
+          <div className="event-track" ref={trackRef}>{cards.map(r=><button key={r.id} type="button" className={`${picked===r.id?'selected':''} ${near(r)?'near':''}`} style={{'--event-color':relationColors[r.category]}} onClick={()=>{setYear(span(r)[0]);choose(r)}}><i aria-hidden="true"/><span>{yearText(span(r)[0])}{span(r)[1]>span(r)[0]?` – ${yearText(span(r)[1])}`:''}</span><strong>{text(r.name,locale)}</strong><em>{t.cats[r.category]}</em></button>)}{cards.length===0&&<p className="timeline-empty">{msg.noTimelineStories}</p>}</div></div>}
+      </section>
+      <section className="timeline-panel globe-ruler"><TimeRuler year={year} min={min} max={max} onChange={setYear} format={format} marks={marks} eras={timeEras(locale)} ariaLabel={t.year} onMark={m=>{const r=records.find(x=>x.id===m.id);if(r){setYear(span(r)[0]);choose(r)}}} locale={locale}/></section>
     </div>
-    <section className="globe-ruler"><TimeRuler year={year} min={min} max={max} onChange={setYear} format={format} marks={marks} eras={timeEras(locale)} ariaLabel={t.year} onMark={m=>{const r=records.find(x=>x.id===m.id);if(r){setYear(span(r)[0]);choose(r)}}} locale={locale}/></section>
     <section className="globe-more"><h3>{t.more}</h3><p>{t.moreIntro}</p>
       {[['dyn',PALIMPSEST_LINKS.dynasties],['stories',PALIMPSEST_LINKS.stories]].map(([k,list])=><div key={k}><h4>{t[k]}</h4><ul>{list.map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer">{x.title}</a></li>)}</ul></div>)}</section>
     <p className="globe-note">{t.note}</p>
