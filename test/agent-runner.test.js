@@ -11,6 +11,8 @@ const fakePool=()=>{
   const jobs=[],items=[],state={enabled:'true'};let jid=0,iid=0
   return {jobs,items,state,async query(sql,a=[]){
     const q=sql.replace(/\s+/g,' ').trim()
+    if(/INSERT INTO agent_state \(name,value\) VALUES \('runner_seen'/.test(q)){state.runner_seen=a[0];return {affectedRows:1}}
+    if(/SELECT value FROM agent_state WHERE name='runner_seen'/.test(q))return state.runner_seen?[{value:state.runner_seen}]:[]
     if(/SELECT value FROM agent_state/.test(q))return [{value:state.enabled}]
     if(/SELECT COUNT\(\*\) n FROM agent_jobs WHERE status='queued'/.test(q))return [{n:jobs.filter(j=>j.status==='queued').length}]
     if(/SELECT agent,MAX\(finished_at\) f FROM agent_jobs WHERE status='done'/.test(q)){const m={};for(const j of jobs.filter(j=>j.status==='done'))m[j.agent]=j.finished_at;return Object.entries(m).map(([agent,f])=>({agent,f}))}
@@ -47,7 +49,8 @@ test('the runner door does not exist without a long token, and refuses a wrong o
 
 test('a GitHub-style runner works through HTTP only: it learns there is work, runs a job and writes results back',async()=>{
   const {pool,server,base}=await start(),store=httpStore(base,TOKEN)
-  const first=await store.pending();assert.equal(first.enabled,true);assert.ok(first.due.includes('guardian')&&first.work,'nothing has run yet, so agents are due')
+  assert.equal(pool.state.runner_seen,undefined,'no runner has been seen yet')
+  const first=await store.pending();assert.ok(Date.now()-new Date(pool.state.runner_seen)<5000,'asking what is pending counts as the runner checking in');assert.equal(first.enabled,true);assert.ok(first.due.includes('guardian')&&first.work,'nothing has run yet, so agents are due')
   assert.ok(await store.enqueue('verify',{}));assert.equal(await store.enqueue('verify',{}),null,'one open job per agent')
   assert.equal(await store.saveItems({id:1},[cand('Q901','Zzyzx One'),cand('Q904','Far Away',{coords:[88,22]})]),2)
   assert.equal(await store.saveItems({id:1},[cand('Q901','Zzyzx One')]),0)
@@ -120,4 +123,9 @@ test('the token generator makes long random strings, and the deploy workflow wir
   assert.match(wf,/AGENTS_API_TOKEN: \$\{\{ secrets\.AGENTS_API_TOKEN \}\}/);assert.match(wf,/env\.AGENTS_API_TOKEN != ''/)
   assert.doesNotMatch(await readFile(new URL('../scripts/coolify-sync-env.mjs',import.meta.url),'utf8'),/console\.log\([^)]*(value|token)\b(?!s)/,'values are not logged')
   const ex=await readFile(new URL('../.env.example',import.meta.url),'utf8');assert.match(ex,/AGENT_RUNNER_TOKEN=\n/)
+})
+
+test('the portal says why it is empty and when a runner last checked in',async()=>{
+  const ui=await readFile(new URL('../src/AdminAgents.jsx',import.meta.url),'utf8'),routes=await readFile(new URL('../server/agents-routes.js',import.meta.url),'utf8'),runner=await readFile(new URL('../scripts/agents/runner.mjs',import.meta.url),'utf8')
+  assert.match(ui,/No runner has contacted the app yet/);assert.match(ui,/state\.runnerSeen/);assert.match(routes,/runner_seen/);assert.match(runner,/store\.heartbeat/)
 })

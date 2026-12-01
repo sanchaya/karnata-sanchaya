@@ -23,6 +23,7 @@ export function registerAgentRunnerRoutes(app,{pool,env=process.env}){
   const base='/api/agent-runner'
 
   app.get(`${base}/pending`,guard,async(req,res)=>{
+    await store.heartbeat()
     const enabled=await store.enabled(),queued=Number((await pool.query("SELECT COUNT(*) n FROM agent_jobs WHERE status='queued'"))[0].n)
     const lastRuns=await store.lastRuns(),running=new Set((await pool.query("SELECT agent FROM agent_jobs WHERE status IN ('queued','running')")).map(r=>r.agent))
     const due=dueAgents(lastRuns).filter(a=>!running.has(a))

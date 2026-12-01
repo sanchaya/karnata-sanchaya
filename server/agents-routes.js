@@ -14,7 +14,8 @@ export function registerAgentRoutes(app,{pool,requireUser,requireApproved,requir
       pool.query('SELECT kind,status,COUNT(*) total FROM agent_items GROUP BY kind,status'),
       pool.query("SELECT agent,MAX(finished_at) finished_at FROM agent_jobs WHERE status='done' GROUP BY agent")
     ])
-    res.json({enabled:await isEnabled(),jobs,counts:counts.map(r=>({kind:r.kind,status:r.status,total:Number(r.total)})),lastRuns})
+    const seen=(await pool.query("SELECT value FROM agent_state WHERE name='runner_seen'"))[0]?.value||null
+    res.json({enabled:await isEnabled(),runnerSeen:seen,jobs,counts:counts.map(r=>({kind:r.kind,status:r.status,total:Number(r.total)})),lastRuns})
   })
 
   app.put('/api/administration/agents/enabled',...admin,async(req,res)=>{

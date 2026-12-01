@@ -19,6 +19,8 @@ export const poolStore=pool=>{
   const parse=r=>({...r,payload:typeof r.payload==='string'?JSON.parse(r.payload):r.payload,keyHash:r.key_hash})
   return {pool,
     async enabled(){return (await pool.query("SELECT value FROM agent_state WHERE name='enabled'"))[0]?.value!=='false'},
+    // The portal shows when a runner last contacted the app, so an empty Agents tab can say why.
+    async heartbeat(){await pool.query("INSERT INTO agent_state (name,value) VALUES ('runner_seen',?) ON DUPLICATE KEY UPDATE value=VALUES(value)",[new Date().toISOString()])},
     async claim(){
       const row=(await pool.query("SELECT id,agent,params FROM agent_jobs WHERE status='queued' ORDER BY id LIMIT 1"))[0];if(!row)return null
       const r=await pool.query("UPDATE agent_jobs SET status='running',started_at=UTC_TIMESTAMP() WHERE id=? AND status='queued'",[row.id])
