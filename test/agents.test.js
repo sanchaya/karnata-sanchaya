@@ -217,9 +217,12 @@ test('text is judged on readability, topic, ties to places the atlas holds, and 
   assert.deepEqual(findYears('Saka 1105, A.D. 1183, 1250 A.D. and 99999 or Saka 12'),[1105,1183,1250])
   const strong=screenText(good,{topics:['epigraphy'],relevance:5},names);assert.equal(strong.decision,'strong');assert.ok(strong.score>=60&&strong.signals.atlasNames.includes('belur')&&strong.signals.dates>=6)
   const bad=screenText(garbage,{topics:['epigraphy'],relevance:1},names);assert.equal(bad.decision,'weak')
+  const offTopic=Array.from({length:80},()=>'The quick brown fox jumps over the lazy dog while the farmer sells fresh bread and milk at the market every morning').join('\n')
+  assert.equal(screenText(offTopic,{topics:['epigraphy'],relevance:1},names).decision,'weak','readable but unrelated text is weak, not maybe')
   assert.equal(screenText(garbage,{topics:['epigraphy'],relevance:5},names).decision,'needs-ocr','a strong description with unusable text goes to the OCR queue, not the bin')
   const kn=screenText(kannada,{topics:['epigraphy'],relevance:1},names);assert.equal(kn.signals.script,'kn');assert.ok(kn.signals.density>50,'Kannada topic words count, by stem');assert.ok(kn.parts.quality>=30)
   assert.equal(scoreScreen({wordRatio:0.9,garbage:0},{density:20,atlasHits:9,dates:9}).decision,'strong')
+  assert.equal(scoreScreen({wordRatio:0.95,garbage:0},{density:2,atlasHits:0,dates:0}).decision,'weak');assert.equal(scoreScreen({wordRatio:0.95,garbage:0},{density:6,atlasHits:1,dates:0}).decision,'maybe');assert.equal(scoreScreen({wordRatio:0.95,garbage:0},{density:14,atlasHits:0,dates:0}).decision,'strong','a topic-dense text with no place names, such as a dictionary, can still be strong')
   assert.ok(atlasNames(atlasData).size>20)
 })
 
@@ -273,4 +276,14 @@ test('stage 2 reads only strong items, once, and stores structure without text',
 test('the portal shows the screen result and the OCR queue, and the strategist notices the queue',async()=>{
   const ui=await read2('src/AdminAgents.jsx');assert.match(ui,/'ocr-job'/);assert.match(ui,/p\.screen/);assert.match(ui,/p\.deep/)
   const ideas=ideasFrom({atlas:atlasData,counts:[{kind:'ocr-job',status:'proposed',total:4}]});assert.ok(ideas.some(i=>/unusable text/.test(i.title)))
+})
+
+test('a rescreen looks again at items left as maybe, and only those',async()=>{
+  const store=memoryStore(),offTopic=Array.from({length:80},()=>'The quick brown fox jumps over the lazy dog while the farmer sells fresh bread and milk at the market every morning').join('\n')
+  const item=(id,decision)=>({kind:'candidate',key:id,payload:{entity:'archive-item',title:{en:id},source:{url:`https://archive.org/details/${id}`},topics:['epigraphy'],checks:{decision:'pass'},screen:{decision}}})
+  await store.saveItems({id:1},[item('wasmaybe','maybe'),item('wasstrong','strong')])
+  const {f}=fakeArchive({wasmaybe:{name:'wasmaybe_djvu.txt',text:offTopic},wasstrong:{name:'wasstrong_djvu.txt',text:offTopic}})
+  assert.match((await screenRun({store,atlas:atlasData,params:{},log:()=>{},fetch:f,sleep:0})).summary,/Screened 0/)
+  assert.match((await screenRun({store,atlas:atlasData,params:{rescreen:true},log:()=>{},fetch:f,sleep:0})).summary,/Screened 1: 0 strong, 0 maybe, 1 rejected as weak/)
+  assert.equal(store.rows.find(r=>r.payload.title.en==='wasstrong').payload.screen.decision,'strong','settled decisions are left alone')
 })

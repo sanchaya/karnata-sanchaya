@@ -1,4 +1,4 @@
-// Stage 1: read a few slices of each candidate's archive text file (_djvu.txt), never the PDF, and score it. Strong ones wait for the
+// Stage 1 (params.rescreen:true looks again at items earlier left as maybe, after the rules change): read a few slices of each candidate's archive text file (_djvu.txt), never the PDF, and score it. Strong ones wait for the
 // deep read; weak ones are rejected with the reason; items with description but no usable text go to the OCR queue; the rest stay as they are.
 import { atlasNames, sampleRanges, screenText, stripText } from '../text-screen.mjs'
 
@@ -24,7 +24,7 @@ export const fetchSlices=async(f,id,sleep=0)=>{
 }
 export default async function run({store,atlas,params,log,fetch:f=fetch,sleep=1000}){
   const limit=Number(params.limit)||40,names=atlasNames(atlas),counts={strong:0,maybe:0,weak:0,'needs-ocr':0,'no-text':0,error:0},ocr=[]
-  const pending=(await store.items({kind:'candidate',status:'proposed'})).filter(i=>i.payload.entity==='archive-item'&&i.payload.checks&&!i.payload.screen).slice(0,limit)
+  const pending=(await store.items({kind:'candidate',status:'proposed'})).filter(i=>i.payload.entity==='archive-item'&&i.payload.checks&&(!i.payload.screen||(params.rescreen===true&&i.payload.screen.decision==='maybe'))).slice(0,limit)
   for(const item of pending){
     const id=item.payload.source.url.split('/').pop()
     let got=null;try{got=await fetchSlices(f,id,sleep)}catch(e){counts.error++;log(`${id}: ${e.message}`);await pause(sleep);continue}

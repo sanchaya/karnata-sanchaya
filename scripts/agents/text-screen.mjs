@@ -57,10 +57,13 @@ const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v))
 export const scoreScreen=(q,s,{relevance=0}={})=>{
   const parts={quality:Math.round(clamp((q.wordRatio-0.4)/0.4)*35*(q.garbage>1.5?0.5:1)),topic:Math.round(clamp(s.density/12)*35),atlas:Math.round(clamp(s.atlasHits/8)*20),dated:Math.round(clamp(s.dates/6)*10)}
   const score=parts.quality+parts.topic+parts.atlas+parts.dated
-  let decision=score>=60?'strong':score>=35?'maybe':'weak'
+  // Readable text alone is worth 35 points, so the score by itself cannot tell a good source from an unrelated book. The decision
+  // therefore rests on relevance (on-topic words, places the atlas holds, dated entries; 65 at most): strong needs 35 of it and a score of 60.
+  const relevance65=parts.topic+parts.atlas+parts.dated
+  let decision=relevance65>=35&&score>=60?'strong':relevance65>=15?'maybe':'weak'
   // Good descriptions but an unusable text layer: only these go to a real OCR step.
   if(parts.quality<12&&relevance>=3)decision='needs-ocr'
-  return {score,parts,decision}
+  return {score,parts,relevance:relevance65,decision}
 }
 export const screenText=(text,payload,names)=>{
   const q=quality(text),s=topicSignals(text,{topics:payload.topics||[],names}),r=scoreScreen(q,s,{relevance:payload.relevance||0})
