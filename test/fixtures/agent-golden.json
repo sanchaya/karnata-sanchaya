@@ -1,0 +1,26 @@
+{
+  "note": "Golden cases for `npm run agents:eval`. Rules cases always run; same-as cases run only when a local model is configured. Add cases from records a person has reviewed.",
+  "licence": [
+    {"url":"https://www.wikidata.org/wiki/Q1","status":"ok"},
+    {"url":"https://en.wikipedia.org/wiki/Kuvempu","status":"flag"},
+    {"url":"https://archive.org/details/x","status":"ok"},
+    {"url":"https://palimpsest.world/polity/hoysala-kingdom","status":"blocked"},
+    {"url":"https://example.org/page","status":"flag"},
+    {"url":"not a url","status":"blocked"}
+  ],
+  "verify": [
+    {"name":"outside Karnataka","candidate":{"title":{"en":"Someone New"},"source":{"url":"https://www.wikidata.org/wiki/Q9"},"coords":[88.4,22.6]},"decision":"reject"},
+    {"name":"already in the atlas by Wikidata id","candidate":{"title":{"en":"Another Name"},"qid":"Q1611385","source":{"url":"https://www.wikidata.org/wiki/Q1611385"}},"decision":"reject"},
+    {"name":"clean new person","candidate":{"title":{"en":"Zzyzx Qwertyuiop"},"qid":"Q99999999","source":{"url":"https://www.wikidata.org/wiki/Q99999999"},"coords":[76.0,14.0]},"decision":"pass"},
+    {"name":"wikipedia source needs a licence flag","candidate":{"title":{"en":"Zzyzx Qwertyuiop"},"source":{"url":"https://en.wikipedia.org/wiki/Zzyzx"},"coords":[76.0,14.0]},"decision":"flag"},
+    {"name":"palimpsest content is blocked","candidate":{"title":{"en":"Zzyzx Qwertyuiop"},"source":{"url":"https://palimpsest.world/dossier/x"}},"decision":"reject"}
+  ],
+  "sameAs": [
+    {"a":{"name":"Kuvempu"},"b":{"name":"K. V. Puttappa"},"same":true},
+    {"a":{"name":"Da. Ra. Bendre"},"b":{"name":"D. R. Bendre"},"same":true},
+    {"a":{"name":"Pampa"},"b":{"name":"Ranna"},"same":false},
+    {"a":{"name":"Basavanna","role":"vachana poet"},"b":{"name":"Basavaraj Rajguru","role":"musician"},"same":false},
+    {"a":{"name":"Shishunala Sharif"},"b":{"name":"Santha Shishunala Sharifa","kind":"1990 film"},"same":false},
+    {"a":{"name":"Akka Mahadevi"},"b":{"name":"Mahadevi Akka"},"same":true}
+  ]
+}

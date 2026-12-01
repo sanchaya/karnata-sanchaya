@@ -10,6 +10,7 @@ import Berunda from './Berunda'
 import AdminDiscoveryQueue from './AdminDiscoveryQueue'
 import AdminInbox from './AdminInbox'
 import AdminIntegrations from './AdminIntegrations'
+import AdminAgents from './AdminAgents'
 import { calculateDatasetDepth } from './data/dataset-depth'
 
 const collections = Object.keys(collectionLabels)
@@ -89,8 +90,8 @@ adminText.kn.collections.peopleCandidates='ವ್ಯಕ್ತಿಗಳ ಪರಿ
 adminText.kn.collections.martyrCandidates='ಹುತಾತ್ಮರ ನಿಘಂಟು ಪರಿಶೀಲನಾ ಅಭ್ಯರ್ಥಿಗಳು'
 Object.assign(adminText.kn,{progressTitle:'ದತ್ತಾಂಶ ಪ್ರಗತಿ ವರದಿ',progressIntro:'ಸಾರ್ವಜನಿಕ ಪೋರ್ಟಲ್ ವ್ಯಾಪ್ತಿ ಮತ್ತು ಪ್ರಸ್ತುತ MariaDB ಆವೃತ್ತಿಯ ಸ್ಥಿತಿ',portalDepth:'ಪೋರ್ಟಲ್ ದತ್ತಾಂಶ ವ್ಯಾಪ್ತಿ',portalRecords:'ಒಟ್ಟು ಪೋರ್ಟಲ್ ದಾಖಲೆಗಳು',researchLeads:'ಸಂಶೋಧನಾ ಸುಳಿವುಗಳು',geographyRecords:'ನಕ್ಷೆಯಲ್ಲಿರುವ ನಿಸರ್ಗ ಮತ್ತು ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು',sources:'ಆಕರಗಳು',relationships:'ಸಂಬಂಧಗಳು',revisionProgress:'MariaDB ಆವೃತ್ತಿ ಪರಿಶೀಲನೆ',revisionRecords:'ಈ ಆವೃತ್ತಿಯ ದಾಖಲೆಗಳು',verified:'ಪರಿಶೀಲಿಸಿದ / ಪ್ರಕಟಿತ',pending:'ಪರಿಶೀಲನೆ ಬಾಕಿ',validationErrors:'ದತ್ತಾಂಶ ದೋಷಗಳು',coverage:'ವ್ಯಾಪ್ತಿ',collectionProgress:'ಸಂಗ್ರಹವಾರು ಪ್ರಗತಿ'})
 Object.assign(adminText.en,{progressTitle:'Dataset progress report',progressIntro:'Public portal depth and the status of the current MariaDB revision',portalDepth:'Portal dataset depth',portalRecords:'Total portal records',researchLeads:'Research leads',geographyRecords:'Mapped nature and protected areas',sources:'Sources',relationships:'Relationships',revisionProgress:'MariaDB revision review',revisionRecords:'Records in this revision',verified:'Reviewed / published',pending:'Pending review',validationErrors:'Validation errors',coverage:'Coverage',collectionProgress:'Collection progress'})
-Object.assign(adminText.kn,{adminTabs:{overview:'ಅವಲೋಕನ',inbox:'ಸಂದೇಶಗಳು',integrations:'ಸಂಯೋಜನೆಗಳು',data:'ದತ್ತಾಂಶ ಸಂಪಾದಕ',translation:'ಅನುವಾದ ಪರಿಶೀಲನೆ',discovery:'ಸಂಶೋಧನಾ ಅನ್ವೇಷಣೆ'},adminSections:'ನಿರ್ವಾಹಕ ವಿಭಾಗಗಳು'})
-Object.assign(adminText.en,{adminTabs:{overview:'Overview',inbox:'Inbox',integrations:'Integrations',data:'Dataset editor',translation:'Translation review',discovery:'Research discovery'},adminSections:'Admin sections'})
+Object.assign(adminText.kn,{adminTabs:{overview:'ಅವಲೋಕನ',inbox:'ಸಂದೇಶಗಳು',integrations:'ಸಂಯೋಜನೆಗಳು',data:'ದತ್ತಾಂಶ ಸಂಪಾದಕ',translation:'ಅನುವಾದ ಪರಿಶೀಲನೆ',discovery:'ಸಂಶೋಧನಾ ಅನ್ವೇಷಣೆ',agents:'ಏಜೆಂಟ್‌ಗಳು'},adminSections:'ನಿರ್ವಾಹಕ ವಿಭಾಗಗಳು'})
+Object.assign(adminText.en,{adminTabs:{overview:'Overview',inbox:'Inbox',integrations:'Integrations',data:'Dataset editor',translation:'Translation review',discovery:'Research discovery',agents:'Agents'},adminSections:'Admin sections'})
 Object.assign(adminText.kn,{sourceUsage:'ಉಲ್ಲೇಖ ಬಳಕೆ',sourceUsageNote:'ಈ ಆಕರವನ್ನು ಬಳಸುವ ದಾಖಲೆಗಳು ಮತ್ತು ಸ್ಥಾನಸೂಚಿಗಳನ್ನು ಇಲ್ಲಿ ನೋಡಿ. ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಉಲ್ಲೇಖ ತಿದ್ದುಪಡಿ ಮಾಡಿ ಅಥವಾ ಹೊಸ ಆಕರ ಸೇರಿಸಿ.',noSourceUsage:'ಈ ಆಕರವನ್ನು ಇನ್ನೂ ಯಾವುದೇ ದಾಖಲೆ ಜೋಡಿಸಿಲ್ಲ.'})
 Object.assign(adminText.kn,{sourceReviewTitle:'ಆಕರ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ',citedSources:'ಉಲ್ಲೇಖಿತ ಆಕರಗಳು',unlinkedSources:'ಜೋಡಿಸದ ಆಕರಗಳು',pendingSources:'ಪರಿಶೀಲನೆ ಬಾಕಿ',sourceLinks:'ಬಳಕೆಗಳು',openSource:'ಆಕರ ತೆರೆಯಿರಿ',englishScope:'ಆಕರದ ಇಂಗ್ಲಿಷ್ ವ್ಯಾಪ್ತಿ',kannadaScope:'ಆಕರದ ಕನ್ನಡ ವ್ಯಾಪ್ತಿ',archiveId:'ಆರ್ಕೈವ್ ಗುರುತು',alternateUrls:'ಪರ್ಯಾಯ URLಗಳು (ಪ್ರತಿ ಸಾಲಿಗೆ ಒಂದು)'})
 Object.assign(adminText.en,{sourceReviewTitle:'Reference review register',citedSources:'Cited sources',unlinkedSources:'Unlinked sources',pendingSources:'Awaiting review',sourceLinks:'uses',openSource:'Open source',englishScope:'English evidence scope',kannadaScope:'Kannada evidence scope',archiveId:'Archive identifier',alternateUrls:'Alternate URLs (one per line)'})
@@ -250,6 +251,7 @@ export default function Admin({ onClose, locale='kn', onLocaleChange }) {
     {workspaceTab==='discovery'&&<div className="admin-workspace-panel" role="tabpanel">{connection==='ready'?<AdminDiscoveryQueue locale={locale}/>:<p className="admin-workspace-message">{connection==='loading'?'Connecting to MariaDB…':'MariaDB unavailable'}</p>}</div>}
     {workspaceTab==='inbox'&&<AdminInbox locale={locale}/>}
     {workspaceTab==='integrations'&&<AdminIntegrations locale={locale}/>}
+    {workspaceTab==='agents'&&<AdminAgents locale={locale}/>}
     {workspaceTab==='data'&&<main className="admin-main" role="tabpanel">
       <aside className="admin-nav">
         <label className="search" lang={locale}>{t.search}<input lang={locale} value={query} onChange={event=>setQuery(event.target.value)} placeholder={t.searchPlaceholder}/></label>

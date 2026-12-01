@@ -1,0 +1,7 @@
+{
+  "note": "Which local model handles which task; set one after `npm run agents:eval` shows it scores well, or set LLM_MODEL in the environment. Empty means no model is used for that task.",
+  "tasks": {
+    "default": "",
+    "same-as": ""
+  }
+}

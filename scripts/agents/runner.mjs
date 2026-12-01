@@ -1,0 +1,38 @@
+// Runs the agents. The portal queues jobs in MariaDB; this process picks them up, runs them and writes the results back.
+//   node scripts/agents/runner.mjs --once            run every queued job, then stop (use as a Coolify scheduled task)
+//   node scripts/agents/runner.mjs --loop            poll every 30 seconds
+//   node scripts/agents/runner.mjs --schedule        also queue the agents that are due (Guardian daily, scouts weekly, Builder and Exam never)
+//   node scripts/agents/runner.mjs --local <agent>   run one agent against an in-memory store and print the result (no database)
+import { atlasData } from '../../src/data/atlas.js'
+import { AGENT_IDS } from './names.mjs'
+import { dueAgents } from './rules.mjs'
+import { makeLlm } from './llm.mjs'
+import { dbStore, memoryStore } from './store.mjs'
+
+export async function runJob(job,{store,llm,extra={}}){
+  const lines=[],log=m=>lines.push(`${new Date().toISOString()} ${m}`)
+  if(!AGENT_IDS.includes(job.agent))return {status:'failed',summary:`Unknown agent ${job.agent}`,log:lines.join('\n')}
+  try{
+    const mod=await import(`./agents/${job.agent}.mjs`),out=await mod.default({params:job.params||{},store,atlas:atlasData,llm,log,...extra})
+    const added=await store.saveItems(job,(out.items||[]).map(i=>({...i,agent:job.agent})))
+    return {status:'done',summary:`${out.summary}${out.items?.length?` (${added} new of ${out.items.length})`:''}`,log:lines.join('\n')}
+  }catch(error){return {status:'failed',summary:String(error.message).slice(0,300),log:`${lines.join('\n')}\n${error.stack||error}`}}
+}
+
+if(import.meta.url===`file://${process.argv[1]}`){
+  const flag=n=>process.argv.includes(`--${n}`),llm=await makeLlm()
+  if(flag('local')){
+    const agent=process.argv[process.argv.indexOf('--local')+1],store=memoryStore(),res=await runJob({id:0,agent,params:{}},{store,llm})
+    console.log(res.status,res.summary);console.log(JSON.stringify(store.rows.slice(0,3),null,1));process.exit(res.status==='done'?0:1)
+  }
+  const store=await dbStore()
+  const cycle=async()=>{
+    if(!(await store.enabled())){console.log('Agents are switched off in the portal.');return}
+    if(flag('schedule'))for(const agent of dueAgents(await store.lastRuns()))if(await store.enqueue(agent,{}))console.log(`Queued ${agent}`)
+    for(let job=await store.claim();job;job=await store.claim()){
+      const res=await runJob(job,{store,llm});await store.finish(job.id,res.status,res.summary,res.log);console.log(`#${job.id} ${job.agent}: ${res.status}. ${res.summary}`)
+    }
+  }
+  await cycle()
+  if(flag('loop'))setInterval(()=>cycle().catch(e=>console.error(e)),30000);else await store.close()
+}

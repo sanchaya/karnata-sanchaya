@@ -1,0 +1,14 @@
+.admin-agents{display:grid;gap:14px;padding:6px 2px}
+.admin-agents header{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.admin-agents button{border:1px solid #c8d0ff;border-radius:99px;background:#f4f6ff;color:#3f37c9;padding:6px 12px;font-size:13px;cursor:pointer}.admin-agents button:disabled{opacity:.5;cursor:default}
+.admin-agents button.on,.agent-tabs button.on{background:#3f37c9;color:#fff;border-color:#3f37c9}.admin-agents button.ghost{background:#fff;color:#8a3b3b;border-color:#e0b4b4}
+.agent-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.agent-card{border:1px solid #e0dcd3;border-radius:10px;padding:12px;background:#fff;display:grid;gap:6px;align-content:start}.agent-card h4{margin:0}.agent-card p{margin:0;font-size:13px;color:#4a4339}
+.agent-card footer{display:flex;justify-content:space-between;align-items:center;gap:8px}.agent-card label{font-size:12px}
+.agent-tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.agent-tabs b{margin-left:4px}.agent-tabs select{margin-left:auto}
+.agent-items{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.agent-item{display:flex;justify-content:space-between;gap:12px;border:1px solid #e6e1d8;border-radius:8px;padding:10px;background:#fff}.agent-item.rejected{opacity:.6}
+.agent-item>div:first-child{display:grid;gap:3px}.agent-item small{color:#5f564a}.agent-item ol{margin:2px 0;padding-left:22px}.agent-item .right{font-weight:700}
+.agent-flag{color:#8a5a00}.agent-safe{color:#1d6b4a}.agent-actions{display:flex;gap:6px;align-items:flex-start;flex-wrap:wrap;justify-content:flex-end}.agent-actions span{font-size:12px;color:#5f564a;align-self:center}
+.agent-note{font-size:12.5px;color:#5f564a;margin:0}
+.agent-jobs{width:100%;border-collapse:collapse;font-size:12.5px}.agent-jobs td{padding:5px 8px;border-bottom:1px solid #eee;vertical-align:top}.s-failed{color:#a83e32}.s-done{color:#1d6b4a}

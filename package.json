@@ -40,7 +40,11 @@
     "build:app": "VITE_STATIC_DATASET=true vite build --outDir dist-app --emptyOutDir",
     "app:sync": "npm run build:app && cap sync",
     "app:android": "npm run app:sync && cap open android",
-    "app:ios": "npm run app:sync && cap open ios"
+    "app:ios": "npm run app:sync && cap open ios",
+    "agents:run": "node scripts/agents/runner.mjs --once",
+    "agents:schedule": "node scripts/agents/runner.mjs --once --schedule",
+    "agents:eval": "node scripts/agents/eval.mjs",
+    "agents:local": "node scripts/agents/runner.mjs --local"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",

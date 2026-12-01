@@ -97,7 +97,7 @@ edits do not appear on GitHub Pages until this approved export occurs.
 
 ## Improvement agents
 
-A nightly Guardian (tests, new Kannada needing proofreading, cited-link sample) and a pull-request check run on GitHub; later agents scout new data and propose changes, always as branches for review. See `docs/agents.md`.
+Agents scout new data, check it, rank ideas and draft quiz questions; you accept or reject what they propose in the **Agents** tab of the administrator portal. Nothing they make is public. A nightly Guardian and a pull-request check also run on GitHub. See `docs/agents.md`.
 
 ## Globe and year ruler
 
