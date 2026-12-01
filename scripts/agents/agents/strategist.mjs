@@ -13,6 +13,7 @@ export const ideasFrom=({atlas,counts,wanted=DATA_WANTED})=>{
   if(c('segment','proposed'))add(`Look at ${c('segment','proposed')} proposed segment(s)`,'Agents found clusters of candidates that may deserve a page.',70)
   if(c('candidate','accepted'))add(`Run the Builder on ${c('candidate','accepted')} accepted candidate(s)`,'Accepted candidates are waiting to be packed into a branch.',65)
   if(c('candidate','proposed'))add(`Decide on ${c('candidate','proposed')} candidate(s) waiting in the queue`,'Scouts found them and the Verifier passed or flagged them.',60)
+  if(c('ocr-job','proposed'))add(`${c('ocr-job','proposed')} archive item(s) have strong descriptions but unusable text`,'Only these need a real OCR pass; everything else was judged from the text files.',55)
   if(c('quiz','accepted'))add(`${c('quiz','accepted')} quiz draft(s) accepted`,'Public Exam mode needs enough exam-safe questions first: those whose records are reviewed.',50)
   return ideas.sort((a,b)=>b.score-a.score).map((x,i)=>({...x,rank:i+1}))
 }

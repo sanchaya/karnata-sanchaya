@@ -147,9 +147,9 @@ test('anything the builder has staged on a branch is valid and still needs revie
 
 test('schedules put the Guardian daily and the scouts weekly, and never schedule the Builder or Exam coach',()=>{
   const now=new Date('2026-12-10T00:00:00Z')
-  assert.deepEqual(dueAgents({},now).sort(),['guardian','scout-archive','scout-library','scout-wikidata','segments','strategist','verify'].sort())
-  const fresh=Object.fromEntries(['guardian','scout-archive','scout-library','scout-wikidata','segments','strategist','verify'].map(a=>[a,'2026-12-08T00:00:00Z']))
-  assert.deepEqual(dueAgents(fresh,now).sort(),['guardian','verify'].sort())
+  assert.deepEqual(dueAgents({},now).sort(),['deep-read','guardian','scout-archive','scout-library','scout-wikidata','screen-text','segments','strategist','verify'].sort())
+  const fresh=Object.fromEntries(['deep-read','guardian','scout-archive','scout-library','scout-wikidata','screen-text','segments','strategist','verify'].map(a=>[a,'2026-12-08T00:00:00Z']))
+  assert.deepEqual(dueAgents(fresh,now).sort(),['deep-read','guardian','screen-text','verify'].sort())
   assert.ok(!dueAgents({},now).includes('builder')&&!dueAgents({},now).includes('exam'))
 })
 
@@ -195,4 +195,82 @@ test('the AI policy exists, matches what is enforced, and is shown to readers in
   for(const file of ['server/agents-routes.js','test/agents.test.js','scripts/agents/rules.mjs','scripts/agents/guardian.mjs','docs/agents.md','LICENSING.md','docs/data-model.md'])await readFile(new URL(`../${file}`,import.meta.url),'utf8')
   assert.match(about,/How AI is used/);assert.match(about,/ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಬಳಕೆ ಹೇಗೆ/);assert.match(about,/docs\/ai-use\.md/)
   assert.doesNotMatch(doc+about,/claude|anthropic|openai|chatgpt|gemini/i);assert.match(readme,/docs\/ai-use\.md/)
+})
+
+import { deepSummary, findYears, quality, sampleRanges, scoreScreen, screenText, scriptShare, atlasNames } from '../scripts/agents/text-screen.mjs'
+import screenRun, { fetchSlices, findTextName } from '../scripts/agents/agents/screen-text.mjs'
+import deepRun from '../scripts/agents/agents/deep-read.mjs'
+
+const names=new Set(['kolar','mysore','dharwad','belur','halebidu','hampi'])
+const good=Array.from({length:60},(_,i)=>`In the reign of the Hoysala king the inscription records a grant of land to the temple at Belur in Saka 1${100+i} and the donation of gifts by the minister of the kingdom near Halebidu`).join('\n')
+const garbage=Array.from({length:60},()=>'|~ ^_= <> {} \\ ;;; ,, ..').join('\n')
+const kannada=Array.from({length:60},()=>'ಶಾಸನದಲ್ಲಿ ರಾಜನು ದೇವಾಲಯಕ್ಕೆ ಭೂಮಿಯನ್ನು ದಾನ ಮಾಡಿದನು ಎಂದು ಹೇಳಲಾಗಿದೆ').join('\n')
+
+test('only a few slices of a long text file are read, never all of it',()=>{
+  assert.deepEqual(sampleRanges(100000),[[0,99999]]);assert.deepEqual(sampleRanges(NaN),[[0,196607]])
+  const r=sampleRanges(5_000_000);assert.equal(r.length,3);assert.equal(r[0][0],0);assert.ok(r.reduce((n,[a,b])=>n+b-a+1,0)<=196608);assert.equal(r[2][1],4_999_999)
+})
+
+test('text is judged on readability, topic, ties to places the atlas holds, and dates',()=>{
+  assert.ok(scriptShare(kannada).kn>0.9&&scriptShare(good).latin>0.9)
+  assert.ok(quality(good).wordRatio>0.8);assert.ok(quality(garbage).wordRatio<0.2);assert.equal(quality('too short').wordRatio,0)
+  assert.deepEqual(findYears('Saka 1105, A.D. 1183, 1250 A.D. and 99999 or Saka 12'),[1105,1183,1250])
+  const strong=screenText(good,{topics:['epigraphy'],relevance:5},names);assert.equal(strong.decision,'strong');assert.ok(strong.score>=60&&strong.signals.atlasNames.includes('belur')&&strong.signals.dates>=6)
+  const bad=screenText(garbage,{topics:['epigraphy'],relevance:1},names);assert.equal(bad.decision,'weak')
+  assert.equal(screenText(garbage,{topics:['epigraphy'],relevance:5},names).decision,'needs-ocr','a strong description with unusable text goes to the OCR queue, not the bin')
+  const kn=screenText(kannada,{topics:['epigraphy'],relevance:1},names);assert.equal(kn.signals.script,'kn');assert.ok(kn.signals.density>50,'Kannada topic words count, by stem');assert.ok(kn.parts.quality>=30)
+  assert.equal(scoreScreen({wordRatio:0.9,garbage:0},{density:20,atlasHits:9,dates:9}).decision,'strong')
+  assert.ok(atlasNames(atlasData).size>20)
+})
+
+test('the deep read keeps structure only: pages, years, known places, headings, and no text',()=>{
+  const raw=['No. 12\nIn Saka 1105 at Belur a grant','plain page','Inscription 13\nA.D. 1183 Halebidu'].join('\f')
+  const d=deepSummary(raw,names);assert.equal(d.pages,3);assert.equal(d.pagesWithLeads,2);assert.deepEqual(d.years,[1105,1183]);assert.deepEqual(d.places.sort(),['belur','halebidu']);assert.equal(d.entryHeadings,2)
+  assert.ok(!JSON.stringify(d).includes('a grant'),'no passage of the text is kept')
+})
+
+function fakeArchive(files){
+  const calls=[]
+  const f=async(url,opts={})=>{
+    calls.push({url,range:opts.headers?.Range})
+    const m=/download\/([^/]+)\/(.+)$/.exec(url)
+    if(url.includes('/metadata/')){const id=/metadata\/([^/]+)/.exec(url)[1];return {ok:true,status:200,json:async()=>({result:files[id]?.meta||[]})}}
+    const file=files[m[1]];if(!file||(file.name&&decodeURIComponent(m[2])!==file.name&&!file.alt))return {ok:false,status:404,headers:{get:()=>null},text:async()=>''}
+    if(file.name&&decodeURIComponent(m[2])!==file.name)return {ok:false,status:404,headers:{get:()=>null},text:async()=>''}
+    const body=file.text,r=/bytes=(\d+)-(\d+)/.exec(opts.headers?.Range||'')
+    if(r){const slice=body.slice(Number(r[1]),Number(r[2])+1);return {ok:true,status:206,headers:{get:h=>h==='content-range'?`bytes ${r[1]}-${r[2]}/${body.length}`:null},text:async()=>slice}}
+    return {ok:true,status:200,headers:{get:()=>null},text:async()=>body}
+  }
+  return {f,calls}
+}
+
+test('stage 1 screens from the text file with byte ranges, rejects weak items, queues OCR only for strong descriptions, and leaves the rest',async()=>{
+  const store=memoryStore(),big=good.repeat(400)
+  const cand=(id,relevance,title)=>({kind:'candidate',key:id,payload:{entity:'archive-item',title:{en:title},source:{url:`https://archive.org/details/${id}`},topics:['epigraphy'],relevance,checks:{decision:'pass'},cluster:'library:epigraphy-karnataka'}})
+  await store.saveItems({id:1},[cand('strongbook',5,'Epigraphia X'),cand('junkweak',1,'Junk'),cand('junkstrong',5,'Inscriptions Y'),cand('notext',1,'Z'),cand('oddname',5,'Epigraphia W'),{kind:'candidate',key:'person',payload:{entity:'person',title:{en:'P'},source:{url:'https://www.wikidata.org/wiki/Q1'},checks:{decision:'pass'}}}])
+  const {f,calls}=fakeArchive({strongbook:{name:'strongbook_djvu.txt',text:big},junkweak:{name:'junkweak_djvu.txt',text:garbage},junkstrong:{name:'junkstrong_djvu.txt',text:garbage},oddname:{name:'odd_file.txt',text:good,meta:[{name:'odd_file.txt',format:'DjVuTXT'}]}})
+  const out=await screenRun({store,atlas:atlasData,params:{limit:40},log:()=>{},fetch:f,sleep:0})
+  assert.match(out.summary,/Screened 5: 2 strong, 0 maybe, 1 rejected as weak, 1 to the OCR queue, 1 without text/)
+  const by=id=>store.rows.find(r=>r.payload.source?.url?.endsWith(id))
+  assert.equal(by('strongbook').payload.screen.decision,'strong');assert.equal(by('strongbook').status,'proposed')
+  assert.equal(by('junkweak').status,'rejected');assert.match(by('junkweak').reason,/Text screen: weak/)
+  assert.equal(by('junkstrong').payload.screen.decision,'needs-ocr');assert.equal(out.items.length,1);assert.equal(out.items[0].kind,'ocr-job');assert.equal(out.items[0].key,'junkstrong')
+  assert.equal(by('notext').payload.screen.decision,'no-text');assert.equal(by('oddname').payload.screen.decision,'strong','a text file with an unusual name is found from the file list')
+  assert.ok(calls.some(c=>c.range==='bytes=0-98303'),'a head slice is requested');assert.ok(calls.some(c=>c.range&&c.range!=='bytes=0-98303'),'long files get middle and tail slices')
+  assert.ok(!calls.some(c=>/\.pdf/i.test(c.url)),'a PDF is never fetched')
+  assert.match((await screenRun({store,atlas:atlasData,params:{},log:()=>{},fetch:f,sleep:0})).summary,/Screened 0/)
+})
+
+test('stage 2 reads only strong items, once, and stores structure without text',async()=>{
+  const store=memoryStore()
+  await store.saveItems({id:1},[{kind:'candidate',key:'a',payload:{entity:'archive-item',title:{en:'A'},source:{url:'https://archive.org/details/a'},screen:{decision:'strong',txt:'https://archive.org/download/a/a_djvu.txt'}}},{kind:'candidate',key:'b',payload:{entity:'archive-item',title:{en:'B'},source:{url:'https://archive.org/details/b'},screen:{decision:'maybe'}}}])
+  const {f}=fakeArchive({a:{name:'a_djvu.txt',text:['No. 1\nSaka 1105 Belur','x'].join('\f')}})
+  const out=await deepRun({store,atlas:atlasData,params:{},log:()=>{},fetch:f,sleep:0});assert.match(out.summary,/Deep-read 1 of 1/)
+  const a=store.rows.find(r=>r.key==='a')||store.rows[0];assert.equal(a.payload.deep.pages,2);assert.ok(!store.rows[1].payload.deep)
+  assert.match((await deepRun({store,atlas:atlasData,params:{},log:()=>{},fetch:f,sleep:0})).summary,/Deep-read 0 of 0/)
+})
+
+test('the portal shows the screen result and the OCR queue, and the strategist notices the queue',async()=>{
+  const ui=await read2('src/AdminAgents.jsx');assert.match(ui,/'ocr-job'/);assert.match(ui,/p\.screen/);assert.match(ui,/p\.deep/)
+  const ideas=ideasFrom({atlas:atlasData,counts:[{kind:'ocr-job',status:'proposed',total:4}]});assert.ok(ideas.some(i=>/unusable text/.test(i.title)))
 })

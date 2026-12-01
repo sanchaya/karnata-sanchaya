@@ -43,6 +43,8 @@ Everything below is reached only through the administrator portal (Admin, then t
 | Scout: Internet Archive | 1 | New items in the ServantsOfKnowledge and KarnatakaArchaeology collections since the last run, as pointers only. It lists everything new in those two collections; the library review is the topical one. | `candidate` items |
 | Scout: library review | 1 | Reviews the **JaiGyan** (about 1.86 million items, mostly state gazettes) and **ServantsOfKnowledge** (about 90,000) collections for epigraphy (Epigraphia Indica and Carnatica, South Indian Inscriptions, Indian Antiquary), archaeology, history and language, once for Karnataka and once for other states. Gazettes are excluded, and an item counts only if its own title or subjects name a topic and the region. The summary says how many matches exist per topic and collection (an item can sit in both), and the best 25 per topic go to the queue as pointer-only candidates, a different page of results each week. | `candidate` items |
 | Verifier | 2 | For each unchecked candidate: duplicate (by Wikidata id and by name against people, places, works, polities, sources and the writers list), point outside Karnataka, licence gate (CC0 and archive pointers in; Wikipedia facts only, flagged; Palimpsest content blocked; unknown flagged). With a local model it also asks one yes or no question about near-duplicates. | Rejects with reasons; flags for you |
+| Text screen (stage 1) | 2 | For each candidate that is an archive item and passed the Verifier: fetches a few **slices of its text file** (`_djvu.txt`, by byte range: the first 96 KB, and for long files a middle and an end slice, about 200 KB in all; never the PDF) and scores it 0 to 100: readable words (35), on-topic words in English or Kannada (35), place names the atlas already holds (20), dated entries (10). **Strong** (60 or more) waits for the deep read; **weak** (under 35) is rejected with the score as the reason (you can move it back from the portal); **maybe** stays as it is; an item whose description matched the topics well but whose text is unusable, or has no text file, goes to the **OCR queue**. | Score on the candidate; `ocr-job` items |
+| Deep read (stage 2) | 2 | Only for **strong** items: reads the whole text file page by page (up to 8 MB) and keeps structure only: which pages hold years or known places, the range of years, the places the atlas holds, the number of entry headings. No passage of the text is stored. | Summary on the candidate |
 | Segment detector | 3 | Groups candidates by theme; 8 or more in one group becomes a proposal for a page or tab. | `segment` items |
 | Strategist | 3 | Ranks ideas from the review backlog, missing Kannada names, the high-priority Data wanted list, and the queues. | `idea` items with a rank |
 | Builder | 4 | Packs **accepted** candidates into `src/data/agent-staged/<date>-candidates.json` on a new branch `agent/staged-<date>-<n>`. The atlas does not read that file yet, so nothing changes on the site. It never pushes to `main`; pushing the branch needs `params.push` and `AGENTS_ALLOW_PUSH=true` on the runner. | A branch; items marked `built` |
@@ -50,10 +52,20 @@ Everything below is reached only through the administrator portal (Admin, then t
 
 **Exam mode is not on the public site.** Only 2 records in the atlas are marked reviewed or published today, so almost no question is exam-safe. Public Exam mode should wait until enough records are reviewed, and should show only questions you accepted that are also exam-safe. A syllabus map (KPSC/KAS, UPSC, SSC, TET) needs the real syllabi from you; none is invented here.
 
+## How an archive item flows (cheap first, expensive only if earned)
+
+1. **Scouts** find an item from its catalogue description (no download).
+2. **Verifier** checks duplicate and licence (no download).
+3. **Text screen** reads about 200 KB of the archive's own text file and scores it.
+4. **Deep read** reads the whole text file, only if the score was strong.
+5. **OCR queue** holds only items whose description is strong but whose text file is unusable. A real OCR pass on the PDF is **not built yet**; the queue is the list for it, so the expensive step is only ever spent on items that earned it.
+
+You decide at every step: nothing here accepts anything, and the staged data still goes through the Builder and a pull request.
+
 ## Running it
 
 - **Database:** run migration 018 (`npm run db:migrate`; the Docker start command already does).
-- **On Coolify:** add a scheduled task to the application with the command `npm run agents:schedule` every 15 minutes. It queues what is due (Guardian and Verifier daily; the scouts including the library review, segments and Strategist weekly; **never** the Builder or Exam coach) and runs every queued job, including ones you queued in the portal. `npm run agents:run` runs queued jobs only.
+- **On Coolify:** add a scheduled task to the application with the command `npm run agents:schedule` every 15 minutes. It queues what is due (Guardian, Verifier, text screen and deep read daily; the scouts including the library review, segments and Strategist weekly; **never** the Builder or Exam coach) and runs every queued job, including ones you queued in the portal. `npm run agents:run` runs queued jobs only.
 - **Builder** needs a git clone with `origin` set, so run it where the repository lives (for example your NUC), not in the web container.
 - **Locally, no database:** `npm run agents:local -- exam` (or any agent id) runs one agent against an in-memory store and prints what it would propose.
 
@@ -67,6 +79,7 @@ Every agent works without a model. To add one, run an OpenAI-compatible server (
 
 - More scouts (open-data portals, award lists, news for current events).
 - Wiring accepted staged records into the atlas data modules (a person does it from the branch).
+- The PDF OCR step itself (the OCR queue lists what needs it) and Kannada stems beyond the first draft list in `scripts/agents/text-screen.mjs`.
 - The syllabus map and the public Exam mode.
 - A pull-request opener for the Builder; it stops at the branch.
 
