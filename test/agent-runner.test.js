@@ -84,7 +84,7 @@ test('a runner token can never publish: it cannot accept, reopen or build what a
 test('the GitHub workflow asks first, runs only when there is work, and keeps the Builder behind a variable',async()=>{
   const wf=await readFile(new URL('../.github/workflows/agents.yml',import.meta.url),'utf8'),runner=await readFile(new URL('../scripts/agents/runner.mjs',import.meta.url),'utf8'),builder=await readFile(new URL('../scripts/agents/agents/builder.mjs',import.meta.url),'utf8')
   assert.match(wf,/cron: '\*\/30/);assert.match(wf,/repository_dispatch/);assert.match(wf,/\/api\/agent-runner\/pending/);assert.match(wf,/steps\.gate\.outputs\.work == 'true'/)
-  assert.match(wf,/HTTP \$code/);assert.match(wf,/\[ "\$code" = "401" \] \|\| \[ "\$code" = "403" \]/);assert.match(wf,/exit 1/,'a refusal by the app or Cloudflare fails the run instead of being hidden')
+  assert.match(wf,/HTTP \$code/);assert.match(wf,/\[ "\$code" = "401" \] \|\| \[ "\$code" = "403" \]/);assert.match(wf,/cf-ray/,'the Cloudflare Ray ID is printed so the blocking rule can be found');assert.match(wf,/exit 1/,'a refusal by the app or Cloudflare fails the run instead of being hidden')
   assert.match(wf,/vars\.AGENTS_GITHUB_RUNNER == 'true'/);assert.match(wf,/github\.event_name == 'workflow_dispatch'/,'scheduled runs are opt-in; a manual run always works')
   assert.match(wf,/vars\.AGENTS_ENABLED != 'false'/);assert.match(wf,/AGENTS_ALLOW_PUSH: \$\{\{ vars\.AGENTS_ALLOW_PUSH \}\}/);assert.match(wf,/runner\.mjs --once --schedule --remote/)
   assert.doesNotMatch(wf,/secrets\.(?!AGENTS_API_URL|AGENTS_API_TOKEN)/,'only the two runner secrets')

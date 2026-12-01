@@ -45,7 +45,7 @@ jobs:
         id: gate
         run: |
           if [ -z "$AGENTS_API_URL" ] || [ -z "$AGENTS_API_TOKEN" ]; then echo "AGENTS_API_URL or AGENTS_API_TOKEN is not set; nothing to do."; echo "work=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          code=$(curl -sS --max-time 30 -o /tmp/pending.json -w '%{http_code}' -H "Authorization: Bearer $AGENTS_API_TOKEN" "$AGENTS_API_URL/api/agent-runner/pending" || echo 000)
+          code=$(curl -sS --max-time 30 -D /tmp/headers.txt -o /tmp/pending.json -w '%{http_code}' -H "Authorization: Bearer $AGENTS_API_TOKEN" "$AGENTS_API_URL/api/agent-runner/pending" || echo 000)
           echo "The app answered HTTP $code"
           if [ "$code" = "200" ]; then
             cat /tmp/pending.json; echo
@@ -53,6 +53,8 @@ jobs:
           elif [ "$code" = "401" ] || [ "$code" = "403" ]; then
             echo "::error::The app refused the runner (HTTP $code). 401 means AGENT_RUNNER_TOKEN in the app differs from the AGENTS_API_TOKEN secret. 403 usually means something in front of the app (for example Cloudflare) blocked GitHub's servers; allow /api/agent-runner/ there (docs/agents.md)."
             head -c 300 /tmp/pending.json; echo
+            # Cloudflare names the request (cf-ray) and says what it did (cf-mitigated). Search the Ray ID in Cloudflare > Security > Events to see which rule or setting acted.
+            grep -i -E '^(cf-ray|cf-mitigated|server):' /tmp/headers.txt || true
             exit 1
           else
             echo "::warning::The app did not answer properly (HTTP $code); nothing to do this time."
