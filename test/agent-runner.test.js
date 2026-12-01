@@ -129,3 +129,9 @@ test('the portal says why it is empty and when a runner last checked in',async()
   const ui=await readFile(new URL('../src/AdminAgents.jsx',import.meta.url),'utf8'),routes=await readFile(new URL('../server/agents-routes.js',import.meta.url),'utf8'),runner=await readFile(new URL('../scripts/agents/runner.mjs',import.meta.url),'utf8')
   assert.match(ui,/No runner has contacted the app yet/);assert.match(ui,/state\.runnerSeen/);assert.match(routes,/runner_seen/);assert.match(runner,/store\.heartbeat/)
 })
+
+test('the compose file hands the agent settings to the container, blank by default, because Coolify passes only what it lists',async()=>{
+  const c=await readFile(new URL('../compose.yaml',import.meta.url),'utf8'),portal=c.slice(c.indexOf('  portal:'))
+  for(const name of ['AGENT_RUNNER_TOKEN','GITHUB_REPOSITORY','GITHUB_DISPATCH_TOKEN'])assert.match(portal,new RegExp(`      ${name}: \\$\\{${name}:-\\}`),`${name} must be passed to the portal service`)
+  assert.doesNotMatch(c,/AGENT_RUNNER_TOKEN: [^$\s]/,'no token is written into the compose file')
+})

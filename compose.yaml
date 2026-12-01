@@ -35,6 +35,11 @@ services:
       DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
       DOCUMENT_ENCRYPTION_KEY: ${DOCUMENT_ENCRYPTION_KEY:?Set DOCUMENT_ENCRYPTION_KEY in .env}
       PRIVATE_UPLOAD_DIR: /app/var/private-uploads
+      # Improvement agents (docs/agents.md). Blank keeps the runner API off. Coolify passes only the variables listed here,
+      # so a variable added in Coolify's Environment Variables has no effect until it is named in this list.
+      AGENT_RUNNER_TOKEN: ${AGENT_RUNNER_TOKEN:-}
+      GITHUB_REPOSITORY: ${GITHUB_REPOSITORY:-}
+      GITHUB_DISPATCH_TOKEN: ${GITHUB_DISPATCH_TOKEN:-}
     volumes:
       - atlas_private_documents:/app/var/private-uploads
     ports:
