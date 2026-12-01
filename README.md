@@ -95,6 +95,10 @@ edits do not appear on GitHub Pages until this approved export occurs.
 
 `#climate` shows district rainfall from 1891 (GPCC rain-gauge analysis), 1901 (CRU TS) and 1981 (NASA POWER, modelled) against the 1991–2020 normal, with a side-by-side comparison of the three, and temperature from 1981. See `docs/land-climate.md` for sources, the crop-data plan and what is still needed.
 
+## Improvement agents
+
+A nightly Guardian (tests, new Kannada needing proofreading, cited-link sample) and a pull-request check run on GitHub; later agents scout new data and propose changes, always as branches for review. See `docs/agents.md`.
+
 ## Globe and year ruler
 
 `#globe` is a draggable globe of the atlas's dated global relations, and the main atlas timeline is now a needle over a sliding year ruler (design after Palimpsest, MIT). See `docs/globe-and-ruler.md`.
