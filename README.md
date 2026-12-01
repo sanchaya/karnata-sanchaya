@@ -95,6 +95,10 @@ edits do not appear on GitHub Pages until this approved export occurs.
 
 `#climate` shows district rainfall from 1891 (GPCC rain-gauge analysis), 1901 (CRU TS) and 1981 (NASA POWER, modelled) against the 1991–2020 normal, with a side-by-side comparison of the three, and temperature from 1981. See `docs/land-climate.md` for sources, the crop-data plan and what is still needed.
 
+## How AI is used
+
+AI drafts and searches; it never decides what is true and nothing it makes is published without a person. See `docs/ai-use.md` (the policy, the guardrails that exist, and what contributors should do) and the About page.
+
 ## Improvement agents
 
 Agents scout new data, check it, rank ideas and draft quiz questions; you accept or reject what they propose in the **Agents** tab of the administrator portal. Nothing they make is public. A nightly Guardian and a pull-request check also run on GitHub. See `docs/agents.md`.

@@ -147,8 +147,8 @@ test('anything the builder has staged on a branch is valid and still needs revie
 
 test('schedules put the Guardian daily and the scouts weekly, and never schedule the Builder or Exam coach',()=>{
   const now=new Date('2026-12-10T00:00:00Z')
-  assert.deepEqual(dueAgents({},now).sort(),['guardian','scout-archive','scout-wikidata','segments','strategist','verify'].sort())
-  const fresh=Object.fromEntries(['guardian','scout-archive','scout-wikidata','segments','strategist','verify'].map(a=>[a,'2026-12-08T00:00:00Z']))
+  assert.deepEqual(dueAgents({},now).sort(),['guardian','scout-archive','scout-library','scout-wikidata','segments','strategist','verify'].sort())
+  const fresh=Object.fromEntries(['guardian','scout-archive','scout-library','scout-wikidata','segments','strategist','verify'].map(a=>[a,'2026-12-08T00:00:00Z']))
   assert.deepEqual(dueAgents(fresh,now).sort(),['guardian','verify'].sort())
   assert.ok(!dueAgents({},now).includes('builder')&&!dueAgents({},now).includes('exam'))
 })
@@ -168,4 +168,31 @@ test('the portal and server wire the agents as administrator-only, with decision
 test('the public site gains nothing from agents: no public route or page reads their tables',async()=>{
   const app=await read2('server/app.js'),appJsx=await read2('src/App.jsx')
   assert.doesNotMatch(app,/FROM agent_(items|jobs)/);assert.doesNotMatch(appJsx,/agent_items|AdminAgents|\/api\/administration\/agents/)
+})
+
+import libraryRun, { classify as libClassify, toCandidates as libCandidates, topicQuery, TOPICS as LIB_TOPICS, COLLECTIONS as LIB_COLLECTIONS } from '../scripts/agents/agents/scout-library.mjs'
+test('the library review asks for both collections, leaves gazettes out, and keeps only on-topic items',async()=>{
+  assert.deepEqual(LIB_COLLECTIONS,['JaiGyan','ServantsOfKnowledge'])
+  const q=topicQuery('epigraphy','karnataka');assert.match(q,/collection:\(JaiGyan OR ServantsOfKnowledge\)/);assert.match(q,/NOT subject:\(gazette OR gazettes\)/);assert.match(q,/"south indian inscriptions"/);assert.match(q,/karnataka/)
+  assert.match(topicQuery('history','other-state'),/madras/)
+  const docs=[{identifier:'ec10',title:'Epigraphia Carnatica Inscription In Kolar District Vol.10',date:'1912-01-01',collection:['JaiGyan'],downloads:50},
+    {identifier:'gz',title:'Karnataka Gazette, 2018-08-09',subject:'Karnataka Gazette'},
+    {identifier:'noise',title:'A Streetcar Named Desire',subject:['drama']},
+    {identifier:'ganges',title:'Critical Studies In The Mahabharata Vol.i',subject:['ganga river history']},
+    {identifier:'ia',title:'The Indian Antiquary Vol-xxxviii(1909) Bombay inscriptions',collection:['ServantsOfKnowledge']}]
+  const k=libCandidates(docs,'karnataka');assert.deepEqual(k.map(x=>x.key),['ec10']);assert.equal(k[0].payload.cluster,'library:epigraphy-karnataka');assert.equal(k[0].payload.year,1912);assert.deepEqual(k[0].payload.topics,['epigraphy'])
+  assert.deepEqual(libCandidates(docs,'other-state').map(x=>x.key),['ia']);assert.equal(libClassify({title:'Kannada grammar'}).region,'karnataka')
+  assert.ok(Object.keys(LIB_TOPICS).includes('language')&&Object.keys(LIB_TOPICS).includes('archaeology'))
+  const pages=[];const f=async url=>{pages.push(url);return {ok:true,json:async()=>({response:{numFound:3,docs:url.includes('rows=0')?[]:docs}})}}
+  const out=await libraryRun({params:{perTopic:5},log:()=>{},fetch:f,sleep:0,now:new Date('2026-12-01')})
+  assert.match(out.summary,/karnataka epigraphy: 3 matches/);assert.ok(out.items.length>=2);assert.equal(new Set(out.items.map(i=>i.key)).size,out.items.length)
+  assert.equal((await libraryRun({params:{},log:()=>{},fetch:async()=>{throw new Error('down')},sleep:0})).items.length,0)
+})
+
+test('the AI policy exists, matches what is enforced, and is shown to readers in both languages without naming a vendor',async()=>{
+  const doc=await read2('docs/ai-use.md'),about=await read2('src/About.jsx'),readme=await read2('README.md')
+  assert.match(doc,/never decides what is true/);assert.match(doc,/needs-review/);assert.match(doc,/branch protection/i);assert.match(doc,/Guardian/)
+  for(const file of ['server/agents-routes.js','test/agents.test.js','scripts/agents/rules.mjs','scripts/agents/guardian.mjs','docs/agents.md','LICENSING.md','docs/data-model.md'])await readFile(new URL(`../${file}`,import.meta.url),'utf8')
+  assert.match(about,/How AI is used/);assert.match(about,/ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಬಳಕೆ ಹೇಗೆ/);assert.match(about,/docs\/ai-use\.md/)
+  assert.doesNotMatch(doc+about,/claude|anthropic|openai|chatgpt|gemini/i);assert.match(readme,/docs\/ai-use\.md/)
 })

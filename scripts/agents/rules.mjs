@@ -46,7 +46,7 @@ export const verifyCandidate=(candidate,index,{llmSameAs}={})=>{
 }
 
 // When is each scheduled agent due? Builder and Exam are never scheduled: they run only when an administrator asks.
-export const SCHEDULE={guardian:1,'scout-wikidata':7,'scout-archive':7,verify:1,segments:7,strategist:7}
+export const SCHEDULE={guardian:1,'scout-wikidata':7,'scout-archive':7,'scout-library':7,verify:1,segments:7,strategist:7}
 export const dueAgents=(lastRuns,now=new Date())=>Object.entries(SCHEDULE).filter(([agent,days])=>{
   const last=lastRuns[agent]?new Date(lastRuns[agent]):null
   return !last||(now-last)/86400000>=days

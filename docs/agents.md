@@ -40,7 +40,8 @@ Everything below is reached only through the administrator portal (Admin, then t
 |---|---|---|---|
 | Guardian | 0 | Tests, new Kannada lines for proofreading, a rotating sample of cited links, review counts. | Summary and a finding per dead link |
 | Scout: Wikidata | 1 | People born inside Karnataka's box who are poets, writers, novelists, playwrights or historians (Wikidata is CC0). | `candidate` items |
-| Scout: Internet Archive | 1 | New items in the ServantsOfKnowledge and KarnatakaArchaeology collections since the last run, as pointers only. It lists everything new there, so a topical filter is still to add. | `candidate` items |
+| Scout: Internet Archive | 1 | New items in the ServantsOfKnowledge and KarnatakaArchaeology collections since the last run, as pointers only. It lists everything new in those two collections; the library review is the topical one. | `candidate` items |
+| Scout: library review | 1 | Reviews the **JaiGyan** (about 1.86 million items, mostly state gazettes) and **ServantsOfKnowledge** (about 90,000) collections for epigraphy (Epigraphia Indica and Carnatica, South Indian Inscriptions, Indian Antiquary), archaeology, history and language, once for Karnataka and once for other states. Gazettes are excluded, and an item counts only if its own title or subjects name a topic and the region. The summary says how many matches exist per topic and collection (an item can sit in both), and the best 25 per topic go to the queue as pointer-only candidates, a different page of results each week. | `candidate` items |
 | Verifier | 2 | For each unchecked candidate: duplicate (by Wikidata id and by name against people, places, works, polities, sources and the writers list), point outside Karnataka, licence gate (CC0 and archive pointers in; Wikipedia facts only, flagged; Palimpsest content blocked; unknown flagged). With a local model it also asks one yes or no question about near-duplicates. | Rejects with reasons; flags for you |
 | Segment detector | 3 | Groups candidates by theme; 8 or more in one group becomes a proposal for a page or tab. | `segment` items |
 | Strategist | 3 | Ranks ideas from the review backlog, missing Kannada names, the high-priority Data wanted list, and the queues. | `idea` items with a rank |
@@ -52,7 +53,7 @@ Everything below is reached only through the administrator portal (Admin, then t
 ## Running it
 
 - **Database:** run migration 018 (`npm run db:migrate`; the Docker start command already does).
-- **On Coolify:** add a scheduled task to the application with the command `npm run agents:schedule` every 15 minutes. It queues what is due (Guardian and Verifier daily; the scouts, segments and Strategist weekly; **never** the Builder or Exam coach) and runs every queued job, including ones you queued in the portal. `npm run agents:run` runs queued jobs only.
+- **On Coolify:** add a scheduled task to the application with the command `npm run agents:schedule` every 15 minutes. It queues what is due (Guardian and Verifier daily; the scouts including the library review, segments and Strategist weekly; **never** the Builder or Exam coach) and runs every queued job, including ones you queued in the portal. `npm run agents:run` runs queued jobs only.
 - **Builder** needs a git clone with `origin` set, so run it where the repository lives (for example your NUC), not in the web container.
 - **Locally, no database:** `npm run agents:local -- exam` (or any agent id) runs one agent against an in-memory store and prints what it would propose.
 
@@ -64,7 +65,7 @@ Every agent works without a model. To add one, run an OpenAI-compatible server (
 
 ## Not built yet
 
-- A topical filter for the Internet Archive scout, and more scouts (open-data portals, award lists, news for current events).
+- More scouts (open-data portals, award lists, news for current events).
 - Wiring accepted staged records into the atlas data modules (a person does it from the branch).
 - The syllabus map and the public Exam mode.
 - A pull-request opener for the Builder; it stops at the branch.
