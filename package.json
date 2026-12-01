@@ -44,7 +44,8 @@
     "agents:run": "node scripts/agents/runner.mjs --once",
     "agents:schedule": "node scripts/agents/runner.mjs --once --schedule",
     "agents:eval": "node scripts/agents/eval.mjs",
-    "agents:local": "node scripts/agents/runner.mjs --local"
+    "agents:local": "node scripts/agents/runner.mjs --local",
+    "agents:secrets": "node scripts/agents-secrets.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",

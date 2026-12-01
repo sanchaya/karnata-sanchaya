@@ -4,7 +4,9 @@ name: Deploy live server (Coolify)
 # (Dockerfile) applies pending MariaDB migrations and merges the public dataset before the app starts,
 # so a deploy is also a migration. It does nothing until the two repository secrets below exist.
 #   COOLIFY_DEPLOY_URL  the deploy webhook URL from the application's Webhooks page in Coolify
-#   COOLIFY_TOKEN       a Coolify API token that may deploy
+#   COOLIFY_TOKEN       a Coolify API token that may deploy (and, to sync the agent settings below, write environment variables)
+# Optional: AGENTS_API_TOKEN (and AGENTS_DISPATCH_TOKEN) are copied into the app's environment as AGENT_RUNNER_TOKEN (and GITHUB_DISPATCH_TOKEN)
+# before the deploy, so the agent runner API switches on without pasting anything into Coolify (docs/agents.md).
 # Add them under GitHub > Settings > Secrets and variables > Actions. The GitHub Pages deploy is a separate workflow.
 
 on:
@@ -25,6 +27,8 @@ jobs:
     env:
       COOLIFY_DEPLOY_URL: ${{ secrets.COOLIFY_DEPLOY_URL }}
       COOLIFY_TOKEN: ${{ secrets.COOLIFY_TOKEN }}
+      AGENTS_API_TOKEN: ${{ secrets.AGENTS_API_TOKEN }}
+      AGENTS_DISPATCH_TOKEN: ${{ secrets.AGENTS_DISPATCH_TOKEN }}
     steps:
       - name: Skip when the secrets are not set
         id: gate
@@ -40,6 +44,11 @@ jobs:
       - name: Test before deploying
         if: steps.gate.outputs.go == 'true'
         run: npm ci && npm test
+      - name: Send the agent settings to Coolify (when AGENTS_API_TOKEN is set)
+        if: steps.gate.outputs.go == 'true' && env.AGENTS_API_TOKEN != ''
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/coolify-sync-env.mjs
       - name: Trigger the Coolify deploy
         if: steps.gate.outputs.go == 'true'
         run: |

@@ -86,3 +86,38 @@ test('the GitHub workflow asks first, runs only when there is work, and keeps th
   assert.match(runner,/--remote/);assert.match(builder,/AGENTS_ALLOW_PUSH==='true'/);assert.doesNotMatch(builder,/push['"],\s*['"]origin['"],\s*['"]main/)
   const app=await readFile(new URL('../server/app.js',import.meta.url),'utf8');assert.match(app,/registerAgentRunnerRoutes\(app,\{pool\}\)/)
 })
+
+import { desiredVars, mask, parseDeployUrl, syncEnv } from '../scripts/coolify-sync-env.mjs'
+import { makeToken } from '../scripts/agents-secrets.mjs'
+
+test('the deploy sends only the agent settings to Coolify, never prints a value, and warns instead of failing',async()=>{
+  assert.deepEqual(parseDeployUrl('https://c.example.org/api/v1/deploy?uuid=abc&force=false'),{api:'https://c.example.org/api/v1',uuid:'abc'})
+  assert.equal(parseDeployUrl('https://c.example.org/coolify/api/v1/deploy?uuid=abc').api,'https://c.example.org/coolify/api/v1')
+  assert.throws(()=>parseDeployUrl('https://c.example.org/api/v1/deploy'),/uuid/)
+  assert.deepEqual(desiredVars({AGENTS_API_TOKEN:'tok',GITHUB_REPOSITORY:'o/r',AGENTS_DISPATCH_TOKEN:' ',OTHER:'x'}),[['AGENT_RUNNER_TOKEN','tok'],['GITHUB_REPOSITORY','o/r']])
+  assert.equal(mask('failed with tok and tok',['tok']),'failed with *** and ***')
+  const env={AGENTS_API_TOKEN:'t'.repeat(40),GITHUB_REPOSITORY:'o/r'},lines=[]
+  const calls=[];const ok=async(url,o)=>{calls.push({url,method:o.method,body:JSON.parse(o.body),auth:o.headers.authorization});return {ok:true,status:200,text:async()=>''}}
+  const r=await syncEnv({deployUrl:'https://c.example.org/api/v1/deploy?uuid=abc',token:'cooltoken',env,fetchImpl:ok,log:m=>lines.push(m)})
+  assert.equal(r.sent,2);assert.equal(calls.length,1);assert.equal(calls[0].method,'PATCH');assert.match(calls[0].url,/\/applications\/abc\/envs\/bulk$/);assert.deepEqual(calls[0].body.data.map(x=>x.key),['AGENT_RUNNER_TOKEN','GITHUB_REPOSITORY']);assert.equal(calls[0].auth,'Bearer cooltoken')
+  assert.ok(calls[0].body.data.every(x=>x.is_build_time===false&&x.is_preview===false))
+  assert.ok(!lines.join('\n').includes(env.AGENTS_API_TOKEN),'the token is never logged')
+  // bulk refused: falls back to one by one (create, then update when the key exists)
+  const seq=[];const flaky=async(url,o)=>{seq.push(`${o.method} ${url.split('/applications/abc')[1]}`);const bulk=url.endsWith('/bulk'),dup=o.method==='POST';return {ok:!(bulk||dup),status:bulk?404:dup?409:200,text:async()=>`no ${env.AGENTS_API_TOKEN}`}}
+  const lines2=[];const r2=await syncEnv({deployUrl:'https://c.example.org/api/v1/deploy?uuid=abc',token:'x',env,fetchImpl:flaky,log:m=>lines2.push(m)})
+  assert.deepEqual(seq,['PATCH /envs/bulk','POST /envs','PATCH /envs','POST /envs','PATCH /envs']);assert.equal(r2.sent,2)
+  // everything refused: a warning that does not leak the token
+  const lines3=[];const no=async()=>({ok:false,status:403,text:async()=>`denied for ${env.AGENTS_API_TOKEN}`})
+  const r3=await syncEnv({deployUrl:'https://c.example.org/api/v1/deploy?uuid=abc',token:'x',env,fetchImpl:no,log:m=>lines3.push(m)});assert.equal(r3.failed,2);assert.match(lines3.join('\n'),/::warning::Could not set AGENT_RUNNER_TOKEN/);assert.ok(!lines3.join('\n').includes(env.AGENTS_API_TOKEN))
+  assert.equal((await syncEnv({deployUrl:'https://c.example.org/api/v1/deploy?uuid=abc',token:'x',env:{},fetchImpl:no,log:()=>{}})).sent,0)
+  assert.equal((await syncEnv({deployUrl:'https://c.example.org/api/v1/deploy?uuid=abc',token:'x',env,fetchImpl:no,dryRun:true,log:m=>lines.push(m)})).dryRun,true)
+})
+
+test('the token generator makes long random strings, and the deploy workflow wires the sync in after the tests and before the deploy',async()=>{
+  const a=makeToken(),b=makeToken();assert.match(a,/^[0-9a-f]{64}$/);assert.notEqual(a,b)
+  const wf=await readFile(new URL('../.github/workflows/deploy-live.yml',import.meta.url),'utf8')
+  assert.ok(wf.indexOf('npm ci && npm test')<wf.indexOf('coolify-sync-env.mjs')&&wf.indexOf('coolify-sync-env.mjs')<wf.indexOf('Trigger the Coolify deploy'))
+  assert.match(wf,/AGENTS_API_TOKEN: \$\{\{ secrets\.AGENTS_API_TOKEN \}\}/);assert.match(wf,/env\.AGENTS_API_TOKEN != ''/)
+  assert.doesNotMatch(await readFile(new URL('../scripts/coolify-sync-env.mjs',import.meta.url),'utf8'),/console\.log\([^)]*(value|token)\b(?!s)/,'values are not logged')
+  const ex=await readFile(new URL('../.env.example',import.meta.url),'utf8');assert.match(ex,/AGENT_RUNNER_TOKEN=\n/)
+})
