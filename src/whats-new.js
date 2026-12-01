@@ -1,9 +1,18 @@
 // Features worth pointing readers to. Add the newest first; an item is "seen" once the reader opens it or visits its page.
 // `view` is the page hash, `href` where "Try it" goes, `param` (optional) a query string the visit must carry to count.
 export const WHATS_NEW=[
-  {id:'globe',view:'globe',href:'#globe',date:'2026-11-30',
-    kn:['ಸಂಬಂಧಗಳ ಭೂಗೋಳ (ಹೊಸ ಪುಟ)','ಭೂಗೋಳವನ್ನು ತಿರುಗಿಸಿ, ವರ್ಷ ಆರಿಸಿ: ಆ ಕಾಲದ ಕರ್ನಾಟಕದ ವ್ಯಾಪಾರ, ರಾಜತಾಂತ್ರಿಕ, ಪ್ರಯಾಣ ಮತ್ತು ಯುದ್ಧ ಸಂಬಂಧಗಳು. ಕಾಲರೇಖೆ ಈಗ ಸೂಜಿ ಮತ್ತು ಸರಿಯುವ ಮಾಪಕದ ರೂಪದಲ್ಲಿ.'],
-    en:['Globe of connections (new page)','Turn the globe and pick a year to see Karnataka’s trade, diplomatic, travel and war ties of that time. The timeline is now a needle over a sliding ruler.']},
+  {id:'tatvapada-poets',view:'authors',href:'#authors',date:'2026-12-01',
+    kn:['ತತ್ವಪದಕಾರರು ಸೇರಿದರು','ಶಿಶುನಾಳ ಶರೀಫ, ಕೈವಾರ ತಾತಯ್ಯ, ನಿಜಗುಣ ಶಿವಯೋಗಿ ಮತ್ತು ರಾಯಚೂರಿನ ತತ್ವಪದಕಾರರು ಸೇರಿ ೨೨ ತತ್ವಪದಕಾರರು, ಸ್ಥಳ ಮತ್ತು ಆಕರ ಸಹಿತ ಕವಿ–ಲೇಖಕರ ಪುಟದಲ್ಲಿ.'],
+    en:['Tatvapada poets added','22 tatvapada poets, among them Shishunala Sharif, Kaivara Tatayya, Nijaguna Shivayogi and the poets of Raichur, with places and sources on the poets and writers page.']},
+  {id:'globe',view:'globe',href:'#globe',date:'2026-12-01',
+    kn:['ಸಂಬಂಧಗಳ ಭೂಗೋಳ (ಹೊಸ ಪುಟ)','ತಿರುಗುವ ೩ಡಿ ಭೂಗೋಳದಲ್ಲಿ ವರ್ಷವಾರು ಕರ್ನಾಟಕದ ವ್ಯಾಪಾರ, ರಾಜತಾಂತ್ರಿಕ, ಪ್ರಯಾಣ ಮತ್ತು ಯುದ್ಧ ಸಂಬಂಧಗಳು. ಮೊದಲು ಕರ್ನಾಟಕ, ದಾಖಲೆಗಳು ಹರಡಿದಾಗ ಮಾತ್ರ ಭಾರತ ಮತ್ತು ವಿಶ್ವಕ್ಕೆ ನೋಟ ಹಿಗ್ಗುತ್ತದೆ.'],
+    en:['Globe of connections (new page)','A turning 3D globe of Karnataka’s trade, diplomatic, travel and war ties, year by year. It shows Karnataka first and widens to India and the world only when the records reach there.']},
+  {id:'time-ruler',view:'atlas',href:'#atlas',date:'2026-11-30',
+    kn:['ಕಾಲರೇಖೆ ಈಗ ವರ್ಷ ಮಾಪಕ','ಮುಖ್ಯ ಭೂಪಟದ ಕಾಲರೇಖೆಯಲ್ಲಿ ಕೆಂಪು ಸೂಜಿ ನಿಂತಿರುತ್ತದೆ, ವರ್ಷಗಳ ಮಾಪಕ ಅದರ ಕೆಳಗೆ ಸರಿಯುತ್ತದೆ; ಎಳೆಯಿರಿ ಅಥವಾ ಬಾಣದ ಕೀಲಿ ಬಳಸಿ.'],
+    en:['The timeline is now a year ruler','On the main map the red needle stays still and the scale of years slides beneath it; drag it or use the arrow keys.']},
+  {id:'rain-sources',view:'climate',href:'#climate',date:'2026-11-29',
+    kn:['ಮಳೆ: ೧೮೯೧ರಿಂದ, ಮೂರು ಆಕರಗಳ ಹೋಲಿಕೆ','ಮಳೆ ಮಾಪಕ ವಿಶ್ಲೇಷಣೆ (ಜಿಪಿಸಿಸಿ, ೧೮೯೧ರಿಂದ), ಸಿಆರ್‌ಯು ಟಿಎಸ್ (೧೯೦೧ರಿಂದ) ಮತ್ತು ನಾಸಾ ಪವರ್ (೧೯೮೧ರಿಂದ): ಆಕರ ಆರಿಸಿ, ಮೂರನ್ನೂ ಒಟ್ಟಿಗೆ ಹೋಲಿಸಿ.'],
+    en:['Rainfall from 1891, three sources compared','Pick GPCC rain-gauge analysis (from 1891), CRU TS (from 1901) or NASA POWER (from 1981), and compare all three side by side.']},
   {id:'education',view:'education',href:'#education',date:'2026-11-28',
     kn:['ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು (ಹೊಸ ಪುಟ)','ಹತ್ತನೇ ಶತಮಾನದ ಸಾಲೋಟಗಿ ಕಾಲೇಜಿನಿಂದ ಇಂದಿನ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳವರೆಗೆ, ಸ್ಥಾಪನೆ ಮತ್ತು ಸ್ಥಳದೊಂದಿಗೆ ನಕ್ಷೆಯಲ್ಲಿ.'],
     en:['Educational institutions and universities (new page)','From the Salotgi college of the tenth century to today’s universities, with founding year and place on a map.']},
