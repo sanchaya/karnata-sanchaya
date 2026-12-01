@@ -7,8 +7,10 @@ name: Agents (scheduled runner)
 # Repository secrets to add (Settings > Secrets and variables > Actions > Secrets):
 #   AGENTS_API_URL    the app's address, for example https://karnata.sanchaya.net
 #   AGENTS_API_TOKEN  a long random string; set the same value as AGENT_RUNNER_TOKEN in the app's environment (Coolify)
-# Optional repository variables:
-#   AGENTS_ENABLED       set to false to switch this workflow off
+# Repository variables:
+#   AGENTS_GITHUB_RUNNER set to true to let this workflow run on its schedule and when you click Run now in the portal (off by default;
+#                        the other runner, a scheduled task on your own server, needs no GitHub setup at all: docs/agents.md)
+#   AGENTS_ENABLED       set to false to switch this workflow off completely, including manual runs
 #   AGENTS_ALLOW_PUSH    set to true to let the Builder push its branch and open a pull request (main stays protected)
 
 on:
@@ -28,7 +30,9 @@ permissions:
 
 jobs:
   run:
-    if: ${{ vars.AGENTS_ENABLED != 'false' }}
+    # Scheduled and dispatched runs happen only when the repository variable AGENTS_GITHUB_RUNNER is true, so the workflow stays quiet while
+    # something (for example Cloudflare) in front of the app blocks GitHub's servers. Running it by hand with Run workflow always works.
+    if: ${{ vars.AGENTS_ENABLED != 'false' && (github.event_name == 'workflow_dispatch' || vars.AGENTS_GITHUB_RUNNER == 'true') }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

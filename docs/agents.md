@@ -66,8 +66,11 @@ You decide at every step: nothing here accepts anything, and the staged data sti
 
 The app and its database are the **source of truth**: the portal, the queue and every proposal live there. A **runner** is any process that picks jobs up and writes results back. There are two, and you can use either (jobs are claimed one at a time, so even both together are safe).
 
+### Which runner? Use your own server unless you have a reason not to
+The scheduled task on your server (next section) talks to the database directly, so it needs no token, no GitHub secrets and no Cloudflare rule, and it is the one that has been proven to work. The GitHub route below needs Cloudflare (or whatever is in front of the app) to let GitHub's servers reach `/api/agent-runner/`, and it stays **off on a schedule until you set the repository variable `AGENTS_GITHUB_RUNNER` to `true`** (Run workflow by hand always works, so you can test it). If it keeps getting HTTP 403 with a "Just a moment..." page, that is Cloudflare's bot check and the rule has not taken effect.
+
 ### On GitHub (no server of your own needed)
-`.github/workflows/agents.yml` runs every 30 minutes, when you queue a job (if you set the optional dispatch token below), and on demand. GitHub's servers cannot reach your database, so the job talks to the app over a small authenticated API (`/api/agent-runner/*`):
+`.github/workflows/agents.yml` runs every 30 minutes and when you queue a job (if you set the optional dispatch token below), **once `AGENTS_GITHUB_RUNNER` is true**, and on demand. GitHub's servers cannot reach your database, so the job talks to the app over a small authenticated API (`/api/agent-runner/*`):
 
 1. Its first step asks the app `GET /pending` (agents enabled? a queued job? an agent due?). If there is nothing to do it stops there, so a quiet half hour costs a few seconds.
 2. Otherwise it checks out the code, installs, and runs `node scripts/agents/runner.mjs --once --schedule --remote`: it queues what is due (Guardian, Verifier, text screen and deep read daily; the scouts including the library review, segments and Strategist weekly; **never** the Builder or Exam coach), claims queued jobs, runs them, and writes items and results back.
