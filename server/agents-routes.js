@@ -31,6 +31,8 @@ export function registerAgentRoutes(app,{pool,requireUser,requireApproved,requir
     const queued=(await pool.query("SELECT COUNT(*) total FROM agent_jobs WHERE agent=? AND status IN ('queued','running')",[agent]))[0]
     if(Number(queued.total)>0)return res.status(409).json({error:'That agent already has a job waiting or running.'})
     const result=await pool.query('INSERT INTO agent_jobs (agent,params,requested_by) VALUES (?,?,?)',[agent,JSON.stringify(params),req.user.id])
+    // Optional: wake the GitHub workflow at once instead of waiting for its next scheduled run (needs GITHUB_DISPATCH_TOKEN and GITHUB_REPOSITORY).
+    if(process.env.GITHUB_DISPATCH_TOKEN&&process.env.GITHUB_REPOSITORY)fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/dispatches`,{method:'POST',headers:{authorization:`Bearer ${process.env.GITHUB_DISPATCH_TOKEN}`,accept:'application/vnd.github+json','user-agent':'atlas-portal','content-type':'application/json'},body:JSON.stringify({event_type:'agents-run'}),signal:AbortSignal.timeout(10000)}).catch(()=>{})
     res.status(201).json({id:Number(result.insertId)})
   })
 

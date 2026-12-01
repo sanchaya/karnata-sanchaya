@@ -64,10 +64,30 @@ You decide at every step: nothing here accepts anything, and the staged data sti
 
 ## Running it
 
-- **Database:** run migration 018 (`npm run db:migrate`; the Docker start command already does).
-- **On Coolify:** add a scheduled task to the application with the command `npm run agents:schedule` every 15 minutes. It queues what is due (Guardian, Verifier, text screen and deep read daily; the scouts including the library review, segments and Strategist weekly; **never** the Builder or Exam coach) and runs every queued job, including ones you queued in the portal. `npm run agents:run` runs queued jobs only.
-- **Builder** needs a git clone with `origin` set, so run it where the repository lives (for example your NUC), not in the web container.
-- **Locally, no database:** `npm run agents:local -- exam` (or any agent id) runs one agent against an in-memory store and prints what it would propose.
+The app and its database are the **source of truth**: the portal, the queue and every proposal live there. A **runner** is any process that picks jobs up and writes results back. There are two, and you can use either (jobs are claimed one at a time, so even both together are safe).
+
+### On GitHub (no server of your own needed)
+`.github/workflows/agents.yml` runs every 30 minutes, when you queue a job (if you set the optional dispatch token below), and on demand. GitHub's servers cannot reach your database, so the job talks to the app over a small authenticated API (`/api/agent-runner/*`):
+
+1. Its first step asks the app `GET /pending` (agents enabled? a queued job? an agent due?). If there is nothing to do it stops there, so a quiet half hour costs a few seconds.
+2. Otherwise it checks out the code, installs, and runs `node scripts/agents/runner.mjs --once --schedule --remote`: it queues what is due (Guardian, Verifier, text screen and deep read daily; the scouts including the library review, segments and Strategist weekly; **never** the Builder or Exam coach), claims queued jobs, runs them, and writes items and results back.
+
+**Set up (owner actions; nothing here needs a secret from me):**
+- In the app's environment (Coolify) add `AGENT_RUNNER_TOKEN`, a random string of at least 24 characters (for example `openssl rand -hex 32`). Without it the runner API does not exist.
+- In GitHub, Settings, Secrets and variables, Actions, **Secrets**: `AGENTS_API_URL` (for example `https://karnata.sanchaya.net`) and `AGENTS_API_TOKEN` (the same string).
+- Optional **Variables**: `AGENTS_ENABLED=false` switches the workflow off; `AGENTS_ALLOW_PUSH=true` lets the Builder push its branch and open a pull request (main stays protected; a pull request opened with the workflow's own token does not start the checks until it is updated).
+- Optional, to run a job as soon as you click **Run now** instead of at the next half hour: in the app's environment set `GITHUB_REPOSITORY` (for example `sanchaya/karnata-sanchaya`) and `GITHUB_DISPATCH_TOKEN`, a fine-grained token limited to this repository with only the *Actions: write* permission.
+- If Cloudflare sits in front of the app, make sure it does not challenge GitHub's runners on `/api/agent-runner/`.
+
+**What the token can and cannot do:** it can read and write the agent tables only. The server refuses to let a runner accept an item, reopen a rejected one, or mark as built anything a person has not accepted, so a leaked token cannot publish anything. Rotate it by changing both copies.
+
+**Limits on GitHub:** no local model (the agents run on their rules alone), public repositories get free minutes, and the Builder works only where AGENTS_ALLOW_PUSH is set.
+
+### On your own server (Coolify)
+Add a scheduled task to the application running `npm run agents:schedule` every 15 minutes (it uses the database directly; `npm run agents:run` runs queued jobs only). Run the Builder where a git clone with `origin` exists, and use this route if you want a local model.
+
+### Locally, no database
+`npm run agents:local -- exam` (or any agent id) runs one agent against an in-memory store and prints what it would propose.
 
 ## Local models (optional, off by default)
 

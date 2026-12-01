@@ -2,12 +2,13 @@
 //   node scripts/agents/runner.mjs --once            run every queued job, then stop (use as a Coolify scheduled task)
 //   node scripts/agents/runner.mjs --loop            poll every 30 seconds
 //   node scripts/agents/runner.mjs --schedule        also queue the agents that are due (Guardian daily, scouts weekly, Builder and Exam never)
+//   node scripts/agents/runner.mjs --remote         use the app's HTTP API (AGENTS_API_URL, AGENTS_API_TOKEN) instead of the database: for GitHub Actions
 //   node scripts/agents/runner.mjs --local <agent>   run one agent against an in-memory store and print the result (no database)
 import { atlasData } from '../../src/data/atlas.js'
 import { AGENT_IDS } from './names.mjs'
 import { dueAgents } from './rules.mjs'
 import { makeLlm } from './llm.mjs'
-import { dbStore, memoryStore } from './store.mjs'
+import { dbStore, httpStore, memoryStore } from './store.mjs'
 
 export async function runJob(job,{store,llm,extra={}}){
   const lines=[],log=m=>lines.push(`${new Date().toISOString()} ${m}`)
@@ -25,7 +26,8 @@ if(import.meta.url===`file://${process.argv[1]}`){
     const agent=process.argv[process.argv.indexOf('--local')+1],store=memoryStore(),res=await runJob({id:0,agent,params:{}},{store,llm})
     console.log(res.status,res.summary);console.log(JSON.stringify(store.rows.slice(0,3),null,1));process.exit(res.status==='done'?0:1)
   }
-  const store=await dbStore()
+  if(flag('remote')&&!(process.env.AGENTS_API_URL&&process.env.AGENTS_API_TOKEN)){console.error('--remote needs AGENTS_API_URL and AGENTS_API_TOKEN.');process.exit(2)}
+  const store=flag('remote')?httpStore(process.env.AGENTS_API_URL,process.env.AGENTS_API_TOKEN):await dbStore()
   const cycle=async()=>{
     if(!(await store.enabled())){console.log('Agents are switched off in the portal.');return}
     if(flag('schedule'))for(const agent of dueAgents(await store.lastRuns()))if(await store.enqueue(agent,{}))console.log(`Queued ${agent}`)

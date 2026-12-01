@@ -14,8 +14,8 @@ export const memoryStore=()=>{
     async lastRun(){return null},async lastRuns(){return {}}}
 }
 
-export const dbStore=async()=>{
-  const {pool}=await import('../../server/db.js')
+// The store over a MariaDB pool. The portal's server and the local runner use it directly.
+export const poolStore=pool=>{
   const parse=r=>({...r,payload:typeof r.payload==='string'?JSON.parse(r.payload):r.payload,keyHash:r.key_hash})
   return {pool,
     async enabled(){return (await pool.query("SELECT value FROM agent_state WHERE name='enabled'"))[0]?.value!=='false'},
@@ -33,4 +33,30 @@ export const dbStore=async()=>{
     async lastRuns(){const rows=await pool.query("SELECT agent,MAX(finished_at) f FROM agent_jobs WHERE status='done' GROUP BY agent");return Object.fromEntries(rows.map(r=>[r.agent,r.f]))},
     async lastRun(agent){return (await this.lastRuns())[agent]||null},
     async close(){await pool.end()}}
+}
+
+export const dbStore=async()=>poolStore((await import('../../server/db.js')).pool)
+
+// The same store over HTTP, for a runner that cannot reach the database (a GitHub Actions job). It talks to /api/agent-runner/* on the
+// app with a bearer token; the server checks what it may change (it can never accept an item), so a leaked token cannot publish anything.
+export const httpStore=(base,token,fetchImpl=fetch)=>{
+  const call=async(method,path,body)=>{
+    const res=await fetchImpl(`${base.replace(/\/$/,'')}/api/agent-runner${path}`,{method,headers:{authorization:`Bearer ${token}`,'content-type':'application/json','user-agent':'atlas-agent-runner'},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(60000)})
+    if(!res.ok)throw new Error(`${method} ${path}: HTTP ${res.status} ${(await res.text().catch(()=>'')).slice(0,120)}`)
+    return res.json()
+  }
+  const q=o=>new URLSearchParams(Object.entries(o).filter(([,v])=>v!==undefined&&v!==null&&v!=='').map(([k,v])=>[k,Array.isArray(v)?v.join(','):String(v)])).toString()
+  return {
+    async pending(){return call('GET','/pending')},
+    async enabled(){return (await call('GET','/pending')).enabled},
+    async claim(){return (await call('POST','/claim',{})).job},
+    async finish(id,status,summary,log){await call('POST',`/jobs/${id}/finish`,{status,summary,log})},
+    async enqueue(agent,params={}){return (await call('POST','/enqueue',{agent,params})).id},
+    async saveItems(job,list){return (await call('POST','/items/save',{jobId:job?.id??null,items:list})).added},
+    async items({kind,status,limit}={}){return (await call('GET',`/items?${q({kind,status,limit})}`)).items},
+    async updateItem(id,patch){return (await call('POST',`/items/${id}/update`,patch)).ok},
+    async lastRuns(){return (await call('GET','/last-runs')).lastRuns},
+    async lastRun(agent){return (await this.lastRuns())[agent]||null},
+    async close(){}
+  }
 }

@@ -17,6 +17,7 @@ import { speciesCommunity } from './species-community.js'
 import { isBot, LiveSessions, parseOutbound, parsePing, visitorHash } from './visits.js'
 import { buildIndex, createLimiter, effectiveMode as effectiveBerundaMode, loadSettings as loadBerundaSettings, retrievalAnswer, runBerunda, saveSettings as saveBerundaSettings, validateAsk } from './berunda.js'
 import { registerAgentRoutes } from './agents-routes.js'
+import { registerAgentRunnerRoutes } from './agent-runner-routes.js'
 
 config.assertProductionSecrets()
 const app=express()
@@ -379,6 +380,7 @@ app.post('/api/visits/outbound',rateLimit('visit-outbound',60,60*1000),async(req
   res.status(204).end()
 })
 registerAgentRoutes(app,{pool,requireUser,requireApproved,requireRole})
+registerAgentRunnerRoutes(app,{pool})
 app.get('/api/administration/visitors',requireUser,requireApproved,requireRole('administrator'),async(req,res)=>{
   const days=Math.min(90,Math.max(1,Number(req.query.days)||30))
   const total=(await pool.query('SELECT COUNT(*) visitors,COALESCE(SUM(sessions),0) sessions,COALESCE(SUM(views),0) views FROM site_visitors'))[0]||{}
