@@ -64,6 +64,14 @@ You decide at every step: nothing here accepts anything, and the staged data sti
 
 ## Running it
 
+**Built in (default).** In production the app server runs the agents itself: one minute after it starts, and then every 15 minutes, it queues the agents that are due
+and runs what is queued (`server/agents-autorun.js`, using the same database tables as the Agents tab). There is nothing to set up: no GitHub secrets, no token, no
+Cloudflare rule, no Coolify scheduled task. The Agents tab shows the runner as alive. Settings (all optional): `AGENTS_AUTORUN=false` turns it off,
+`AGENTS_AUTORUN_MINUTES` changes the 15. The master switch in the Agents tab still stops all agent work. Add `AGENTS_AUTORUN` and `AGENTS_AUTORUN_MINUTES` to
+`compose.yaml`'s environment list only if you want to change them from Coolify. Limits: it runs inside the web process, so a very long job shares its CPU; the
+Builder (which needs a git checkout) and local models still need the separate route below. A scheduled task or the GitHub runner can run alongside it, since a job is
+claimed by one runner only.
+
 The app and its database are the **source of truth**: the portal, the queue and every proposal live there. A **runner** is any process that picks jobs up and writes results back. There are two, and you can use either (jobs are claimed one at a time, so even both together are safe).
 
 ### Which runner? Use your own server unless you have a reason not to

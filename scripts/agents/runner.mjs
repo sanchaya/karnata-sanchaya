@@ -20,6 +20,16 @@ export async function runJob(job,{store,llm,extra={}}){
   }catch(error){return {status:'failed',summary:String(error.message).slice(0,300),log:`${lines.join('\n')}\n${error.stack||error}`}}
 }
 
+// One pass: report that a runner is alive, queue what is due, and run every queued job. Used by this script and by the app server's built-in runner.
+export async function runCycle({store,llm,schedule=false,log=()=>{}}){
+  if(store.heartbeat)await store.heartbeat()
+  if(!(await store.enabled())){log('Agents are switched off in the portal.');return}
+  if(schedule)for(const agent of dueAgents(await store.lastRuns()))if(await store.enqueue(agent,{}))log(`Queued ${agent}`)
+  for(let job=await store.claim();job;job=await store.claim()){
+    const res=await runJob(job,{store,llm});await store.finish(job.id,res.status,res.summary,res.log);log(`#${job.id} ${job.agent}: ${res.status}. ${res.summary}`)
+  }
+}
+
 if(import.meta.url===`file://${process.argv[1]}`){
   const flag=n=>process.argv.includes(`--${n}`),llm=await makeLlm()
   if(flag('local')){
@@ -28,14 +38,7 @@ if(import.meta.url===`file://${process.argv[1]}`){
   }
   if(flag('remote')&&!(process.env.AGENTS_API_URL&&process.env.AGENTS_API_TOKEN)){console.error('--remote needs AGENTS_API_URL and AGENTS_API_TOKEN.');process.exit(2)}
   const store=flag('remote')?httpStore(process.env.AGENTS_API_URL,process.env.AGENTS_API_TOKEN):await dbStore()
-  const cycle=async()=>{
-    if(store.heartbeat)await store.heartbeat()
-    if(!(await store.enabled())){console.log('Agents are switched off in the portal.');return}
-    if(flag('schedule'))for(const agent of dueAgents(await store.lastRuns()))if(await store.enqueue(agent,{}))console.log(`Queued ${agent}`)
-    for(let job=await store.claim();job;job=await store.claim()){
-      const res=await runJob(job,{store,llm});await store.finish(job.id,res.status,res.summary,res.log);console.log(`#${job.id} ${job.agent}: ${res.status}. ${res.summary}`)
-    }
-  }
+  const cycle=()=>runCycle({store,llm,schedule:flag('schedule'),log:console.log})
   await cycle()
   if(flag('loop'))setInterval(()=>cycle().catch(e=>console.error(e)),30000);else await store.close()
 }

@@ -1,3 +1,4 @@
+import { startAgentsAutorun } from './agents-autorun.js'
 import express from 'express'
 import multer from 'multer'
 import path from 'node:path'
@@ -426,7 +427,8 @@ if(existsSync(config.publicDir)){
 app.use((error,req,res,next)=>{console.error(error);if(res.headersSent)return next(error);res.status(error.status||500).json({error:error.status?error.message:'The service could not complete this request.'})})
 
 const server=app.listen(config.port,()=>console.log(`Karnataka Historical Atlas community service listening on ${config.port}`))
-const shutdown=async()=>{server.close();await closeDatabase()}
+const stopAgents=config.env==='production'?startAgentsAutorun({pool}):()=>{}
+const shutdown=async()=>{stopAgents();server.close();await closeDatabase()}
 process.on('SIGINT',shutdown);process.on('SIGTERM',shutdown)
 
 export { app }
