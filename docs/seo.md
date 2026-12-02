@@ -24,7 +24,7 @@
 | Section landing pages `/species/`, `/geography/`, `/migration/`, `/aata-paata/` ... | 32 | the app's own bilingual title and description (`src/seo-pages.js`), `WebPage` and `BreadcrumbList` JSON-LD, a plain-HTML summary with links to every section |
 | Species pages `/species/<scientific-name>/` | 2,556 | Kannada and English names, family, seasonality, photo with licence and credit, `Taxon` JSON-LD, link into the app |
 
-Pages needing an account (`profile`, `reviews`, `operations`, `evidence`, `research-tasks`) are not generated. Each page has
+Pages needing an account (`account`, `profile`, `reviews`, `operations`, `evidence`, `research-tasks`) are not generated. Each page has
 one `<link rel="canonical">` on the main site, `og:` and `twitter:` tags, and `dist/sitemap.xml` lists them all (2,590 URLs;
 the limit is 50,000).
 

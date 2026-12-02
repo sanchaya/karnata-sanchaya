@@ -17,7 +17,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..')
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
 const SEASON={resident:'resident all year','winter-visitor':'a winter visitor','summer-visitor':'a summer or monsoon visitor','passage-or-local-movement':'a passage migrant or local mover'}
 // Pages that need an account are not landing pages.
-const PRIVATE=new Set(['profile','reviews','operations','evidence','research-tasks'])
+const PRIVATE=new Set(['account','profile','reviews','operations','evidence','research-tasks'])
 const GROUP_EN={bird:'bird',mammal:'mammal',reptile:'reptile',amphibian:'amphibian',insect:'insect',plant:'plant'}
 
 export const escapeHtml=value=>String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')

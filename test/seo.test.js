@@ -68,8 +68,8 @@ test('the sitemap lists the home page, public sections and species, and nothing 
   assert.equal(locs.length,result.urlCount)
   assert.equal(new Set(locs).size,locs.length,'no duplicate URLs')
   assert.ok(locs.includes('https://example.org/')&&locs.includes('https://example.org/species/')&&locs.includes('https://example.org/species/pavo-cristatus-1/'))
-  for(const hidden of ['profile','reviews','operations','evidence','research-tasks','atlas'])assert.ok(!locs.some(l=>l===`https://example.org/${hidden}/`),hidden)
-  assert.ok(Object.keys(seoPages).filter(v=>!['profile','reviews','operations','evidence','research-tasks','atlas'].includes(v)).every(v=>locs.includes(`https://example.org/${v}/`)))
+  for(const hidden of ['account','profile','reviews','operations','evidence','research-tasks','atlas'])assert.ok(!locs.some(l=>l===`https://example.org/${hidden}/`),hidden)
+  assert.ok(Object.keys(seoPages).filter(v=>!['account','profile','reviews','operations','evidence','research-tasks','atlas'].includes(v)).every(v=>locs.includes(`https://example.org/${v}/`)))
   assert.equal(buildSite({template,species,site,date:'2026-11-14',sitemap:false}).sitemap,null)
 })
 

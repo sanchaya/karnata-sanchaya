@@ -27,3 +27,17 @@
 .community-how>summary{padding:12px 16px;font-weight:800;cursor:pointer}
 .community-how[open]>summary{border-bottom:1px solid var(--sanchaya-border,#dfe3f0)}
 .community-how .community-principles{margin:12px 16px 16px}
+
+/* One workspace bar for every signed-in page, and the account home */
+.workspace-bar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 18px;padding:6px;border:1px solid var(--sanchaya-border,#e3e3ea);border-radius:12px;background:#f7f7fa}
+.workspace-bar a{padding:8px 14px;border-radius:8px;color:#1a1a2e;text-decoration:none;font-weight:600;font-size:14px}
+.workspace-bar a:hover{background:#ececf4}.workspace-bar a.active{background:#1a1a2e;color:#fff}
+.admin-shell>.workspace-bar,.admin-page>.workspace-bar{margin:12px clamp(12px,3vw,32px)}
+.account-home{display:grid;gap:16px}
+.account-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.account-tiles div{display:grid;gap:2px;padding:14px 16px;border:1px solid var(--sanchaya-border,#e3e3ea);border-radius:12px;background:#fff}
+.account-tiles b{font-size:28px;line-height:1}.account-tiles span{font-size:13px;color:#555}
+.account-steps,.account-recent{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.account-steps li{display:grid;gap:2px}.account-steps small{color:#555}
+.account-recent li{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media(max-width:600px){.workspace-bar{overflow-x:auto;flex-wrap:nowrap}.workspace-bar a{white-space:nowrap}}
