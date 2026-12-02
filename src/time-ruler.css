@@ -1,7 +1,7 @@
 .time-ruler{--tr-ink:currentColor;--tr-dim:color-mix(in srgb,currentColor 55%,transparent);--tr-needle:#d63a24;--tr-mark:#3f5bd0;user-select:none;touch-action:pan-y}
-.time-ruler-read{display:flex;align-items:baseline;gap:12px;margin-bottom:2px}
-.time-ruler-read strong{font:600 28px/1.1 Georgia,'Times New Roman',serif;color:var(--tr-ink)}
-.time-ruler-read span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tr-dim)}
+.time-ruler-read{display:flex;align-items:baseline;gap:12px;margin-bottom:0}
+.time-ruler-read strong{font:600 20px/1.1 Georgia,'Times New Roman',serif;color:var(--tr-ink)}
+.time-ruler-read span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--tr-dim)}
 .time-ruler svg{display:block;cursor:grab;outline-offset:2px}.time-ruler.dragging svg{cursor:grabbing}
 .time-ruler svg:focus-visible{outline:2px solid var(--tr-mark)}
 .tr-rule,.tr-tick,.tr-major{stroke:var(--tr-dim);stroke-width:1}.tr-major{stroke:var(--tr-ink)}
