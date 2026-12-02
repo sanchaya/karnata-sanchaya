@@ -296,3 +296,12 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
 /* Opened, the key box has a fixed width, so the "About this layer" note wraps inside it instead of stretching the box across the map. */
 @media(min-width:721px){.map-legend.mobile-open{width:300px;max-width:calc(100% - 32px)}}
 .map-legend .dynasty-legend-note small{white-space:normal;overflow-wrap:anywhere}
+/* The stories bar and the timeline ruler are one stack anchored to the bottom of the map: they move together (layout, comparison mode, minimising,
+   map-only mode) and the bar always sits directly above the ruler, whatever height the ruler has. */
+.map-bottom-stack{position:absolute;z-index:810;left:24px;right:24px;bottom:12px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.map-bottom-stack>.event-rail,.map-bottom-stack>.timeline-panel{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;margin:0;pointer-events:auto;max-width:100%}
+.map-bottom-stack>.event-rail.is-collapsed{align-self:flex-end}
+@media(max-width:720px){.map-bottom-stack{left:10px;right:10px;bottom:10px}}
+.atlas-map-only-main .map-bottom-stack{left:16px;right:16px;bottom:14px}
+@media(max-width:720px){.atlas-map-only-main .map-bottom-stack{left:10px;right:10px;bottom:10px}}
+@media(min-width:721px) and (max-width:1050px){.map-bottom-stack{left:14px;right:14px}}
