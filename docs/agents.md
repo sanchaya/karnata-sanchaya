@@ -7,7 +7,7 @@ The plan: agents scout, verify and propose; a person reviews; nothing an agent a
 | Piece | What it does |
 |---|---|
 | `.github/workflows/ci.yml` | On every pull request, including agent ones: `npm run check` (data validation, tests, build). Free on a public repository. |
-| `.github/workflows/agent-guardian.yml` | Nightly (20:30 UTC) and on demand. Runs `scripts/agents/guardian.mjs`, uploads its report as an artifact, and opens an issue labelled `agent:guardian` only if the tests fail. It has read access to the code and write access to issues only. |
+| `.github/workflows/agent-guardian.yml` | On demand only (Actions, Run workflow); it no longer runs on a schedule. The full Guardian: runs `scripts/agents/guardian.mjs` with the tests and the git-based Kannada list, uploads its report as an artifact, and opens an issue labelled `agent:guardian` only if a check fails. The daily Guardian that runs on the server skips the tests and the Kannada list, because the production container has neither the tests nor the git history. |
 | `scripts/agents/guardian.mjs` | Runs the tests, lists new Kannada text from the last N days per file (all of it a draft until a native reader signs off), visits a rotating sample of cited links (25 a night, one a second, generic user-agent), and counts records by review status. It changes nothing in the repository. `node scripts/agents/guardian.mjs --skip-tests --links 5` runs it locally. |
 | `scripts/agents/lib.mjs` | Shared helpers: the kill switch, Kannada counting, link sampling, test-output reading, the run report and ledger writer. Tested in `test/agents.test.js`. |
 | `var/agent-runs/` | One `.json` and one `.md` per run (not committed; the workflow keeps them as an artifact). This is the ledger the later agents read. |
@@ -64,7 +64,7 @@ You decide at every step: nothing here accepts anything, and the staged data sti
 
 ## Running it
 
-**Built in (default).** In production the app server runs the agents itself: one minute after it starts, and then every 15 minutes, it queues the agents that are due
+**Built in (default).** Nothing runs on GitHub's schedule any more: the old `agents.yml` runner was removed because Cloudflare blocked it. In production the app server runs the agents itself: one minute after it starts, and then every 15 minutes, it queues the agents that are due
 and runs what is queued (`server/agents-autorun.js`, using the same database tables as the Agents tab). There is nothing to set up: no GitHub secrets, no token, no
 Cloudflare rule, no Coolify scheduled task. The Agents tab shows the runner as alive. Settings (all optional): `AGENTS_AUTORUN=false` turns it off,
 `AGENTS_AUTORUN_MINUTES` changes the 15. The master switch in the Agents tab still stops all agent work. Add `AGENTS_AUTORUN` and `AGENTS_AUTORUN_MINUTES` to

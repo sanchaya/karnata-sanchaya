@@ -2,13 +2,14 @@
 // samples cited links for rot, and counts records by review status. It changes nothing in the repository.
 //   node scripts/agents/guardian.mjs [--days 7] [--links 25] [--skip-tests]
 import { spawnSync } from 'node:child_process'
+import { existsSync } from 'node:fs'
 import { appendFile } from 'node:fs/promises'
 import { atlasData } from '../../src/data/atlas.js'
 import { checkLiveSite, dayIndex, enabled, kannadaAdded, sampleForDay, TAP, writeRun, summary } from './lib.mjs'
 
 if(!enabled()){console.log('AGENTS_ENABLED is false; Guardian is switched off.');process.exit(0)}
 const arg=(name,fallback)=>{const i=process.argv.indexOf(`--${name}`);return i>=0?process.argv[i+1]:fallback}
-const days=Number(arg('days',7)),perRun=Number(arg('links',25)),skipTests=process.argv.includes('--skip-tests')
+const days=Number(arg('days',7)),perRun=Number(arg('links',25)),skipTests=process.argv.includes('--skip-tests')||!existsSync('test')
 const run={agent:'guardian',date:new Date().toISOString().slice(0,10),checks:[],kannada:[],deadLinks:[]}
 const sh=(cmd,args)=>spawnSync(cmd,args,{encoding:'utf8',maxBuffer:64*1024*1024})
 

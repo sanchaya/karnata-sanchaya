@@ -1,12 +1,12 @@
-name: Guardian (nightly agent)
+name: Guardian (full check, on demand)
 
 # The nightly check from docs/agents.md: tests, new Kannada text that needs proofreading, a sample of cited links,
 # and review-status counts. It changes nothing in the repository. If the tests fail it opens an issue.
+# Run it by hand (Actions, Run workflow). It no longer runs on a schedule: the agents, including a daily Guardian, run inside the app server
+# (docs/agents.md). This full version also runs the tests and lists new Kannada text from git history, which the server's copy cannot.
 # Switch it off by setting the repository variable AGENTS_ENABLED to false (Settings > Secrets and variables > Actions > Variables).
 
 on:
-  schedule:
-    - cron: '30 20 * * *'
   workflow_dispatch:
 
 permissions:
