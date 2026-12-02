@@ -290,3 +290,6 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
   .app-shell main#atlas.hide-left-panel.hide-right-panel{grid-template-columns:0 minmax(420px,1fr) 0}
   main#atlas.hide-left-panel>.sidebar,main#atlas.hide-right-panel>.detail-panel-stack{visibility:hidden;overflow:hidden;padding:0;border:0}
 }
+/* The key and layers box starts minimised; opened, it scrolls inside the room above the stories bar and the timeline instead of covering the map. */
+.map-legend.mobile-open{max-height:calc(100% - 412px);overflow-y:auto;overscroll-behavior:contain}
+@media(max-height:760px){.map-legend.mobile-open{max-height:calc(100% - 350px)}}
