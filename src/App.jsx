@@ -1123,7 +1123,7 @@ export default function App(){
             locale={locale}
             t={t}
             open={inspectorOpen}
-            onClose={returnToStateView}
+            onClose={()=>window.matchMedia('(min-width: 1051px)').matches?(!hiddenPanels.right&&togglePanel('right')):returnToStateView()}
             onSuggestCorrection={()=>navigateView('contribute')}
             onChooseRecord={choosePersonRecord}
           />
