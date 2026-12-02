@@ -252,3 +252,9 @@ roughly 18 seconds of frozen browser on a fast machine) and the coverage statist
   give identical results.
 
 `test/admin-load.test.js` keeps this from slipping back.
+
+## Hiding the side panels on the map page
+
+On desktop (wider than 1050 px) the atlas page has two small tabs on the edges of the map. The left one hides or shows the search and filters panel, the right one the
+details panel; hiding both gives the map the full width. The choice is remembered in this browser only (`kha-hidden-panels` in local storage). On smaller
+screens the tabs are not shown and the layout is unchanged.

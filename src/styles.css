@@ -279,3 +279,14 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
 .event-track button{align-self:start}
 .event-track button .story-more{grid-column:2;font-size:9px;font-weight:700;color:var(--sanchaya-blue,#4361ee)}
 .event-track button.selected .story-more{color:inherit}
+/* Hide or show the left panel and the details panel on desktop, to give the map the room. */
+.panel-toggle{display:none}
+@media(min-width:1051px){
+  .panel-toggle{display:grid;place-items:center;position:absolute;z-index:830;top:50%;width:22px;height:56px;margin-top:-28px;padding:0;border:1px solid var(--sanchaya-border,#ddd);background:rgba(255,255,255,.96);color:var(--sanchaya-ink,#1a1a2e);font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+  .panel-toggle:hover{background:#eef2ff}
+  .panel-toggle-left{left:0;border-radius:0 8px 8px 0}.panel-toggle-right{right:0;border-radius:8px 0 0 8px}
+  .app-shell main#atlas.hide-left-panel{grid-template-columns:0 minmax(420px,1fr) minmax(290px,330px)}
+  .app-shell main#atlas.hide-right-panel{grid-template-columns:260px minmax(420px,1fr) 0}
+  .app-shell main#atlas.hide-left-panel.hide-right-panel{grid-template-columns:0 minmax(420px,1fr) 0}
+  main#atlas.hide-left-panel>.sidebar,main#atlas.hide-right-panel>.detail-panel-stack{visibility:hidden;overflow:hidden;padding:0;border:0}
+}
