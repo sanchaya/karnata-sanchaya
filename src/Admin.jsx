@@ -1,3 +1,4 @@
+import { allSourceUses, collectSourceUses } from './admin-source-usage'
 import AdminVisitors from './AdminVisitors'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { ATLAS_RELEASE_VERSION, atlasData, collectionLabels } from './data/atlas'
@@ -17,14 +18,6 @@ const collections = Object.keys(collectionLabels)
 const collectionPrefix = { polities:'polity', externalPolities:'external-polity', externalGovernancePhases:'external-governance', events:'event', culturalHeritage:'culture', periodicals:'periodical', epigraphiaArchiveTexts:'archive-epigraphia', artifacts:'artifact', templeInventoryLeads:'temple-inventory', heritageInventoryLeads:'heritage-inventory', naksheSites:'nakshe-site', reigns:'reign', territorialExtents:'extent', deepChronologies:'chronology', heritageAudits:'audit', districtHistoryResearch:'district-history', inscriptionAudits:'inscription-audit', people:'person', peopleCandidates:'person-candidate-q', martyrCandidates:'martyr-candidate-v5-p', places:'place', inscriptions:'inscription', works:'work', sources:'src', relationships:'rel', politicalRelations:'political-relation', collaborations:'collaboration' }
 const clone = value => JSON.parse(JSON.stringify(value))
 const today = () => new Date().toISOString().slice(0,10)
-const collectSourceUses = (value, sourceId, path='record', output=[]) => {
-  if (Array.isArray(value)) value.forEach((item,index)=>collectSourceUses(item,sourceId,`${path}[${index}]`,output))
-  else if (value && typeof value === 'object') {
-    if (value.sourceId===sourceId) output.push({path,locator:value.locator||value.page||value.note||''})
-    Object.entries(value).forEach(([key,item])=>{if(key!=='sourceId')collectSourceUses(item,sourceId,`${path}.${key}`,output)})
-  }
-  return output
-}
 
 const blankRecord = collection => collection === 'relationships'
   ? { id:'rel-', fromId:'', type:'associated-with', toId:'', date:{from:null,to:null,era:'CE',precision:'unknown'}, citations:[], review:{status:'draft',reviewer:null,updatedAt:today()} }
@@ -90,8 +83,8 @@ adminText.kn.collections.peopleCandidates='ವ್ಯಕ್ತಿಗಳ ಪರಿ
 adminText.kn.collections.martyrCandidates='ಹುತಾತ್ಮರ ನಿಘಂಟು ಪರಿಶೀಲನಾ ಅಭ್ಯರ್ಥಿಗಳು'
 Object.assign(adminText.kn,{progressTitle:'ದತ್ತಾಂಶ ಪ್ರಗತಿ ವರದಿ',progressIntro:'ಸಾರ್ವಜನಿಕ ಪೋರ್ಟಲ್ ವ್ಯಾಪ್ತಿ ಮತ್ತು ಪ್ರಸ್ತುತ MariaDB ಆವೃತ್ತಿಯ ಸ್ಥಿತಿ',portalDepth:'ಪೋರ್ಟಲ್ ದತ್ತಾಂಶ ವ್ಯಾಪ್ತಿ',portalRecords:'ಒಟ್ಟು ಪೋರ್ಟಲ್ ದಾಖಲೆಗಳು',researchLeads:'ಸಂಶೋಧನಾ ಸುಳಿವುಗಳು',geographyRecords:'ನಕ್ಷೆಯಲ್ಲಿರುವ ನಿಸರ್ಗ ಮತ್ತು ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು',sources:'ಆಕರಗಳು',relationships:'ಸಂಬಂಧಗಳು',revisionProgress:'MariaDB ಆವೃತ್ತಿ ಪರಿಶೀಲನೆ',revisionRecords:'ಈ ಆವೃತ್ತಿಯ ದಾಖಲೆಗಳು',verified:'ಪರಿಶೀಲಿಸಿದ / ಪ್ರಕಟಿತ',pending:'ಪರಿಶೀಲನೆ ಬಾಕಿ',validationErrors:'ದತ್ತಾಂಶ ದೋಷಗಳು',coverage:'ವ್ಯಾಪ್ತಿ',collectionProgress:'ಸಂಗ್ರಹವಾರು ಪ್ರಗತಿ'})
 Object.assign(adminText.en,{progressTitle:'Dataset progress report',progressIntro:'Public portal depth and the status of the current MariaDB revision',portalDepth:'Portal dataset depth',portalRecords:'Total portal records',researchLeads:'Research leads',geographyRecords:'Mapped nature and protected areas',sources:'Sources',relationships:'Relationships',revisionProgress:'MariaDB revision review',revisionRecords:'Records in this revision',verified:'Reviewed / published',pending:'Pending review',validationErrors:'Validation errors',coverage:'Coverage',collectionProgress:'Collection progress'})
-Object.assign(adminText.kn,{adminTabs:{overview:'ಅವಲೋಕನ',inbox:'ಸಂದೇಶಗಳು',integrations:'ಸಂಯೋಜನೆಗಳು',data:'ದತ್ತಾಂಶ ಸಂಪಾದಕ',translation:'ಅನುವಾದ ಪರಿಶೀಲನೆ',discovery:'ಸಂಶೋಧನಾ ಅನ್ವೇಷಣೆ',agents:'ಏಜೆಂಟ್‌ಗಳು'},adminSections:'ನಿರ್ವಾಹಕ ವಿಭಾಗಗಳು'})
-Object.assign(adminText.en,{adminTabs:{overview:'Overview',inbox:'Inbox',integrations:'Integrations',data:'Dataset editor',translation:'Translation review',discovery:'Research discovery',agents:'Agents'},adminSections:'Admin sections'})
+Object.assign(adminText.kn,{adminTabs:{overview:'ಅವಲೋಕನ',inbox:'ಸಂದೇಶಗಳು',integrations:'ಸಂಯೋಜನೆಗಳು',data:'ದತ್ತಾಂಶ ಸಂಪಾದಕ',translation:'ಅನುವಾದ ಪರಿಶೀಲನೆ',discovery:'ಸಂಶೋಧನಾ ಅನ್ವೇಷಣೆ',agents:'ಏಜೆಂಟ್‌ಗಳು',stats:'ದತ್ತಾಂಶ ಅಂಕಿಅಂಶ'},adminSections:'ನಿರ್ವಾಹಕ ವಿಭಾಗಗಳು'})
+Object.assign(adminText.en,{adminTabs:{overview:'Overview',inbox:'Inbox',integrations:'Integrations',data:'Dataset editor',translation:'Translation review',discovery:'Research discovery',agents:'Agents',stats:'Data statistics'},adminSections:'Admin sections'})
 Object.assign(adminText.kn,{sourceUsage:'ಉಲ್ಲೇಖ ಬಳಕೆ',sourceUsageNote:'ಈ ಆಕರವನ್ನು ಬಳಸುವ ದಾಖಲೆಗಳು ಮತ್ತು ಸ್ಥಾನಸೂಚಿಗಳನ್ನು ಇಲ್ಲಿ ನೋಡಿ. ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಉಲ್ಲೇಖ ತಿದ್ದುಪಡಿ ಮಾಡಿ ಅಥವಾ ಹೊಸ ಆಕರ ಸೇರಿಸಿ.',noSourceUsage:'ಈ ಆಕರವನ್ನು ಇನ್ನೂ ಯಾವುದೇ ದಾಖಲೆ ಜೋಡಿಸಿಲ್ಲ.'})
 Object.assign(adminText.kn,{sourceReviewTitle:'ಆಕರ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ',citedSources:'ಉಲ್ಲೇಖಿತ ಆಕರಗಳು',unlinkedSources:'ಜೋಡಿಸದ ಆಕರಗಳು',pendingSources:'ಪರಿಶೀಲನೆ ಬಾಕಿ',sourceLinks:'ಬಳಕೆಗಳು',openSource:'ಆಕರ ತೆರೆಯಿರಿ',englishScope:'ಆಕರದ ಇಂಗ್ಲಿಷ್ ವ್ಯಾಪ್ತಿ',kannadaScope:'ಆಕರದ ಕನ್ನಡ ವ್ಯಾಪ್ತಿ',archiveId:'ಆರ್ಕೈವ್ ಗುರುತು',alternateUrls:'ಪರ್ಯಾಯ URLಗಳು (ಪ್ರತಿ ಸಾಲಿಗೆ ಒಂದು)'})
 Object.assign(adminText.en,{sourceReviewTitle:'Reference review register',citedSources:'Cited sources',unlinkedSources:'Unlinked sources',pendingSources:'Awaiting review',sourceLinks:'uses',openSource:'Open source',englishScope:'English evidence scope',kannadaScope:'Kannada evidence scope',archiveId:'Archive identifier',alternateUrls:'Alternate URLs (one per line)'})
@@ -113,14 +106,21 @@ const adminTourSteps=(locale='kn')=>[
 ]
 const collectionLabel = (translations,key) => translations[key] || collectionLabels[key] || key
 
+// Until the permanent dataset has loaded the editor holds an empty shell of the same shape: copying and checking the whole bundled atlas on every
+// open made the Overview slow, and it was replaced by the downloaded dataset anyway.
+const emptyAtlas=()=>Object.fromEntries(Object.entries(atlasData).map(([key,value])=>[key,Array.isArray(value)?[]:value]))
 export default function Admin({ onClose, locale='kn', onLocaleChange }) {
   const t=adminText[locale]
-  const [data,setData] = useState(()=>clone(atlasData))
+  const [data,setData] = useState(emptyAtlas)
   const [revision,setRevision] = useState(0)
-  const [connection,setConnection] = useState('loading')
+  const [connection,setConnection] = useState('idle')
   const [readiness,setReadiness] = useState(null)
   const [saving,setSaving] = useState(false)
   const [workspaceTab,setWorkspaceTab] = useState('overview')
+  // The dataset (about 18 MB) is fetched, and the heavy checks and statistics are computed, only when a tab needs them. Overview needs none.
+  const needsDataset=['data','translation','discovery','stats'].includes(workspaceTab),onEditor=workspaceTab==='data',onIssues=workspaceTab==='data'||workspaceTab==='translation',onStats=workspaceTab==='stats'
+  const [wantData,setWantData] = useState(false)
+  useEffect(()=>{if(needsDataset)setWantData(true)},[needsDataset])
   const [collection,setCollection] = useState('polities')
   const [query,setQuery] = useState('')
   const [selectedId,setSelectedId] = useState(data.polities[0]?.id || '')
@@ -129,36 +129,45 @@ export default function Admin({ onClose, locale='kn', onLocaleChange }) {
   const [notice,setNotice] = useState('')
   const fileRef = useRef()
   useEffect(()=>{
+    if(!wantData)return
     let active=true
+    setConnection('loading')
     fetch(`${import.meta.env.VITE_COMMUNITY_API_URL||''}/api/administration/dataset`,{credentials:'include'})
       .then(async response=>{const body=await response.json().catch(()=>({}));if(response.status===404&&body.revision===0)return {dataset:null,revision:0};if(!response.ok)throw new Error(body.error||`Server request failed (${response.status})`);return body})
       .then(body=>{if(!active)return;const dataset=body.dataset;if(!dataset)throw new Error('No permanent MariaDB dataset revision is available.');setData(dataset);setRevision(Number(body.revision||0));setCollection('polities');const first=dataset.polities?.[0];setSelectedId(first?.id||'');setEditor(first||blankRecord('polities'));setConnection('ready');setNotice(`Loaded permanent MariaDB revision ${body.revision||0}.`)})
-      .catch(error=>{if(active){setConnection('error');setNotice(error.message)}})
+      .catch(error=>{if(active){setConnection('error');setNotice(error.message);setData(current=>current.polities?.length?current:clone(atlasData))}})
     return()=>{active=false}
-  },[])
-  useEffect(()=>{if(connection!=='ready')return;let active=true;fetch(`${import.meta.env.VITE_COMMUNITY_API_URL||''}/api/administration/release-readiness`,{credentials:'include'}).then(response=>response.ok?response.json():Promise.reject(new Error('Unable to load release-readiness status.'))).then(value=>{if(active)setReadiness(value)}).catch(()=>{if(active)setReadiness(null)});return()=>{active=false}},[connection])
-  const issues = useMemo(()=>validateAtlas(data),[data])
+  },[wantData])
+  useEffect(()=>{let active=true;fetch(`${import.meta.env.VITE_COMMUNITY_API_URL||''}/api/administration/release-readiness`,{credentials:'include'}).then(response=>response.ok?response.json():Promise.reject(new Error('Unable to load release-readiness status.'))).then(value=>{if(active)setReadiness(value)}).catch(()=>{if(active)setReadiness(null)});return()=>{active=false}},[])
+  const dataReady = connection==='ready'||connection==='error'
+  const issues = useMemo(()=>onIssues?validateAtlas(data):[],[data,onIssues])
   const translationIssues = useMemo(()=>issues.filter(issue=>issue.message.includes('(glossary:')),[issues])
   const missingKannadaIssues = useMemo(()=>issues.filter(issue=>issue.message.includes('(missing-kn)')),[issues])
   const filtered = useMemo(() => {
     return (data[collection] || []).filter(record => recordMatchesAdminSearch(record,query))
   },[data,collection,query])
-  const sourceUsageById = useMemo(()=>new Map((data.sources||[]).map(source=>[source.id,Object.entries(data).flatMap(([key,records])=>Array.isArray(records)?records.filter(record=>record?.id!==source.id).flatMap(record=>collectSourceUses(record,source.id).map(use=>({collection:key,id:record.id,...use}))):[])])),[data])
+  const sourceUsageById = useMemo(()=>{
+    if(!onEditor)return new Map()
+    const uses=allSourceUses(data)
+    return new Map((data.sources||[]).map(source=>[source.id,uses.get(source.id)||[]]))
+  },[data,onEditor])
   const sourceReviewSummary = useMemo(()=>{const records=data.sources||[];const cited=records.filter(source=>(sourceUsageById.get(source.id)||[]).length>0).length;const pending=records.filter(source=>recordProgress(source)==='pending').length;return {total:records.length,cited,pending,unlinked:records.length-cited}},[data.sources,sourceUsageById])
-  const selectedSourceUses = useMemo(()=>collection==='sources'&&selectedId ? Object.entries(data).flatMap(([key,records])=>Array.isArray(records)?records.filter(record=>record?.id!==selectedId).flatMap(record=>collectSourceUses(record,selectedId).map(use=>({collection:key,id:record.id,title:record.name?.en||record.title?.en||record.id,...use}))):[]) : [],[data,collection,selectedId])
+  const selectedSourceUses = useMemo(()=>onEditor&&collection==='sources'&&selectedId ? Object.entries(data).flatMap(([key,records])=>Array.isArray(records)?records.filter(record=>record?.id!==selectedId).flatMap(record=>collectSourceUses(record,selectedId).map(use=>({collection:key,id:record.id,title:record.name?.en||record.title?.en||record.id,...use}))):[]) : [],[data,collection,selectedId,onEditor])
   const recordIssues = useMemo(()=>{
+    if(!onEditor)return []
     const candidate=clone(data); const list=candidate[collection] || []; const index=list.findIndex(record=>record.id===selectedId)
     if(index>=0) list[index]=draft; else list.push(draft)
     const issues=validateAtlas(candidate).filter(issue=>issue.id===(draft.id || 'row-1') || (!draft.id && issue.collection===collection))
     if(selectedId && draft.id !== selectedId) issues.unshift({severity:'error',collection,id:draft.id||selectedId,path:'id',message:`Stable ID “${selectedId}” cannot be changed because other records reference it.`})
     return issues
-  },[data,collection,selectedId,draft])
+  },[data,collection,selectedId,draft,onEditor])
   const progress = useMemo(()=>{
+    if(!onStats)return {rows:[],total:0,verified:0,pending:0,percent:0}
     const rows=collections.map(key=>{const records=Array.isArray(data[key])?data[key]:[];const verified=records.filter(record=>recordProgress(record)==='verified').length;return {key,total:records.length,verified,pending:records.length-verified}})
     const total=rows.reduce((sum,row)=>sum+row.total,0);const verified=rows.reduce((sum,row)=>sum+row.verified,0)
     return {rows,total,verified,pending:total-verified,percent:total?Math.round(verified/total*100):0}
-  },[data])
-  const datasetDepth = useMemo(()=>calculateDatasetDepth(data),[data])
+  },[data,onStats])
+  const datasetDepth = useMemo(()=>onStats?calculateDatasetDepth(data):null,[data,onStats])
   const setEditor = record => { const next=clone(record); setDraft(next); setJsonText(JSON.stringify(next,null,2)) }
 
   const selectCollection = next => {
@@ -220,7 +229,8 @@ export default function Admin({ onClose, locale='kn', onLocaleChange }) {
       <button onClick={()=>fileRef.current.click()}>{t.import}</button><input ref={fileRef} hidden type="file" accept="application/json,.json" onChange={importData}/><button onClick={exportData}>{t.export}</button><button className="danger-link" onClick={reset}>{t.reset}</button>
     </div>}
     <GuidedTour tourKey="admin" locale={locale} steps={adminTourSteps(locale)}/>
-    {workspaceTab==='overview'&&<section className="admin-progress" aria-labelledby="admin-progress-title" role="tabpanel">
+    {workspaceTab==='stats'&&!dataReady&&<p className="admin-workspace-message" role="status">{connection==='error'?'MariaDB unavailable':'Loading the dataset…'}</p>}
+    {workspaceTab==='stats'&&dataReady&&<section className="admin-progress" aria-labelledby="admin-progress-title" role="tabpanel">
       <div className="admin-progress-head"><div><p className="eyebrow">{t.progressTitle}</p><h2 id="admin-progress-title">{t.progressIntro}</h2></div><strong>{progress.percent}% {t.coverage}</strong></div>
       <div className="admin-progress-table-title">{t.portalDepth}</div>
       <div className="admin-stat-grid"><article><b>{datasetDepth.totalRecords.toLocaleString('en-IN')}</b><span>{t.portalRecords}</span></article><article><b>{datasetDepth.researchLeads.toLocaleString('en-IN')}</b><span>{t.researchLeads}</span></article><article><b>{datasetDepth.geographyRecords.toLocaleString('en-IN')}</b><span>{t.geographyRecords}</span></article><article><b>{datasetDepth.sources.toLocaleString('en-IN')}</b><span>{t.sources}</span></article><article><b>{datasetDepth.relationships.toLocaleString('en-IN')}</b><span>{t.relationships}</span></article></div>
@@ -228,7 +238,8 @@ export default function Admin({ onClose, locale='kn', onLocaleChange }) {
       <div className="admin-stat-grid"><article><b>{progress.total.toLocaleString('en-IN')}</b><span>{t.revisionRecords}</span></article><article className="verified"><b>{progress.verified.toLocaleString('en-IN')}</b><span>{t.verified}</span></article><article className="pending"><b>{progress.pending.toLocaleString('en-IN')}</b><span>{t.pending}</span></article><article className={issues.some(issue=>issue.severity==='error')?'invalid':''}><b>{issues.filter(issue=>issue.severity==='error').length}</b><span>{t.validationErrors}</span></article></div>
       <div className="admin-progress-table"><div className="admin-progress-table-title">{t.collectionProgress}</div>{progress.rows.map(row=><div className="admin-progress-row" key={row.key}><span>{collectionLabel(t.collections,row.key)}</span><div className="admin-progress-bar"><i style={{width:`${row.total?Math.round(row.verified/row.total*100):0}%`}}></i></div><b>{row.verified}/{row.total}</b><small>{row.total?Math.round(row.verified/row.total*100):0}%</small></div>)}</div>
     </section>}
-    {workspaceTab==='translation'&&<section className="admin-translation-glossary" aria-labelledby="admin-translation-title" role="tabpanel">
+    {workspaceTab==='translation'&&!dataReady&&<p className="admin-workspace-message" role="status">Loading the dataset…</p>}
+    {workspaceTab==='translation'&&dataReady&&<section className="admin-translation-glossary" aria-labelledby="admin-translation-title" role="tabpanel">
       <div><p className="eyebrow">{t.translationIssuesTitle}</p><h2 id="admin-translation-title">{t.translationIssuesIntro}</h2></div>
       {translationIssues.length
         ? <ul className="admin-translation-issue-list">{translationIssues.map((issue,index)=><li key={`${issue.collection}-${issue.id}-${index}`}><span><strong>{t.collections[issue.collection]||issue.collection}</strong> · <code>{issue.id}</code></span><small>{issue.message}</small><button type="button" onClick={()=>{const record=(data[issue.collection]||[]).find(item=>item.id===issue.id);if(record){selectCollection(issue.collection);selectRecord(record);setWorkspaceTab('data')}}}>{t.fixRecord}</button></li>)}</ul>
@@ -247,8 +258,9 @@ export default function Admin({ onClose, locale='kn', onLocaleChange }) {
       </details>
     </section>}
     {workspaceTab==='overview'&&<AdminVisitors locale={locale}/>}
+    {workspaceTab==='overview'&&<p className="admin-workspace-message"><button type="button" onClick={()=>setWorkspaceTab('stats')}>{t.adminTabs.stats} →</button></p>}
     {workspaceTab==='overview'&&readiness&&<section className="admin-release-readiness" aria-labelledby="admin-release-title"><div><p className="eyebrow">{t.releaseTitle}</p><h2 id="admin-release-title">{t.releaseIntro}</h2></div><div className="admin-readiness-grid"><span><b>{readiness.community.pendingAccounts}</b>{t.pendingAccounts}</span><span><b>{readiness.community.submittedContributions}</b>{t.submittedContributions}</span><span><b>{readiness.community.pendingVerifications}</b>{t.pendingVerifications}</span><span><b>{readiness.community.appointedReviewers}</b>{t.appointedReviewers}</span><span><b>{readiness.dataset.revision}</b>{t.latestRevision}</span><span><b>{readiness.published.publishedAt?new Date(readiness.published.publishedAt).toLocaleDateString(locale==='kn'?'kn-IN':'en-IN'):t.notPublished}</b>{t.lastPublished}</span></div>{readiness.pilot&&<div className="admin-pilot-readiness"><header><div><p className="eyebrow">{t.pilotTitle}</p><h3>{readiness.pilot.ready?t.pilotReady:t.pilotBlocked}</h3><p>{t.pilotIntro}</p></div><strong className={readiness.pilot.ready?'ready':'blocked'}>{readiness.pilot.passed}/{readiness.pilot.total}</strong></header><div className="admin-pilot-checks">{readiness.pilot.checks.map(check=><span className={check.ready?'ready':'blocked'} key={check.id}><i aria-hidden="true">{check.ready?'✓':'!'}</i><b>{t.pilotChecks[check.id]||check.id}</b><small>{check.detail}</small></span>)}</div><div className="admin-pilot-stats"><span><b>{readiness.community.approvedContributors}</b>{t.approvedContributors}</span><span><b>{readiness.operations.activeCampaigns}</b>{t.activeCampaigns}</span><span><b>{readiness.operations.campaignMembers}</b>{t.campaignMembers}</span><span><b>{readiness.operations.pendingImports}</b>{t.pendingImports}</span><span><b>{readiness.operations.evidenceAssignments}</b>{t.evidenceAssignments}</span><span><b>{readiness.operations.awaitingEvidenceReview}</b>{t.awaitingEvidenceReview}</span></div><details><summary>{t.manualChecks}</summary><ul>{readiness.pilot.manualChecks.map(check=><li key={check}>{t.pilotManual[check]||check}</li>)}</ul></details></div>}</section>}
-    {workspaceTab==='discovery'&&<div className="admin-workspace-panel" role="tabpanel">{connection==='ready'?<AdminDiscoveryQueue locale={locale}/>:<p className="admin-workspace-message">{connection==='loading'?'Connecting to MariaDB…':'MariaDB unavailable'}</p>}</div>}
+    {workspaceTab==='discovery'&&<div className="admin-workspace-panel" role="tabpanel">{connection==='ready'?<AdminDiscoveryQueue locale={locale}/>:<p className="admin-workspace-message">{connection==='loading'||connection==='idle'?'Connecting to MariaDB…':'MariaDB unavailable'}</p>}</div>}
     {workspaceTab==='inbox'&&<AdminInbox locale={locale}/>}
     {workspaceTab==='integrations'&&<AdminIntegrations locale={locale}/>}
     {workspaceTab==='agents'&&<AdminAgents locale={locale}/>}

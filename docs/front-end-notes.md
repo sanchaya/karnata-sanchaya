@@ -236,3 +236,19 @@ Each timeline story card shows year, title, then its category at the bottom (wit
 ## Maps fill their column
 
 A map beside a taller column used to stop at a fixed height and leave white space (Rain and climate, Press, Poets and writers, Education, Epigraphy). The cause: the map's inline `height:100%` overrode the CSS height, so it fell back to a 420 px minimum while the column beside it was taller. Now the layout stretches, the map column is a flex column, and the Leaflet box takes the rest (`flex:1 1 auto; height:auto!important`), with a minimum height; below 900 px it goes back to a fixed height. `src/MapAutoSize.jsx` (a child of the map) calls `invalidateSize()` through a `ResizeObserver` so the tiles fill the box when the column's height changes (for example when a district is picked). New map pages should use the same pattern. Checked at 1400 px and 390 px; the other map pages (People, Relations, Coins, Freedom, District history, Geography) already fill their rows, and Who ruled here has the map plus a mini chart in its left column, so it needs nothing.
+
+## Admin screen loading
+
+The administrator screen (`src/Admin.jsx`) used to do all of its heavy work as soon as it opened, whichever tab you were on: a deep copy of the bundled
+atlas, the 17.8 MB dataset download, validation of every record, a scan of every record once per source (about 1,000 sources times 11,000 records,
+roughly 18 seconds of frozen browser on a fast machine) and the coverage statistics. Now:
+
+- **Overview** shows only the visitor statistics and the release-readiness panel, each loaded on its own, and opens at once.
+- The dataset is fetched only when a tab that needs it is opened (**Dataset editor, Translation review, Research discovery, Data statistics**), and only once.
+  Until then the editor holds an empty shell of the same shape; if the download fails it falls back to the bundled atlas, as before.
+- Record validation runs on the editor and translation tabs only; source usage, the per-record checks and the selected-source list run on the editor only;
+  the coverage statistics run on the **Data statistics** tab only, which is the last tab.
+- Source usage is found in one pass over the dataset (`src/admin-source-usage.js`, 30 ms) instead of once per source (about 18 s). A test proves the two
+  give identical results.
+
+`test/admin-load.test.js` keeps this from slipping back.
