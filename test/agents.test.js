@@ -287,3 +287,19 @@ test('a rescreen looks again at items left as maybe, and only those',async()=>{
   assert.match((await screenRun({store,atlas:atlasData,params:{rescreen:true},log:()=>{},fetch:f,sleep:0})).summary,/Screened 1: 0 strong, 0 maybe, 1 rejected as weak/)
   assert.equal(store.rows.find(r=>r.payload.title.en==='wasstrong').payload.screen.decision,'strong','settled decisions are left alone')
 })
+
+import { assetsOf, checkLiveSite } from '../scripts/agents/lib.mjs'
+test('the live front page check finds the files the page asks for and fails when the server lacks them',async()=>{
+  const html='<script type="module" crossorigin src="./assets/index-AAA.js"></script><link rel="stylesheet" href="/assets/index-BBB.css"><script src="https://elsewhere.example/x.js"></script>'
+  assert.deepEqual(assetsOf(html),['assets/index-AAA.js','assets/index-BBB.css'])
+  const site=(files,body=html,status=200)=>async(url,o={})=>{const path=new URL(url).pathname.slice(1);if(path==='')return {ok:status===200,status,text:async()=>body};return {ok:files.includes(path),status:files.includes(path)?200:404}}
+  const good=await checkLiveSite('https://x.example',site(['assets/index-AAA.js','assets/index-BBB.css']));assert.equal(good.ok,true);assert.match(good.detail,/2 files load/)
+  const stale=await checkLiveSite('https://x.example',site(['assets/index-BBB.css']));assert.equal(stale.ok,false);assert.match(stale.detail,/assets\/index-AAA\.js \(HTTP 404\)/);assert.match(stale.detail,/purge it/)
+  assert.equal((await checkLiveSite('https://x.example',site([],'<html>no scripts</html>'))).ok,false)
+  const blocked=await checkLiveSite('https://x.example',site([],'',403));assert.deepEqual([blocked.ok,blocked.skipped],[true,true],'a 403 from this network is skipped, not failed')
+  assert.equal((await checkLiveSite('https://x.example',site([],'<title>Just a moment...</title>'))).skipped,true)
+  assert.equal((await checkLiveSite('https://x.example',async()=>{throw new Error('down')})).ok,false)
+})
+test('the server tells caches never to keep the front page or the service worker',async()=>{
+  const app=await read2('server/app.js');assert.match(app,/res\.set\('Cache-Control','no-cache, no-store'\)/);assert.match(app,/set\('Cache-Control','no-cache, no-store'\)\.sendFile/)
+})

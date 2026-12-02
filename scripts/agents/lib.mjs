@@ -42,3 +42,20 @@ export const writeRun=async(run,dir='var/agent-runs')=>{
   await writeFile(`${base}.json`,JSON.stringify(run,null,2)+'\n');await writeFile(`${base}.md`,summary(run))
   return base
 }
+
+// Does the live front page load? Fetch "/" as a visitor would, find the script and style files it asks for, and check each answers 200.
+// A page that points at files the server no longer has leaves the app stuck on its loading screen (a CDN holding an old copy does this).
+// From a network the CDN challenges (a bot check page, HTTP 403) the check is skipped, not failed.
+export const assetsOf=html=>[...new Set([...String(html).matchAll(/(?:src|href)=["']((?:\.?\/)?assets\/[^"']+\.(?:js|css))["']/g)].map(m=>m[1].replace(/^\.?\//,'')))]
+export async function checkLiveSite(url,fetchImpl=fetch){
+  const base=url.replace(/\/$/,''),ua={'User-Agent':'atlas-site-check (non-commercial research atlas)'}
+  const page=await fetchImpl(`${base}/`,{headers:ua,signal:AbortSignal.timeout(20000)}).catch(e=>({ok:false,status:0,error:e.message}))
+  if(!page.ok&&page.status===403)return {ok:true,skipped:true,detail:`skipped: the front page answered HTTP 403 from this network (a bot check), so it could not be tested`}
+  if(!page.ok)return {ok:false,detail:`the front page did not load (HTTP ${page.status||page.error})`}
+  const html=await page.text()
+  if(/Just a moment\.\.\./.test(html))return {ok:true,skipped:true,detail:'skipped: a bot check page was returned, so the front page could not be tested'}
+  const assets=assetsOf(html),bad=[]
+  if(!assets.length)return {ok:false,detail:'the front page lists no script or style files, so the app cannot start'}
+  for(const a of assets){const r=await fetchImpl(`${base}/${a}`,{method:'HEAD',headers:ua,signal:AbortSignal.timeout(20000)}).catch(()=>({status:0}));if(r.status!==200)bad.push(`${a} (HTTP ${r.status})`)}
+  return bad.length?{ok:false,detail:`the front page asks for files the server does not have: ${bad.join(', ')}. The app is stuck on its loading screen; a CDN cache may hold an old copy of the page, so purge it`}:{ok:true,detail:`the front page and its ${assets.length} files load`}
+}

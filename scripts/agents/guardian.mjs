@@ -4,7 +4,7 @@
 import { spawnSync } from 'node:child_process'
 import { appendFile } from 'node:fs/promises'
 import { atlasData } from '../../src/data/atlas.js'
-import { dayIndex, enabled, kannadaAdded, sampleForDay, TAP, writeRun, summary } from './lib.mjs'
+import { checkLiveSite, dayIndex, enabled, kannadaAdded, sampleForDay, TAP, writeRun, summary } from './lib.mjs'
 
 if(!enabled()){console.log('AGENTS_ENABLED is false; Guardian is switched off.');process.exit(0)}
 const arg=(name,fallback)=>{const i=process.argv.indexOf(`--${name}`);return i>=0?process.argv[i+1]:fallback}
@@ -16,6 +16,9 @@ if(!skipTests){
   const t=sh('npm',['test']),r=TAP(t.stdout+t.stderr)
   run.checks.push({name:'tests',ok:r.ok,detail:r.ok?`${r.pass} passed`:`${r.fail} failed of ${r.pass+r.fail}`})
 }
+
+// The live front page must load: this is the failure that leaves visitors on the loading screen.
+const live=await checkLiveSite(process.env.LIVE_URL||'https://karnata.sanchaya.net');run.checks.push({name:'live-site',ok:live.ok,detail:live.detail})
 
 const diff=sh('git',['log',`--since=${days} days ago`,'-p','--unified=0','--','src','docs','README.md']).stdout||''
 run.kannada=kannadaAdded(diff)
