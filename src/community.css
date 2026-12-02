@@ -44,3 +44,8 @@
 .admin-embedded{min-height:0;background:transparent;font-family:inherit}
 .admin-embedded-title{margin:0 0 12px}.admin-embedded-title h2{margin:0 0 4px}.admin-embedded-title .admin-subtitle{color:#555}
 .admin-embedded>.workspace-bar{margin:0 0 14px}
+/* The dataset editor was sized for a full-screen shell (100vh minus its own header); inside the portal it sizes to the page instead. */
+.app-shell .admin-embedded main.admin-main{display:grid;grid-template-columns:220px 300px minmax(0,1fr);height:auto;min-height:0;width:100%;max-width:none;margin:0;padding:0}
+.admin-embedded .record-list{max-height:calc(100vh - 180px)}.admin-embedded .record-editor{max-height:none}
+@media(max-width:1050px){.app-shell .admin-embedded main.admin-main{grid-template-columns:190px 260px minmax(0,1fr)}}
+@media(max-width:800px){.app-shell .admin-embedded main.admin-main{display:block}.admin-embedded .record-list{max-height:320px}}
