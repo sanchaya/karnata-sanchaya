@@ -274,3 +274,8 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
 
 /* Timeline cards: year, then category, then title; the colour bar spans all three rows. */
 .event-track button i,.event-track button.connection-event i{grid-row:1/4}
+/* Timeline stories: each card shows at most three lines of its title; "More" (the whole card) opens the full event in the detail panel. */
+.event-track button strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;overflow-wrap:anywhere}
+.event-track button{align-self:start}
+.event-track button .story-more{grid-column:2;font-size:9px;font-weight:700;color:var(--sanchaya-blue,#4361ee)}
+.event-track button.selected .story-more{color:inherit}
