@@ -37,12 +37,42 @@ export const applyReviewedNames=(species,reviewed={})=>species.map(item=>{
   const kn=normalizeKannada(r?.kn)
   return kn&&isKannada(kn)?{...item,name:{...item.name,kn},knReviewed:true,knNote:r.note||''}:item
 })
-export const filterSpecies=(species,{group,query,seasonality,needsKannada,month,family,ids,origin,flyways})=>{
+// The 2025 Karnataka bird checklist with standardised Kannada names (src/data/species/karnataka-bird-checklist.generated.json, built by
+// scripts/import-bird-checklist.mjs). Matched birds get the checklist's Kannada name as their name (earlier suggestions stay as alternatives),
+// plus its taxonomy group, conservation status and subspecies; checklist species we did not hold yet are added as new birds. Reader-reviewed
+// names (applyReviewedNames) still win, so apply this before them.
+export const CHECKLIST_SOURCE='KBMN checklist 2025'
+const checklistInfo=e=>({sl:e.sl,scientificName:e.scientificName,en:e.en,groupEn:e.groupEn,groupKn:e.groupKn,order:e.order,family:e.family,subfamily:e.subfamily||null,iucn:e.iucn,subspecies:e.subspecies||[],note:e.note||null,...(e.match?.similarTo?{similarTo:e.match.similarTo}:{})})
+export function applyBirdChecklist(species,checklist){
+  const entries=checklist?.entries||[]
+  if(!entries.length)return species
+  const byKey=new Map(),fresh=[],off=new Set(checklist.notOnChecklist||[])
+  for(const e of entries){if(e.match?.gbifKey!=null)byKey.set(e.match.gbifKey,e);else fresh.push(e)}
+  const candidate=(value,item)=>[{value,sources:[CHECKLIST_SOURCE],scope:'species'},...(item?.knCandidates||[]).filter(c=>c.value!==value).map(c=>({...c,sources:[...c.sources]}))]
+  const merged=species.map(item=>{
+    if(item.group!=='bird')return item
+    const e=byKey.get(item.gbifKey)
+    if(!e)return off.has(item.gbifKey)?{...item,onChecklist:false}:item
+    const kn=normalizeKannada(e.kn)
+    const base={...item,onChecklist:true,checklist:checklistInfo(e)}
+    if(!kn||!isKannada(kn))return base
+    return {...base,name:{...item.name,en:item.name.en||e.en,kn},knCandidates:candidate(kn,item),knScope:undefined,knChecklist:true}
+  })
+  const added=fresh.map(e=>{
+    const kn=normalizeKannada(e.kn),usable=kn&&isKannada(kn)
+    return {id:`species-kbmn-${e.sl}`,gbifKey:e.match?.newGbifKey??null,scientificName:e.scientificName,group:'bird',family:e.family,order:e.order,name:{en:e.en,kn:usable?kn:''},
+      knCandidates:usable?candidate(kn):[],observations:0,knChecklist:Boolean(usable),onChecklist:true,checklist:checklistInfo(e),
+      review:{status:'needs-review',note:'From the 2025 Karnataka checklist. Not yet in the eBird and GBIF import, so it has no observation counts, photo or migration data.'}}
+  })
+  return [...merged,...added]
+}
+export const filterSpecies=(species,{group,query,seasonality,needsKannada,month,family,ids,origin,flyways,threatened})=>{
   const q=(query||'').normalize('NFC').trim().toLowerCase()
   return species.filter(s=>(!group||s.group===group)
     &&(!seasonality||(seasonality==='migratory'?s.seasonality?.migratory===true:s.seasonality?.pattern===seasonality))
     &&(!month||(s.seasonality?.migratory===true&&s.seasonality.months.includes(month)))
     &&(!family||s.family===family)
+    &&(!threatened||['CR','EN','VU'].includes(s.checklist?.iucn?.code))
     &&(!origin||(flyways?.[s.gbifKey]?.countries||[]).some(c=>c.id===origin))
     &&(!ids||ids.includes(s.id))
     &&(!needsKannada||!s.name.kn||(!s.knReviewed&&!s.knCandidates?.length))

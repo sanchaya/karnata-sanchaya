@@ -11,7 +11,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { seoPages, pageTitle } from '../src/seo-pages.js'
-import { applyNameSources, applyReviewedNames, monthRange } from '../src/species-normalize.js'
+import { applyBirdChecklist, applyNameSources, applyReviewedNames, monthRange } from '../src/species-normalize.js'
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..')
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
@@ -28,7 +28,8 @@ const trim=(text,max)=>text.length<=max?text:`${text.slice(0,max-1).replace(/\s+
 export function speciesSlugs(species){
   const counts=new Map()
   for(const s of species){const slug=slugify(s.scientificName);counts.set(slug,(counts.get(slug)||0)+1)}
-  return new Map(species.map(s=>{const slug=slugify(s.scientificName);return [s.gbifKey,counts.get(slug)>1?`${slug}-${s.gbifKey}`:slug]}))
+  // Keyed by GBIF key, or by the record id for checklist birds that have no GBIF key yet.
+  return new Map(species.map(s=>{const slug=slugify(s.scientificName),key=s.gbifKey??s.id;return [key,counts.get(slug)>1?`${slug}-${key}`:slug]}))
 }
 
 function ldBlock(data){return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g,'\\u003c')}</script>`}
@@ -74,7 +75,7 @@ export function buildSite({template,species,images={},site,date,verification='',
     urls.push({loc:`${site}${s.path}`,priority:s.view==='species'||s.view==='aata-paata'||s.view==='geography'?'0.8':'0.6',changefreq:'monthly'})
   }
   for(const x of species){
-    const slug=slugs.get(x.gbifKey),p=`species/${slug}/`,img=images[x.gbifKey]
+    const slug=slugs.get(x.gbifKey??x.id),p=`species/${slug}/`,img=images[x.gbifKey]
     const en=x.name.en||x.scientificName,kn=x.name.kn
     const months=x.seasonality&&x.seasonality.pattern!=='unknown'?monthRange(x.seasonality.months,MONTHS):''
     const season=x.seasonality&&SEASON[x.seasonality.pattern]?`In Karnataka it is ${SEASON[x.seasonality.pattern]}${months?` (recorded ${months})`:''}.`:''
@@ -97,8 +98,8 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
   const dist=path.join(root,'dist'),site=(process.env.CANONICAL_SITE_URL||'https://karnata.sanchaya.net/').replace(/\/?$/,'/')
   const mirror=process.env.VITE_STATIC_DATASET==='true'
   const read=async file=>JSON.parse(await readFile(path.join(root,'src/data/species',file),'utf8'))
-  const [data,lists,reviewed,images]=await Promise.all([read('karnataka-species.json'),read('kn-name-sources.json'),read('kn-names-reviewed.json'),read('species-images.json')])
-  const species=applyReviewedNames(applyNameSources(data.species,lists.sources),reviewed)
+  const [data,lists,reviewed,images,checklist]=await Promise.all([read('karnataka-species.json'),read('kn-name-sources.json'),read('kn-names-reviewed.json'),read('species-images.json'),read('karnataka-bird-checklist.generated.json')])
+  const species=applyReviewedNames(applyBirdChecklist(applyNameSources(data.species,lists.sources),checklist),reviewed)
   const template=await readFile(path.join(dist,'index.html'),'utf8')
   const result=buildSite({template,species,images:images.images,site,date:new Date().toISOString().slice(0,10),verification:verificationTags(process.env),sitemap:!mirror})
   for(const page of result.pages){

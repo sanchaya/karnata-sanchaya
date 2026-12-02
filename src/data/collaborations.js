@@ -39,6 +39,12 @@ export const collaborations=[
     contactPath:'#globe',review:review('published'),
   },
   {
+    id:'collaboration-karnataka-bird-monitoring-network',name:name('Team Karnataka Bird Monitoring Network','ಕರ್ನಾಟಕ ಪಕ್ಷಿ ಮೇಲ್ವಿಚಾರಣಾ ಜಾಲದ ತಂಡ'),entityKind:'organization',stage:'complete',
+    collaborationType:'species-checklist-contribution',url:'https://ebird.org/region/IN-KA',
+    contribution:name('Contributed the Checklist of the Birds of Karnataka with Standardised Kannada Names (2025), compiled by Dr. Narasimhan S. V. and Shivaprakash A. from eBird (IN-KA) and the Praveen J., S. Subramanya and Vijay Mohan Raj checklist (2024). It gives 557 species their standardised Kannada names, taxonomic groups and IUCN categories on the species page. The contributors’ terms for redistribution are still to be confirmed.','ಕರ್ನಾಟಕದ ಪಕ್ಷಿಗಳ ಪ್ರಮಾಣೀಕೃತ ಕನ್ನಡ ಹೆಸರುಗಳ ಪಟ್ಟಿ (೨೦೨೫) ಕೊಡುಗೆ ನೀಡಿದ್ದಾರೆ; ಸಂಕಲನ: ಡಾ. ನರಸಿಂಹನ್ ಎಸ್. ವಿ. ಮತ್ತು ಶಿವಪ್ರಕಾಶ್ ಎ., ಇಬರ್ಡ್ (IN-KA) ಮತ್ತು ಪ್ರವೀಣ್ ಜೆ., ಎಸ್. ಸುಬ್ರಮಣ್ಯ, ವಿಜಯ್ ಮೋಹನ್ ರಾಜ್ ಅವರ ಪಟ್ಟಿ (೨೦೨೪) ಆಧರಿಸಿ. ಇದು ೫೫೭ ಪ್ರಭೇದಗಳಿಗೆ ಪ್ರಮಾಣೀಕೃತ ಕನ್ನಡ ಹೆಸರು, ವರ್ಗೀಕರಣ ಗುಂಪು ಮತ್ತು ಐಯುಸಿಎನ್ ವರ್ಗ ನೀಡುತ್ತದೆ. ಮರುಬಳಕೆಯ ನಿಯಮಗಳನ್ನು ಕೊಡುಗೆದಾರರಿಂದ ದೃಢಪಡಿಸಿಕೊಳ್ಳಬೇಕಿದೆ.'),
+    contactPath:'#species',review:review('published'),
+  },
+  {
     id:'collaboration-sanchaya-steward',name:name('Sanchaya','ಸಂಚಯ'),entityKind:'organization',stage:'steward',
     collaborationType:'platform-stewardship',url:'https://sanchaya.org/',
     contribution:name('Product stewardship, Kannada-first digital knowledge practice and community coordination.','ಉತ್ಪನ್ನದ ಮಾರ್ಗದರ್ಶನ, ಕನ್ನಡ-ಪ್ರಥಮ ಡಿಜಿಟಲ್ ಜ್ಞಾನ ಪದ್ಧತಿ ಮತ್ತು ಸಮುದಾಯ ಸಂಯೋಜನೆ.'),

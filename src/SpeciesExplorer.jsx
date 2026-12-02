@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { COUNTS, CULTURE, FLYWAYS, GROUPS, IMAGES as images, SOURCES, SPECIES as BASE } from './species-data'
+import { CHECKLIST, COUNTS, CULTURE, FLYWAYS, GROUPS, IMAGES as images, SOURCES, SPECIES as BASE } from './species-data'
+import { IUCN } from './species-iucn'
 import MigrationGlobe, { countryName } from './MigrationGlobe'
 import { aggregateRoutes } from './globe'
 import { applyReviewedNames, filterSpecies, migratoryByMonth, namingDrive } from './species-normalize'
@@ -23,7 +24,7 @@ const setParam=(key,value)=>{try{const url=new URL(window.location.href);if(valu
 
 export default function SpeciesExplorer({locale}){
   const kn=locale==='kn'
-  const [group,setGroup]=useState('bird'),[query,setQuery]=useState(''),[season,setSeason]=useState(''),[needs,setNeeds]=useState(false),[shown,setShown]=useState(PAGE)
+  const [group,setGroup]=useState('bird'),[query,setQuery]=useState(''),[season,setSeason]=useState(''),[needs,setNeeds]=useState(false),[threatened,setThreatened]=useState(false),[shown,setShown]=useState(PAGE)
   const [month,setMonth]=useState(0),[family,setFamily]=useState(''),[drive,setDrive]=useState(null),[origin,setOrigin]=useState(0)
   const [openId,setOpenId]=useState(()=>{try{return new URLSearchParams(window.location.search).get('species')||''}catch{return ''}})
   const [community,setCommunity]=useState(null)
@@ -31,7 +32,7 @@ export default function SpeciesExplorer({locale}){
   useEffect(()=>{if(import.meta.env.VITE_STATIC_DATASET==='true')return;fetch(`${import.meta.env.VITE_COMMUNITY_API_URL||''}/api/species/community`).then(r=>r.ok?r.json():null).then(setCommunity).catch(()=>{})},[])
   const species=useMemo(()=>community?.names?.length?applyReviewedNames(BASE,Object.fromEntries(community.names.map(n=>[n.gbifKey,{kn:n.kn,note:n.by}]))):BASE,[community])
   const opened=openId?species.find(s=>s.id===openId):null
-  const list=useMemo(()=>filterSpecies(species,{group:drive?'':group,query,seasonality:group==='bird'?season:'',needsKannada:needs,month:group==='bird'?month:0,family,ids:drive,origin:group==='bird'?origin:0,flyways:FLYWAYS}),[group,query,season,needs,month,family,drive,origin])
+  const list=useMemo(()=>filterSpecies(species,{group:drive?'':group,query,seasonality:group==='bird'?season:'',needsKannada:needs,month:group==='bird'?month:0,family,ids:drive,origin:group==='bird'?origin:0,flyways:FLYWAYS,threatened:group==='bird'&&!drive&&threatened}),[group,query,season,needs,month,family,drive,origin,threatened])
   const named=useMemo(()=>({done:species.filter(s=>s.group===group&&s.name.kn).length,all:species.filter(s=>s.group===group).length}),[group])
   // The country list ignores the origin filter itself, so another country can be picked without clearing it first.
   const routeBase=useMemo(()=>group==='bird'&&!drive?filterSpecies(species,{group:'bird',query,seasonality:season,needsKannada:needs,month,family}):[],[species,group,drive,query,season,needs,month,family])
@@ -66,6 +67,7 @@ export default function SpeciesExplorer({locale}){
       <input type="search" value={query} onChange={event=>reset(setQuery)(event.target.value)} placeholder={kn?'ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್ ಅಥವಾ ವೈಜ್ಞಾನಿಕ ಹೆಸರು ಹುಡುಕಿ':'Search Kannada, English or scientific name'} aria-label={kn?'ಹುಡುಕಿ':'Search'}/>
       {group==='bird'&&!drive&&<select value={season} onChange={event=>reset(setSeason)(event.target.value)} aria-label={kn?'ಋತು':'Season'}><option value="">{kn?'ಎಲ್ಲ ಹಕ್ಕಿಗಳು':'All birds'}</option><option value="migratory">{kn?'ವಲಸೆ ಹಕ್ಕಿಗಳು':'Migratory birds'}</option>{Object.entries(SEASON).map(([id,label])=><option key={id} value={id}>{label[kn?1:0]}</option>)}</select>}
       <label className="species-check"><input type="checkbox" checked={needs} onChange={event=>reset(setNeeds)(event.target.checked)}/> {kn?'ಕನ್ನಡ ಹೆಸರು ಬೇಕಾದವು':'Needs a Kannada name'}</label>
+      {group==='bird'&&!drive&&<label className="species-check"><input type="checkbox" checked={threatened} onChange={event=>reset(setThreatened)(event.target.checked)}/> {kn?'ಅಳಿವಿನಂಚಿನ ಹಕ್ಕಿಗಳು (CR, EN, VU)':'Threatened birds (CR, EN, VU)'}</label>}
       {family&&<button type="button" className="species-chip" onClick={()=>reset(setFamily)('')}>{family} ×</button>}
       {origin>0&&group==='bird'&&<button type="button" className="species-chip" onClick={()=>reset(setOrigin)(0)}>{kn?'ಎಲ್ಲಿಂದ':'From'}: {countryName(origin)} ×</button>}
       {month>0&&group==='bird'&&<button type="button" className="species-chip" onClick={()=>reset(setMonth)(0)}>{kn?'ತಿಂಗಳು':'Month'}: {(kn?MONTHS_KN:MONTHS)[month-1]} ×</button>}
@@ -74,14 +76,15 @@ export default function SpeciesExplorer({locale}){
     <ul className="species-grid">{list.slice(0,shown).map(item=>{const img=images[item.gbifKey],note=CULTURE[item.scientificName];return <li key={item.id} className="species-card">
       {img&&<figure className="species-photo"><button type="button" onClick={()=>open(item.id)} aria-label={`${kn?'ವಿವರ':'Details'}: ${item.name.en||item.scientificName}`}><img src={img.thumb} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer"/></button><figcaption>{kn?'ಚಿತ್ರ':'Photo'}: {img.author} · {img.licenseUrl?<a href={img.licenseUrl} target="_blank" rel="noreferrer">{img.license}</a>:img.license} · <a href={img.page} target="_blank" rel="noreferrer">Wikimedia Commons</a></figcaption></figure>}
       <h3 lang="kn">{item.name.kn||<span className="species-missing">{kn?'ಕನ್ನಡ ಹೆಸರು ಬೇಕು':'Kannada name needed'}</span>}{item.knScope==='group'&&!item.knReviewed&&<small className="species-group-name">{kn?' · ಗುಂಪಿನ ಹೆಸರು':' · group name'}</small>}</h3>
-      <p className="species-en">{item.name.en||'—'}</p><p className="species-sci"><i>{item.scientificName}</i>{item.family&&<> · <button type="button" className="species-family" onClick={()=>reset(setFamily)(item.family)} title={kn?'ಈ ಕುಟುಂಬದ ಜೀವಿಗಳನ್ನು ತೋರಿಸಿ':'Show this family'}>{item.family}</button></>}</p>
+      <p className="species-en">{item.name.en||'—'}{item.checklist?.iucn?.code&&<span className={`species-iucn iucn-${item.checklist.iucn.code}`} title={IUCN[item.checklist.iucn.code]?.[kn?'kn':'en']}>{item.checklist.iucn.code}</span>}</p><p className="species-sci"><i>{item.scientificName}</i>{item.family&&<> · <button type="button" className="species-family" onClick={()=>reset(setFamily)(item.family)} title={kn?'ಈ ಕುಟುಂಬದ ಜೀವಿಗಳನ್ನು ತೋರಿಸಿ':'Show this family'}>{item.family}</button></>}</p>
       {note&&<p className="species-culture">★ {note[kn?'kn':'en']}</p>}
       {item.seasonality&&item.seasonality.pattern!=='unknown'&&<div className={`species-season ${item.seasonality.pattern}`} title={kn?'eBird ತಿಂಗಳ ದಾಖಲೆಗಳಿಂದ ಊಹಿಸಿದ್ದು; ಅಧಿಕೃತವಲ್ಲ':'Inferred from eBird month counts; not authoritative'}><b>{SEASON[item.seasonality.pattern][kn?1:0]}</b><span aria-hidden="true">{MONTHS.map((m,i)=><i key={m} className={item.seasonality.months.includes(i+1)?'on':''}>{(kn?MONTHS_KN:MONTHS)[i]}</i>)}</span></div>}
       {item.knCandidates?.length>1&&!item.knReviewed&&<p className="species-other">{kn?'ಇತರ ಸಲಹೆಗಳು':'Also suggested'}: {item.knCandidates.filter(c=>c.value!==item.name.kn).map(c=>c.value).join(', ')}</p>}
-      <p className="species-status">{item.knReviewed?(kn?'ಕನ್ನಡ ಹೆಸರು ಪರಿಶೀಲಿತ':'Kannada name reviewed'):item.name.kn?(kn?`ಕನ್ನಡ ಹೆಸರು ಪರಿಶೀಲನೆ ಬಾಕಿ · ${item.knCandidates[0]?.sources.join(' + ')}`:`Kannada name awaiting review · ${item.knCandidates[0]?.sources.join(' + ')}`):''}</p>
+      <p className="species-status">{item.knReviewed?(kn?'ಕನ್ನಡ ಹೆಸರು ಪರಿಶೀಲಿತ':'Kannada name reviewed'):item.knChecklist?(kn?'ಕನ್ನಡ ಹೆಸರು: ೨೦೨೫ರ ಪ್ರಮಾಣೀಕೃತ ಕರ್ನಾಟಕ ಪಕ್ಷಿ ಪಟ್ಟಿ':'Kannada name: 2025 standardised Karnataka checklist'):item.name.kn?(kn?`ಕನ್ನಡ ಹೆಸರು ಪರಿಶೀಲನೆ ಬಾಕಿ · ${item.knCandidates[0]?.sources.join(' + ')}`:`Kannada name awaiting review · ${item.knCandidates[0]?.sources.join(' + ')}`):''}</p>
       <p className="species-links"><button type="button" onClick={()=>open(item.id)}>{kn?'ವಿವರ ಮತ್ತು ನಕ್ಷೆ':'Details and map'} →</button><a href={`?${new URLSearchParams({contributeTarget:item.id,contributeType:'species',contributeName:`${item.scientificName} · ${item.name.en||''}`,contributeAction:'correction'})}#contribute`}>{item.name.kn?(kn?'ಹೆಸರು ತಿದ್ದಿ':'Correct the name'):(kn?'ಕನ್ನಡ ಹೆಸರು ಸೂಚಿಸಿ':'Suggest a Kannada name')}</a></p>
     </li>})}</ul>
     {list.length>shown&&<button type="button" className="species-more" onClick={()=>setShown(n=>n+PAGE)}>{kn?'ಇನ್ನಷ್ಟು ತೋರಿಸಿ':'Show more'}</button>}
+    {CHECKLIST&&<p className="species-note species-credit">{kn?`ಪಕ್ಷಿಗಳ ಕನ್ನಡ ಹೆಸರು, ಗುಂಪು ಮತ್ತು ಸಂರಕ್ಷಣಾ ಸ್ಥಿತಿ: “ಕರ್ನಾಟಕದ ಪಕ್ಷಿಗಳ ಪ್ರಮಾಣೀಕೃತ ಕನ್ನಡ ಹೆಸರುಗಳ ಪಟ್ಟಿ ೨೦೨೫”, ಕರ್ನಾಟಕ ಪಕ್ಷಿ ಮೇಲ್ವಿಚಾರಣಾ ಜಾಲದ ತಂಡದ ಕೊಡುಗೆ; ಸಂಕಲನ: ಡಾ. ನರಸಿಂಹನ್ ಎಸ್. ವಿ. ಮತ್ತು ಶಿವಪ್ರಕಾಶ್ ಎ. ಆಧಾರ: ಇಬರ್ಡ್ (IN-KA) ಮತ್ತು ಪ್ರವೀಣ್ ಜೆ., ಎಸ್. ಸುಬ್ರಮಣ್ಯ, ವಿಜಯ್ ಮೋಹನ್ ರಾಜ್ ಅವರ ಕರ್ನಾಟಕ ಪಕ್ಷಿ ಪಟ್ಟಿ (೨೦೨೪).`:`Birds’ Kannada names, groups and conservation status: ${CHECKLIST.title}, contributed by ${CHECKLIST.contributedBy}; compiled by ${CHECKLIST.compiledBy.join(' and ')}. Based on eBird (IN-KA) and the checklist of birds of Karnataka by Praveen J., S. Subramanya and Vijay Mohan Raj (2024).`}</p>}
     <p className="species-note">{kn?'ಪ್ರಭೇದಗಳ ಪಟ್ಟಿ ಕರ್ನಾಟಕದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ದಾಖಲಾದವು (ಸಂಪೂರ್ಣ ಪಟ್ಟಿಯಲ್ಲ). ವಲಸೆ ವಿವರ ಇಬರ್ಡ್ ತಿಂಗಳ ದಾಖಲೆಗಳಿಂದ ಊಹಿಸಲಾಗಿದೆ; ಪಕ್ಷಿ ತಜ್ಞರ ಪರಿಶೀಲನೆ ಬೇಕು. ಚಿತ್ರಗಳು ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್‌ನ ಮುಕ್ತ ಪರವಾನಗಿಯವು (CC0, ಸಾರ್ವಜನಿಕ ವಲಯ, CC BY, CC BY-SA); ಪ್ರತಿ ಚಿತ್ರದ ಕೆಳಗೆ ಛಾಯಾಗ್ರಾಹಕ ಮತ್ತು ಪರವಾನಗಿ ನೀಡಲಾಗಿದೆ.':'The list holds the most-recorded species in Karnataka, not a complete checklist. Migration patterns are inferred from eBird month counts and need an ornithologist’s review. Photos are from Wikimedia Commons under open licences (CC0, public domain, CC BY, CC BY-SA); each shows its author and licence.'} {SOURCES.map(s=><a key={s.id} href={s.url} target="_blank" rel="noreferrer">{s.id==='gbif'?'GBIF':'Wikidata'} ↗</a>)}</p>
     {opened&&<SpeciesDetail item={opened} locale={locale} onClose={close}/>}
   </main>

@@ -35,3 +35,8 @@
 .species-candidates{margin:6px 18px;padding-left:18px;font-size:.85rem}.species-candidates small{color:#51615a}
 .species-map{height:300px;border-radius:12px;overflow:hidden;background:#e8eee9}.species-map .leaflet-container{height:100%}.species-map-note{margin-top:4px;font-size:.78rem;color:#51615a}
 @media(max-width:620px){.species-bars button{width:26px}.species-backdrop{padding:0}.species-detail{max-height:100vh;border-radius:0}}
+
+.species-iucn{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:99px;font:700 11px/1.5 Inter,system-ui,sans-serif;letter-spacing:.04em;color:#fff;vertical-align:1px;background:#2f7d57}
+.iucn-CR{background:#a83e32}.iucn-EN{background:#c4561f}.iucn-VU{background:#b27a14}.iucn-NT{background:#7d7a1f}.iucn-LC{background:#2f7d57}
+.species-checklist{margin:10px 0;padding:10px 12px;border:1px solid #e0dcd3;border-radius:8px;background:#faf8f3}.species-checklist h4{margin:0 0 6px}.species-checklist dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:0}.species-checklist dt{font-weight:600;color:#5f564a}.species-checklist dd{margin:0}.species-checklist ul{margin:0;padding-left:16px}
+.species-credit{font-size:.85rem}

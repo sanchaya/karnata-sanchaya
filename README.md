@@ -130,7 +130,7 @@ The static edition is wrapped with Capacitor for Google Play and the Apple App S
 - [Games played in Karnataka (working list)](docs/games-of-karnataka.md)
 - [Food culture of Karnataka (working list and page)](docs/food-culture.md)
 - Search engine indexing, prerendered pages and sitemap: [SEO](docs/seo.md)
-- Birds, animals, plants and crowdsourced Kannada names: [species](docs/species.md)
+- Birds, animals, plants and crowdsourced Kannada names, including the 2025 Karnataka bird checklist with standardised Kannada names (557 species, IUCN categories) contributed by Team Karnataka Bird Monitoring Network: [species](docs/species.md)
 - Contributor and reviewer use: [user guide](docs/user-guide.md)
 - Evidence and governance: [community governance](docs/community-governance.md)
 - P2/P3 review packets: [corpus maturity](docs/p2-p3-corpus-maturity.md)

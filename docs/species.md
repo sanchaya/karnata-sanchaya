@@ -35,6 +35,48 @@ anything else with 9 or fewer months is *passage or local movement*; under 20 re
 observer effort, so this is a hint, not an authority, and **needs an ornithologist's review**. The page filters by
 these patterns, including "Migratory birds".
 
+## Karnataka bird checklist 2025 (standardised Kannada names)
+
+`src/data/imports/karnataka-bird-checklist-2025.csv` is the *Checklist of the Birds of Karnataka with Standardised Kannada Names, 2025*,
+contributed by **Team Karnataka Bird Monitoring Network** and compiled by Dr. Narasimhan S. V. and Shivaprakash A. from eBird (IN-KA,
+accessed 5 January 2025) and Praveen J., S. Subramanya and Vijay Mohan Raj (indianbirds.in, 2024). It lists 557 species (plus 8 extra
+subspecies rows) with the Kannada name, order, family, taxonomic group in both languages and IUCN category. The workbook was turned into
+the CSV with `scripts/convert-bird-checklist-xlsx.py` (needs `openpyxl`). The credit and the open licence question are in
+`LICENSING.md` 3.9 and on the species page.
+
+**Import:** `node scripts/import-bird-checklist.mjs` writes `src/data/species/karnataka-bird-checklist.generated.json`. Each checklist
+species is matched to a bird we already hold, in this order, and each of our birds can be claimed only once:
+
+1. the same scientific name (480 birds);
+2. GBIF's accepted species for the name, which finds renamed species (for example *Ardea intermedia* is our *Egretta intermedia*;
+   42 birds). GBIF's backbone lumps some species that checklists split, so a name whose species epithet
+   differs is merged **only if the English names agree too**;
+3. the same English name.
+
+Result: **522 matched, 35 new species**. The Kannada name of each matched bird becomes its name (earlier GBIF, Wikidata and
+list suggestions stay as alternatives), and the checklist's group, conservation category and subspecies are shown in the details.
+`applyBirdChecklist` in `src/species-normalize.js` applies the data when the page loads, after the name lists and before reader-reviewed
+names, so a name a reviewer accepts still wins. Re-running `import-species.mjs` does not lose any of it.
+
+**Species added from the checklist (35):** they have a name, family, group and category but no photo, observation count or
+migration data yet, and their record says so. 27 have a GBIF key (found by name) so GBIF links and maps work; **8 have no GBIF key**
+(the name did not match confidently): Shikra, Grey-headed Swamphen, Tibetan Sand-Plover, Malabar Imperial-Pigeon, Fork-tailed Drongo-Cuckoo, Mongolian Short-toed Lark, Grey-headed Bulbul, Banasura Laughingthrush.
+
+**To confirm with an expert, not merged (5):** the checklist treats these as separate species, but GBIF lumps each with a bird we
+hold, so both cards exist and the page says so: Grey-headed Swamphen (Porphyrio poliocephalus, near Porphyrio porphyrio); Malabar Imperial-Pigeon (Ducula cuprea, near Ducula badia); Fork-tailed Drongo-Cuckoo (Surniculus dicruroides, near Surniculus lugubris); Mongolian Short-toed Lark (Calandrella dukhunensis, near Calandrella brachydactyla); Banasura Laughingthrush (Montecincla jerdoni, near Trochalopteron cachinnans).
+
+**Our birds not on the checklist (30):** mostly escaped cage birds (budgerigar, cockatiel, zebra finch, lovebirds) and the split cases above.
+They stay on the page with a note.
+
+**Still missing, to fetch from other open data (next step):** for the 35 new species, observation counts and month profiles
+(GBIF/eBird on GBIF), photos (Wikimedia Commons) and migration origins; the GBIF key for the 8 without one; and Kannada names for the 18
+birds in our list that have none. Every one of them is **not on the checklist** (escaped cage birds such as the budgerigar and cockatiel, a few vagrants, and the Nilgiri Laughingthrush split case), so they need another source or an expert's call. Every species that **is** on the checklist now has a standardised Kannada name.
+
+**On the page:** each bird card shows the IUCN category as a colour badge (CR, EN, VU, NT, LC), says its Kannada name comes from the 2025
+checklist, and a **Threatened birds (CR, EN, VU)** filter lists them. The details panel shows the group, the category in words, the
+checklist's own scientific name when it differs from ours, and subspecies (Peregrine and Shaheen Falcon, the yellow wagtails and so on).
+The Kannada category wording (`src/species-iucn.js`) is a draft for a native reader.
+
 ## Crowdsourcing Kannada names
 
 Each card links to the guided contribution form (`#contribute`) with the species pre-selected (record type

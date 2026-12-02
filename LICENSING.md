@@ -127,6 +127,14 @@ compilation under §2; the periodical's articles are not reproduced.
 - **Kannada names:** from GBIF vernacular names and Wikidata, plus two published lists used as **names only** with source
   links: *Vismaya Jagattu* (blog, 2013), *Early Bird* (Kutuhali column, 2025) and *Hakkipukka* (hakkipukka.com, about 250 Kannada–English bird name pairs). The pages' prose and photos are not reproduced. **Open item:** Hakkipukka states no licence and its photos are credited to individual photographers (not used); the owners were asked for permission in November 2026 and the names are **on hold, not public** (`hold: true`) until they agree to publication and a link to their portal. Record their answer here, and remove `hakkipukka` from `kn-name-sources.json` if they decline. Every
   Kannada name is **awaiting review** and may be wrong.
+- **Checklist of the Birds of Karnataka with Standardised Kannada Names, 2025** (`src/data/imports/karnataka-bird-checklist-2025.csv`):
+  contributed to this project by **Team Karnataka Bird Monitoring Network**, compiled by **Dr. Narasimhan S. V. and Shivaprakash A.**,
+  based on eBird region IN-KA (accessed 5 January 2025) and *Checklist of birds of Karnataka* by Praveen J., S. Subramanya and Vijay
+  Mohan Raj (indianbirds.in, 18 June 2024). Used as **data**: the 557 species' standardised Kannada names, taxonomic groups, families
+  and IUCN categories, shown with the credit above on the species page and in each species' details. **Open item:** the contributors
+  have not yet stated the terms on which the project may redistribute the list (a Creative Commons licence such as CC BY 4.0 would
+  settle it); until they do, the data is held as **contributed, terms to be confirmed**, credited by name, and not offered for
+  commercial reuse. The IUCN categories are the contributors' copy of the Red List status, not a fresh Red List reading.
 - **Migration origins** are where birds are *seen* in the other season, not tracked routes.
 - **IUCN, Xeno-canto, eBird, GBIF, Wikidata pages:** **links only**. Their data and recordings keep their own terms.
 
