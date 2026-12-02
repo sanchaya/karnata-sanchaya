@@ -41,3 +41,6 @@
 .account-steps li{display:grid;gap:2px}.account-steps small{color:#555}
 .account-recent li{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 @media(max-width:600px){.workspace-bar{overflow-x:auto;flex-wrap:nowrap}.workspace-bar a{white-space:nowrap}}
+.admin-embedded{min-height:0;background:transparent;font-family:inherit}
+.admin-embedded-title{margin:0 0 12px}.admin-embedded-title h2{margin:0 0 4px}.admin-embedded-title .admin-subtitle{color:#555}
+.admin-embedded>.workspace-bar{margin:0 0 14px}
