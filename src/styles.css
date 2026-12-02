@@ -293,3 +293,6 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
 /* The key and layers box starts minimised; opened, it scrolls inside the room above the stories bar and the timeline instead of covering the map. */
 .map-legend.mobile-open{max-height:calc(100% - 412px);overflow-y:auto;overscroll-behavior:contain}
 @media(max-height:760px){.map-legend.mobile-open{max-height:calc(100% - 350px)}}
+/* Opened, the key box has a fixed width, so the "About this layer" note wraps inside it instead of stretching the box across the map. */
+@media(min-width:721px){.map-legend.mobile-open{width:300px;max-width:calc(100% - 32px)}}
+.map-legend .dynasty-legend-note small{white-space:normal;overflow-wrap:anywhere}
