@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import './time-ruler.css'
 // A ruler of years: the red needle stays in the middle and the scale slides beneath it, so the year being read is always in the same place.
 // The idea and layout follow the timeline of Palimpsest (github.com/bebhuvan/Palimpsest, MIT licence, Copyright (c) 2026 Bhuvanesh); this is a fresh React version.
-const H=58,RULE=32,NUM=50
+const H=66,RULE=40,NUM=58
 const STEPS=[10,25,50,100,250,500]
 const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v))
 export default function TimeRuler({year,min,max,onChange,format,marks=[],eras=[],ariaLabel,onMark,locale='en'}){
@@ -61,13 +61,13 @@ export default function TimeRuler({year,min,max,onChange,format,marks=[],eras=[]
       onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{drag.current=null;setDragging(false)}} onKeyDown={key}>
       {bands.map(b=><g key={b.id}>
         {b.from>lo&&<line className="tr-edge" x1={b.x0} x2={b.x0} y1={4} y2={RULE}/>}
-        {b.x1-b.x0>b.label.length*7.6+30&&<text className="tr-era" x={(b.x0+b.x1)/2} y={12} textAnchor="middle">{b.label}</text>}
+        {b.x1-b.x0>b.label.length*7.6+30&&<text className="tr-era" x={(b.x0+b.x1)/2} y={11} textAnchor="middle">{b.label}</text>}
       </g>)}
       <line className="tr-rule" x1={X(lo)} x2={X(hi)} y1={RULE} y2={RULE}/>
       {scale.ticks.map(t=><line key={t.y} className={t.major?'tr-major':'tr-tick'} x1={X(t.y)} x2={X(t.y)} y1={RULE} y2={RULE+t.len}/>)}
       {scale.nums.map(y=><text key={y} className="tr-num" x={X(y)} y={NUM} textAnchor="middle">{format(y)}</text>)}
-      {inView.map((m,i)=><line key={`${m.year}-${i}`} className="tr-mark" x1={X(m.year)} x2={X(m.year)} y1={RULE-12} y2={RULE} onClick={e=>{if(onMark){e.stopPropagation();onMark(m)}}}><title>{m.title}</title></line>)}
-      {named.map(m=><text key={m.id||m.title} className="tr-name" x={m.x+(m.left?-4:4)} y={26} textAnchor={m.left?'end':'start'}>{m.title}</text>)}
+      {inView.map((m,i)=><line key={`${m.year}-${i}`} className="tr-mark" x1={X(m.year)} x2={X(m.year)} y1={RULE-8} y2={RULE} onClick={e=>{if(onMark){e.stopPropagation();onMark(m)}}}><title>{m.title}</title></line>)}
+      {named.map(m=><text key={m.id||m.title} className="tr-name" x={m.x+(m.left?-4:4)} y={27} textAnchor={m.left?'end':'start'}>{m.title}</text>)}
       <line className="tr-needle" x1={cx} x2={cx} y1={2} y2={RULE+14}/><path className="tr-needle-head" d={`M${cx-5} 0h10l-5 7z`}/>
     </svg>
   </div>

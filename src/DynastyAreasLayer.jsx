@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Circle, CircleMarker, GeoJSON, Marker, Pane, Popup, Tooltip } from 'react-leaflet'
+import { Circle, CircleMarker, GeoJSON, Marker, Pane, Popup, Tooltip, useMap, useMapEvents } from 'react-leaflet'
+import { labelSize, pickLabels } from './label-declutter'
 import { divIcon } from 'leaflet'
 import { dynastyAreasFor, dynastyAreasForYear } from './data/dynasty-areas'
 import { KIND_LABEL, WASH_ALPHA, WASH_KM, centroid, evidenceFor } from './data/dynasty-evidence'
@@ -41,13 +42,28 @@ export default function DynastyAreasLayer({ year, locale, districtGeojson, phase
       : <CircleMarker key={`dot-${phase.id}-${index}`} center={[point.lat, point.lng]} radius={point.kind === 'capital' ? 5 : 3} pathOptions={{ color: '#fff', weight: 1, fillColor: phase.color, fillOpacity: 1 }}>
         <Tooltip>{phase.name[locale]} · {KIND_LABEL[locale]?.[point.kind] || point.kind}{point.label ? ` · ${point.label[locale] || point.label.en || ''}` : ''}{point.from ? ` · ${point.from}` : ''}</Tooltip>
       </CircleMarker>))}
-    {labels && <Pane name="dynasty-labels" style={{ zIndex: 640 }}>{shown.map(({ phase, points }) => {
+    {labels && <DynastyLabels shown={shown} locale={locale} fontFor={fontFor} />}
+  </>
+}
+
+// Labels are placed from the most evidence to the least and any that would cover another are left out until the map is zoomed in; the dots and the legend still name every dynasty.
+function DynastyLabels({ shown, locale, fontFor }) {
+  const map = useMap()
+  const [zoom, setZoom] = useState(() => map.getZoom())
+  useMapEvents({ zoomend: () => setZoom(map.getZoom()) })
+  const visible = useMemo(() => {
+    const items = shown.map(({ phase, points }) => {
       const core = points.filter(point => point.tier !== 'influence' && point.tier !== 'lead')
       const center = centroid(core.length ? core : points)
-      return center && <Marker key={`label-${phase.id}`} pane="dynasty-labels" position={center} interactive={false} keyboard={false}
-        icon={divIcon({ className: 'dynasty-area-label', html: `<span style="border-color:${phase.color}${fontFor?.(phase) ? `;font-family:${fontFor(phase).replaceAll('"', "'")}` : ''}">${locale === 'en' ? `${phase.name.kn}<small>${phase.name.en}</small>` : phase.name[locale]}</span>` })} />
-    })}</Pane>}
-  </>
+      if (!center) return null
+      const at = map.project(center, zoom)
+      return { key: phase.id, phase, center, x: at.x, y: at.y, rank: core.length * 1000 + points.length, ...labelSize(locale === 'en' ? [phase.name.kn, phase.name.en] : [phase.name[locale]]) }
+    }).filter(Boolean)
+    const keep = pickLabels(items)
+    return items.filter(item => keep.has(item.key))
+  }, [shown, zoom, locale, map])
+  return <Pane name="dynasty-labels" style={{ zIndex: 640 }}>{visible.map(({ phase, center }) => <Marker key={`label-${phase.id}`} pane="dynasty-labels" position={center} interactive={false} keyboard={false}
+    icon={divIcon({ className: 'dynasty-area-label', html: `<span style="border-color:${phase.color}${fontFor?.(phase) ? `;font-family:${fontFor(phase).replaceAll('"', "'")}` : ''}">${locale === 'en' ? `${phase.name.kn}<small>${phase.name.en}</small>` : phase.name[locale]}</span>` })} />)}</Pane>
 }
 
 export function DynastyAreasLegend({ year, locale }) {

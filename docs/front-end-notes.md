@@ -258,3 +258,9 @@ roughly 18 seconds of frozen browser on a fast machine) and the coverage statist
 On desktop (wider than 1050 px) the atlas page has two small tabs on the edges of the map. The left one hides or shows the search and filters panel, the right one the
 details panel; hiding both gives the map the full width. The choice is remembered in this browser only (`kha-hidden-panels` in local storage). On smaller
 screens the tabs are not shown and the layout is unchanged.
+
+## Dynasty labels on the map
+
+The dynasty name labels are placed from the one with the most recorded evidence to the least, and a label that would cover one already placed is left out
+until the map is zoomed in (`src/label-declutter.js`). The dots and the legend still name every dynasty. The year ruler names at most two events; their
+tick marks are short and sit below the names so the text is not struck through.
