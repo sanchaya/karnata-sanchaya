@@ -305,3 +305,14 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
 .atlas-map-only-main .map-bottom-stack{left:16px;right:16px;bottom:14px}
 @media(max-width:720px){.atlas-map-only-main .map-bottom-stack{left:10px;right:10px;bottom:10px}}
 @media(min-width:721px) and (max-width:1050px){.map-bottom-stack{left:14px;right:14px}}
+/* Exam coach */
+.exam-page{max-width:760px;margin:0 auto;padding:24px clamp(16px,3vw,32px) 56px;background:#fff;color:var(--sanchaya-ink,#1a1a2e)}
+.exam-hero h2{margin:4px 0 8px}.exam-note{padding:14px 16px;border:1px solid var(--sanchaya-border,#ddd);border-radius:10px;background:#f7f7fa}
+.exam-card{display:grid;gap:12px;padding:18px;border:1px solid var(--sanchaya-border,#ddd);border-radius:14px}
+.exam-card h3{margin:0}.exam-progress,.exam-filter{font-size:13px;color:#555}.exam-card small{display:block;color:#555}
+.exam-options{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:o}
+.exam-options li button{width:100%;text-align:left;padding:10px 14px;border:1px solid var(--sanchaya-border,#ccc);border-radius:10px;background:#fff;font:inherit;cursor:pointer}
+.exam-options li button:hover:not(:disabled){background:#eef2ff;border-color:#4361ee}
+.exam-options li button.right{background:#e6f6ea;border-color:#2e8b4f}.exam-options li button.wrong{background:#fdecec;border-color:#c0392b}
+.exam-result{display:grid;gap:8px}.exam-result button,.exam-done button{justify-self:start;padding:8px 16px;border:0;border-radius:8px;background:#4361ee;color:#fff;font:inherit;cursor:pointer}
+.exam-safe{color:#2e6b3f!important}.exam-unsafe{color:#8a5a00!important}
