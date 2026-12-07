@@ -62,6 +62,8 @@ Everything below is reached only through the administrator portal (Admin, then t
 
 You decide at every step: nothing here accepts anything, and the staged data still goes through the Builder and a pull request.
 
+> Planned: moving data collection from the server to GitHub workflows that open pull requests instead of calling the app. See [data-collection-practice.md](data-collection-practice.md).
+
 ## Running it
 
 **Built in (default).** Nothing runs on GitHub's schedule any more: the old `agents.yml` runner was removed because Cloudflare blocked it. In production the app server runs the agents itself: one minute after it starts, and then every 15 minutes, it queues the agents that are due
