@@ -1,0 +1,2168 @@
+{
+ "agent": "scout-archive",
+ "date": "2026-12-08",
+ "summary": "80 new Internet Archive items in the last 8 days. Kept 80; 0 rejected by the checks; 0 already seen.",
+ "items": [
+  {
+   "kind": "candidate",
+   "key": "mpl.411.754.epi.4.2925",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Epigraphia Indica Pabhosa Inscriptions"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.754.epi.4.2925",
+     "title": "Internet Archive mpl.411.754.epi.4.2925"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75484.sre.1931",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A Corpus Of Insciptions In The Telingana Districts Of H . E . H . The Nizam's Dominions"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75484.sre.1931",
+     "title": "Internet Archive mpl.411.75484.sre.1931"
+    },
+    "creator": "P . Sreenivasachar",
+    "year": 1942,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.754.tur.5926",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Gavimath And Palkigundu Inscriptions Of Asoka"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.754.tur.5926",
+     "title": "Internet Archive mpl.411.754.tur.5926"
+    },
+    "creator": "R . L . Turner",
+    "year": 1952,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.36",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar April 11-17 2004 Vol II No 36"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.36",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.36"
+    },
+    "creator": "N. Ramnath",
+    "year": 2004,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n37",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar April 25-May 1 2004 Vol II No 37"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n37",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n37"
+    },
+    "creator": "N. Ramnath",
+    "year": 2004,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n6",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 18-24th May 2003 Vol II No 6"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n6",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n6"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n22",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar Sep 14-20 2003 Vol II No 22"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n22",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n22"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n34",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar March 28-April 3, 2004 Vol II No 34"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n34",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n34"
+    },
+    "creator": "N. Ramnath",
+    "year": 2004,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n2",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 20-26th April 2003 Vol II No 2"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n2",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n2"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n19",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar Aug 24-30 2003 Vol II No 19"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n19",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n19"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n27",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar Oct 19-25 , 2003 Vol II No 27"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n27",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n27"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n40",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar May 16-22 2004 Vol II No 40"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n40",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n40"
+    },
+    "creator": "N. Ramnath",
+    "year": 2004,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n29",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar Jan 4-10 2004 Vol II No 29"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n29",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n29"
+    },
+    "creator": "N. Ramnath",
+    "year": 2004,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n7",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 25-30th May 2003 Vol II No 7"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n7",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n7"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n28",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar Nov 30 Dec 6 2003 Vol II No 28"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n28",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n28"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n38",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar April 25- May 1, 2004 Vol II No 38"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n38",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n38"
+    },
+    "creator": "N. Ramnath",
+    "year": 2004,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n15",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar July 27-Aug 2, 2003 Vol II No 15"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n15",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n15"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n12",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar July 16-12th 2003 Vol II No 12"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n12",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n12"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n4",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 4-10th May 2003 Vol II No 4"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n4",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n4"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n9.15-21",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 15th-21st June 2003 Vol II No 9"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n9.15-21",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n9.15-21"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n17",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar Aug 10-16, 2003 Vol II No 17"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n17",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n17"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n13",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari Oct 7-13, 2001 Vol II No 13"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n13",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n13"
+    },
+    "creator": null,
+    "year": 2001,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n1",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 13-19th April 2003 Vol II No 1"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n1",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n1"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n20",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar Aug 31-Sep 6 2003 Vol II No 20"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n20",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n20"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n5",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 11-17th May 2003 Vol II No 5"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n5",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n5"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n8",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 1st-7th June 2003 Vol II No 8"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n8",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n8"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n15",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari Oct 21-27, 2001 Vol II No 15"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n15",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n15"
+    },
+    "creator": null,
+    "year": 2001,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tov.timesofvijaynaga0000nram_v.ii.n9",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Vijaynagar 8-14th June 2003 Vol II No 9"
+    },
+    "source": {
+     "url": "https://archive.org/details/tov.timesofvijaynaga0000nram_v.ii.n9",
+     "title": "Internet Archive tov.timesofvijaynaga0000nram_v.ii.n9"
+    },
+    "creator": "N. Ramnath",
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n6",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari Aug 19-25, 2001 Vol II No 6"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n6",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n6"
+    },
+    "creator": null,
+    "year": 2001,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n16",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari Oct 28-Nov 3, 2001 Vol II No 16"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n16",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n16"
+    },
+    "creator": null,
+    "year": 2001,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n21",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari Dec 2-8, 2001 Vol II No 21"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n21",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n21"
+    },
+    "creator": null,
+    "year": 2001,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n41",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari April 21-27, 2002 Vol II No 41"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n41",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n41"
+    },
+    "creator": null,
+    "year": 2002,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n5",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari Aug 12-18, 2001 Vol II No 5"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n5",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n5"
+    },
+    "creator": null,
+    "year": 2001,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.320.8095487.kar.8756",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Karnataka Zilla Parishads, Taluk Panchayat Samithis, Mandal Panchayats & Panchayats Act, 1983"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.320.8095487.kar.8756",
+     "title": "Internet Archive mpl.320.8095487.kar.8756"
+    },
+    "creator": null,
+    "year": 1987,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.355.00954.sar.5539",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Military History of India"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.355.00954.sar.5539",
+     "title": "Internet Archive mpl.355.00954.sar.5539"
+    },
+    "creator": "Sir Jadunath Sarkar",
+    "year": 1969,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.4117.75487.pan.1.1866",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "karnatak Inscriptions Vol I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.4117.75487.pan.1.1866",
+     "title": "Internet Archive mpl.4117.75487.pan.1.1866"
+    },
+    "creator": "R. S. Panchamukhi",
+    "year": 1941,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75484.sub.5937",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Tundi Copper Plate Grant Of Vishnyukundin King Vikramendravarma"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75484.sub.5937",
+     "title": "Internet Archive mpl.411.75484.sub.5937"
+    },
+    "creator": "Dr . R . Subrahmanyam",
+    "year": 1962,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75484.epi.3.6337",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Epigraphia Andhrica Vol III"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75484.epi.3.6337",
+     "title": "Internet Archive mpl.411.75484.epi.3.6337"
+    },
+    "creator": "Sri P . V . Parabrahma Sastry",
+    "year": 1974,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.bhaktapancharatn0000hanu",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Bhakta Pancharatna"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.bhaktapancharatn0000hanu",
+     "title": "Internet Archive ang.bhaktapancharatn0000hanu"
+    },
+    "creator": "Hanuman Prasad Poddar",
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.745.sir.7004",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Maski inscription Of Asoka"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.745.sir.7004",
+     "title": "Internet Archive mpl.411.745.sir.7004"
+    },
+    "creator": "Dr . D . C . Sircar",
+    "year": 1958,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.7.54.epi.18.946",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Epigraphia Indica Vol. XVIII Part I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.7.54.epi.18.946",
+     "title": "Internet Archive mpl.411.7.54.epi.18.946"
+    },
+    "creator": "H. Krishna Sastri",
+    "year": 1925,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.ishavasyaupanish0000srib",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Ishavasyaupanishad"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.ishavasyaupanish0000srib",
+     "title": "Internet Archive ang.ishavasyaupanish0000srib"
+    },
+    "creator": "Sri Balaguru Srinivasacharya",
+    "year": 1983,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.nirakaranakuritu0000hsve",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Nirakarana Kuritu"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.nirakaranakuritu0000hsve",
+     "title": "Internet Archive ang.nirakaranakuritu0000hsve"
+    },
+    "creator": "H. S. Venkatesha Murthy",
+    "year": 1984,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0943",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Asystasia violacea — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0943",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0943"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0877",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0877)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0877",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0877"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1022",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1022)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1022",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1022"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1021",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Tectona grandis — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1021",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1021"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1020",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1020)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1020",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1020"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1019",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1019)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1019",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1019"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1018",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1018)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1018",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1018"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1017",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1017)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1017",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1017"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1016",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1016)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1016",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1016"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1015",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1015)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1015",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1015"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1014",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1014)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1014",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1014"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1013",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1013)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1013",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1013"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1012",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1012)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1012",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1012"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1011",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1011)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1011",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1011"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1010",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1010)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1010",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1010"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1009",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1009)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1009",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1009"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1008",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1008)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1008",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1008"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1007",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1007)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1007",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1007"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1006",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1006)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1006",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1006"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1005",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1005)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1005",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1005"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1004",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1004)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1004",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1004"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1003",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1003)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1003",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1003"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1002",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1002)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1002",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1002"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1001",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 1001)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1001",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1001"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_1000",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Buddleia asiatica — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_1000",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_1000"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0999",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Citrus medica — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0999",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0999"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0998",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Eranthemum palatiferum — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0998",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0998"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0997",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0997)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0997",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0997"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0996",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Colubrina asiatica — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0996",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0996"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0995",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Amaranthus blitum — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0995",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0995"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0994",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hibiscus abelmoschus — Lalbagh Botanical Painting [unverified name]"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0994",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0994"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0993",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0993)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0993",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0993"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0992",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0992)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0992",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0992"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0991",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0991)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0991",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0991"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0990",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0990)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0990",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0990"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0989",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0989)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0989",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0989"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.rarepaintingsofl0000unse_0988",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Unidentified botanical illustration — Lalbagh Botanical Painting (scan 0988)"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.rarepaintingsofl0000unse_0988",
+     "title": "Internet Archive lbg.rarepaintingsofl0000unse_0988"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  }
+ ],
+ "rejected": []
+}
