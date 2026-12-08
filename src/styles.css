@@ -324,3 +324,5 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
 .app-shell main.trading-posts-page>header.tp-hero,.app-shell main.exam-page>header.exam-hero{display:block;background:transparent;padding:0;box-shadow:none;border:0}
 .app-shell main.trading-posts-page>header.tp-hero h2,.app-shell main.exam-page>header.exam-hero h2{font-size:clamp(26px,3.4vw,40px);line-height:1.15}
 .app-shell main.trading-posts-page>header.tp-hero,.app-shell main.exam-page>header.exam-hero{height:auto!important;min-height:0;margin:0 0 18px;overflow:visible;position:static}
+.app-shell main.year-sheet{display:block;height:auto;min-height:calc(100vh - 142px);grid-template-columns:none;overflow:visible;width:min(1280px,100%);max-width:none;margin:0 auto}
+.app-shell main.year-sheet>header.ys-hero{display:block;height:auto!important;min-height:0;margin:0 0 18px;background:transparent;padding:0;border:0;box-shadow:none;position:static}

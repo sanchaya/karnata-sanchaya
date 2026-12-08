@@ -9,7 +9,12 @@ Status: **overlays 1 and 2 built (2026-12-08); the rest planned.** Decisions tak
 
 **Refreshing Cliopatria:** download the newer `cliopatria.geojson.zip` from the repository, keep rows of type POLITY whose points lie mostly in 60 to 98 E and 5 to 37 N, simplify with a 0.04 degree Douglas-Peucker tolerance, round to 2 decimals, write the same JSON shape, and update the version in `LICENSING.md` and the file.
 
-**Not built yet:** ports and routes, regional insets, the per-year printable sheet, Natural Earth relief, and the weekly collectors for ports and forts.
+**Also built (later the same day)**
+- **Ports and trade routes** (layer “Ports and trade routes”): 11 ports and 8 routes (4 sea, 4 overland) in `src/data/trade-routes.js`, year-aware, every item marked `schematic` with the general works it rests on; popups say the lines join places and are not tracks.
+- **Regional insets** (`RegionalInset`): a zoomed second map with Kanara coast and Keladi forts, Malabar, Coromandel and Gujarat tabs, shown on the register page and the year sheet, with the same year-aware layers.
+- **Year sheet** (`#year-sheet`, Explore menu, `?year=`): one printable page per year with the map (every layer), an inset, who held what (Cliopatria and atlas dynasties), posts, routes, chronology checks and the sources used. The Print button saves it as a PDF; print styles hide the site chrome.
+
+**Not built yet:** Natural Earth relief as a basemap, per-route page citations (every route awaits a reviewer), more ports (the Karnataka coast ones are few), and the weekly collectors for ports and forts.
 
 Original plan, written 2026-12-08 after reading a four-page "Historical Atlas: India, 1650" sheet supplied by the project owner.
 

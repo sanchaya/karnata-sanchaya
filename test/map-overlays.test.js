@@ -35,3 +35,16 @@ test('the new page-style views opt out of the shell grid, so their sections cann
   assert.match(css,/main\.trading-posts-page,\.app-shell main\.exam-page\{display:block;height:auto/)
   const app=readFileSync(new URL('../src/App.jsx',import.meta.url),'utf8');assert.match(app,/layers\.polityBase&&<PolityBaseLayer/);assert.match(app,/layers\.tradingPosts&&<TradingPostsLayer/)
 })
+
+import { PORTS, ROUTES, ROUTE_KINDS, TRADE_SOURCES, portsForYear, routesForYear, tradeSources } from '../src/data/trade-routes.js'
+test('ports and routes are schematic, sourced, in range, and follow the year',()=>{
+  for(const item of [...PORTS,...ROUTES]){assert.equal(item.status,'schematic',item.id);assert.ok(item.refs.length&&tradeSources(item).length===item.refs.length,`${item.id} sources exist`);assert.ok(item.from<=item.to&&item.name.en&&item.name.kn)}
+  for(const r of ROUTES){assert.ok(ROUTE_KINDS[r.kind]);assert.ok(r.path.length>=3&&r.path.every(([lat,lng])=>lat>0&&lat<35&&lng>35&&lng<110),`${r.id} waypoints are in the Indian Ocean world`)}
+  assert.equal(TRADE_SOURCES.length,7);assert.ok(portsForYear(1650).length>=10);assert.ok(!routesForYear(1700).some(r=>r.id==='goa-hampi'),'the Goa to Hampi horse road ended with the city in 1565')
+  assert.ok(routesForYear(1550).some(r=>r.id==='goa-hampi'))
+})
+test('the year sheet and the inset exist, are in the menu and search list, and print without the site chrome',()=>{
+  const app=readFileSync(new URL('../src/App.jsx',import.meta.url),'utf8'),css=readFileSync(new URL('../src/trading-posts.css',import.meta.url),'utf8')
+  assert.match(app,/view==='year-sheet'/);assert.match(app,/\['year-sheet',locale==='kn'/);assert.match(app,/layers\.tradeRoutes&&<TradeRoutesLayer/)
+  assert.match(css,/@media print\{[^}]*\.app-shell>\*:not\(main\)\{display:none!important\}/);assert.match(readFileSync(new URL('../src/TradingPostsPage.jsx',import.meta.url),'utf8'),/<RegionalInset/)
+})

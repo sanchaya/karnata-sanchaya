@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import RegionalInset from './RegionalInset'
 import { CHRONOLOGY_CHECKS, POWERS, TRADING_POSTS, TRADING_POST_SOURCES, postsForYear } from './data/trading-posts'
 import './trading-posts.css'
 // The register of European trading posts and forts with the dated status of each and the sources behind it, plus the chronology checks and the method.
@@ -18,6 +19,7 @@ export default function TradingPostsPage({locale='kn'}){
   return <main className="trading-posts-page portal-page" id="trading-posts"><header className="tp-hero"><p className="eyebrow">{t.eyebrow}</p><h2>{t.title}</h2><p>{t.intro}</p>
     <div className="tp-controls"><label>{t.inYear} <input type="number" min="1400" max="1850" placeholder="1650" value={year??''} onChange={e=>setYear(e.target.value===''?null:Number(e.target.value))}/></label>{year!=null&&<button type="button" onClick={()=>setYear(null)}>{t.all}</button>}<a href={`?year=${year??1650}#atlas`}>{t.map} →</a></div>
     <p className="tp-key">{Object.keys(POWERS).map(k=><span key={k}><Symbol power={k}/>{kn?POWERS[k].kn:POWERS[k].en}</span>)}</p></header>
+    <RegionalInset year={year??1650} locale={locale}/>
     <div className="tp-columns">{table('west')}{table('east')}</div>
     <section className="tp-checks"><h3>{t.checks}</h3><ul>{CHRONOLOGY_CHECKS[kn?'kn':'en'].map(c=><li key={c}>{c}</li>)}</ul></section>
     <section><h3>{t.references}</h3><ol className="tp-refs">{TRADING_POST_SOURCES.map(s=><li key={s.n} id={`ref-${s.n}`} value={s.n}><strong>{s.title}</strong><small>{s.detail}</small>{s.url&&<a href={s.url} target="_blank" rel="noopener noreferrer">{s.url.replace(/^https?:\/\/(www\.)?/,'')}</a>}</li>)}</ol></section>
