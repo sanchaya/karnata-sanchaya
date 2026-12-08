@@ -41,9 +41,11 @@ export const inboxProblems=file=>{
 
 // Run the checks the Verifier runs on a candidate and keep only those that are not rejected; the rest go to the report with their reasons.
 export const screenItems=(items,{verify,index,seen={}})=>{
-  const keep=[],rejected=[],already=[]
+  const keep=[],rejected=[],already=[],thisRun=new Set()
   for(const item of items){
-    if(seen[seenKey(item)]){already.push(item.key);continue}
+    // A source can return one thing several times (Wikidata lists a person once per occupation or birthplace); keep the first.
+    if(seen[seenKey(item)]||thisRun.has(seenKey(item))){already.push(item.key);continue}
+    thisRun.add(seenKey(item))
     if(item.kind!=='candidate'){keep.push(item);continue}
     const r=verify(item.payload,index)
     if(r.decision==='reject'){rejected.push({key:item.key,title:item.payload.title?.en||item.key,reasons:r.reasons});continue}

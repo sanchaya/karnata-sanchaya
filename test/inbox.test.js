@@ -30,6 +30,8 @@ test('screening drops what was seen before and what the Verifier rejects, and ke
   const verify=p=>p.title.en==='Dup'?{decision:'reject',reasons:['Already in the atlas.'],flags:[]}:{decision:'pass',reasons:[],flags:[],gate:{status:'ok',licence:'CC0',use:'fine'}}
   const r=screenItems([cand('Q1'),cand('Q2','Dup'),cand('Q3')],{verify,index:{},seen:{[seenKey(cand('Q3'))]:'2026-11-01'}})
   assert.deepEqual(r.keep.map(i=>i.key),['Q1']);assert.equal(r.keep[0].payload.checks.licence.licence,'CC0')
+  const twice=screenItems([cand('Q7'),cand('Q7'),cand('Q7')],{verify,index:{},seen:{}})
+  assert.deepEqual(twice.keep.map(i=>i.key),['Q7'],'a source that repeats an item yields it once');assert.equal(twice.already.length,2)
   assert.deepEqual(r.rejected,[{key:'Q2',title:'Dup',reasons:['Already in the atlas.']}]);assert.deepEqual(r.already,['Q3'])
 })
 
