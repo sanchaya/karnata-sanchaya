@@ -6,8 +6,8 @@ import { kannadaAuthors } from '../../src/data/kannada-authors.js'
 import { buildIndex, verifyCandidate } from './rules.mjs'
 import { INBOX, readSeen, screenItems, writeInboxFile } from './inbox.mjs'
 
-export const SCOUTS=['scout-wikidata','scout-archive','scout-library']
-const PARAMS={'scout-wikidata':{limit:300},'scout-archive':{days:8,limit:80},'scout-library':{}}
+export const SCOUTS=['scout-wikidata','scout-archive','scout-library','scout-ports']
+const PARAMS={'scout-wikidata':{limit:300},'scout-archive':{days:8,limit:80},'scout-library':{},'scout-ports':{limit:300}}
 
 export async function collect(agents=SCOUTS,{dir=INBOX,date=new Date().toISOString().slice(0,10),fetch:f=fetch,sleep=1000,log=console.log}={}){
   const index=buildIndex(atlasData,kannadaAuthors),seen=readSeen(dir),results=[]

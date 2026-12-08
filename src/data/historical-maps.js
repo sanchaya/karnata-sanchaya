@@ -39,6 +39,26 @@ export const JOPPEN_MAPS=[
   {id:'joppen-32',plate:32,title:"The Growth of British Bengal, Assam and Burma",year:1900,image:'maps/joppen/m32.webp',width:1167,height:1500,sharedFrame:false},
   {id:'joppen-33',plate:33,title:"The Indian Empire in 1914 A.D.",year:1914,image:'maps/joppen/m33.webp',width:1500,height:1169,sharedFrame:false}
 ]
-// Wikimedia Commons, Category:1650s maps of India, public-domain files only (to add): Nicolas Sanson 1651 (published 1695) "Grand Mogol Empire" and "India" (A-3-37-08, A-3-37-09),
-// Sanson 1658 "Cartes generales de toutes les parties du monde" (BnF btv1b52510038g, 035 of 388), Hondius/Mercator 1659 "Tresor des cartes geographiques" (BnF btv1b52511195b, 59 of 85).
-// Skipped: Sanson 1654 "L'Inde deça et delà le Gange" is offered under CC BY-SA 4.0, which cannot be merged into this atlas's licence; link to it instead.
+
+// Wikimedia Commons, Category:1650s maps of India: the four files that Commons marks public domain, shown at 2,200 px. The category's fifth file, Sanson's 1654
+// "L'Inde deça et delà le Gange" (Sorbonne library scan), is offered under CC BY-SA 4.0, which cannot be merged into this atlas's licence; it is linked, not copied.
+const commons=(id,title,year,n,w,h,author,credit,page)=>({id,title,year,image:`maps/commons/c${n}.webp`,width:w,height:h,author,credit,page,licence:'Public domain (as marked on Wikimedia Commons)'})
+export const COMMONS_MAPS=[
+  commons('commons-sanson-mogol','L’Inde deçà et delà le Gange: the Empire of the Grand Mogul (Sanson, 1651; published 1695)',1651,1,2200,1687,'Nicolas Sanson','Image from the Brown / L. Brown collection set on Wikimedia Commons (A-3-37-08)','https://commons.wikimedia.org/wiki/File:A-3-37-08-Grand-Mogol-Empire-India.jpg'),
+  commons('commons-sanson-south','Partie méridionale de l’Inde (Sanson, 1651; published 1695)',1651,2,2200,1674,'Nicolas Sanson','Image from the L. Brown collection set on Wikimedia Commons (A-3-37-09)','https://commons.wikimedia.org/wiki/File:A-3-37-09-India.jpg'),
+  commons('commons-sanson-1658','L’Inde deçà et delà le Gange, in Cartes générales de toutes les parties du monde (Sanson, 1658)',1658,3,2200,1651,'Nicolas Sanson (engravers named in the catalogue record)','Bibliothèque nationale de France, Gallica, btv1b52510038g (page 35 of 388), via Wikimedia Commons','https://commons.wikimedia.org/wiki/Category:1650s_maps_of_India'),
+  commons('commons-hondius-1659','Indes orientales ou du Gange, in Trésor des cartes géographiques des principaux états de l’univers (after Hondius and Mercator, 1659)',1659,4,2200,1612,'After Henricus Hondius and Gerard Mercator','Bibliothèque nationale de France, Gallica, btv1b52511195b (page 59 of 85), via Wikimedia Commons','https://commons.wikimedia.org/wiki/Category:1650s_maps_of_India')
+]
+export const COMMONS_BY_SA_POINTER={title:'Sanson, L’Inde deçà et delà le Gange (1654), Sorbonne library scan',licence:'CC BY-SA 4.0 (not copied; link only)',url:'https://commons.wikimedia.org/wiki/Category:1650s_maps_of_India'}
+
+// Georeference of the shared-frame plates (Perthes, Gotha; conic-like projection, lat 5 to 35 N and long 70 to 90 E labelled). A rectangle of latitude and longitude
+// fitted by eye against the coast and the labelled graticule; the printed projection is not Mercator, so the edges drift by up to about a degree. Shown as an approximate overlay.
+export const SHARED_FRAME_BOUNDS=[[1.7,65.0],[35.7,94.4]]
+export const overlayPlates=()=>JOPPEN_MAPS.filter(m=>m.sharedFrame&&m.year!=null)
+// The plate to show for a year: the nearest dated plate, looking back at most 120 years or forward at most 40; null when none is that near.
+export const plateForYear=(year,plates=overlayPlates())=>{
+  const before=plates.filter(m=>m.year<=year).sort((a,b)=>b.year-a.year)[0],after=plates.filter(m=>m.year>year).sort((a,b)=>a.year-b.year)[0]
+  const near=[before&&year-before.year<=120?[year-before.year,before]:null,after&&after.year-year<=40?[after.year-year,after]:null].filter(Boolean).sort((a,b)=>a[0]-b[0])
+  return near[0]?.[1]||null
+}
+export const ALL_HISTORICAL_MAPS=[...JOPPEN_MAPS.map(m=>({...m,author:JOPPEN_SOURCE.author,credit:`${JOPPEN_SOURCE.title} (${JOPPEN_SOURCE.publisher}, ${JOPPEN_SOURCE.year}), Internet Archive`,page:JOPPEN_SOURCE.url,licence:JOPPEN_SOURCE.licence})),...COMMONS_MAPS]

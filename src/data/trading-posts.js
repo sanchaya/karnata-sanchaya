@@ -14,7 +14,7 @@ export const KANARA_SITES=['honnavar','gangolli','basrur','mangalore']
 // References, numbered as on the sheet. Links are as cited and have not all been opened; the weekly link check will report any that fail.
 export const TRADING_POST_SOURCES=[
   {n:1,title:'J. E. Schwartzberg (ed.), A Historical Atlas of South Asia (1978)',detail:'Plate VI.A.3, p. 46: political and dynastic chronology, 1605–1707.',url:'https://dsal.uchicago.edu/reference/schwartzberg/'},
-  {n:2,title:'J. E. Schwartzberg (ed.), A Historical Atlas of South Asia (1978)',detail:'Plate VI.B.2, p. 50: commercial contacts and establishment date bands.',url:'https://dsal.uchicago.edu/iiif/schwartzberg/087.tif'},
+  {n:2,title:'J. E. Schwartzberg (ed.), A Historical Atlas of South Asia (1978)',detail:'Plate VI.B.2, p. 50: commercial contacts and establishment date bands.',url:'https://dsal.uchicago.edu/reference/schwartzberg/'},
   {n:3,title:'TANAP, Provisional Inventory of the Archives of the VOC, Chennai',detail:'Biographical history of the VOC in India, pp. 9–10.',url:'https://docs.globalise.huygens.knaw.nl/tanap/archival-inventories/pdf/Chennai_DutchRecordsENG.pdf'},
   {n:4,title:'W. Foster (ed.), The English Factories in India, 1646–1650 (1914)',detail:'Introduction, pp. xxiv ff.; 1650 correspondence, pp. 273–342.',url:'https://archive.org/details/englishfactories08fost'},
   {n:5,title:'British Library, India Office Records, IOR/G/31: Rajapur',detail:'Administrative context: factory 1637 and the Courteen Association.',url:'https://searcharchives.bl.uk/catalog/036-000177308'},

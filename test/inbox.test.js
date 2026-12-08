@@ -61,3 +61,14 @@ test('the workflow runs weekly with no secrets, only inside data/inbox, and repo
   assert.match(wf,/git add data\/inbox/);assert.match(wf,/npm run check/);assert.match(wf,/context=check/);assert.match(wf,/AGENTS_ENABLED != 'false'/)
   assert.match(readFileSync(new URL('../Dockerfile',import.meta.url),'utf8'),/COPY --from=build \/app\/data\/inbox/)
 })
+
+test('the ports and forts scout stages India-wide candidates, skips what the atlas already holds, and is exempt from the Karnataka-only rule',async()=>{
+  const { default: run, toCandidates } = await import('../scripts/agents/agents/scout-ports.mjs')
+  const { verifyCandidate, buildIndex } = await import('../scripts/agents/rules.mjs')
+  const row=(q,label,lat,lng)=>({item:{value:`http://www.wikidata.org/entity/${q}`},itemLabel:{value:label},coord:{value:`Point(${lng} ${lat})`},classLabel:{value:'fort'},inception:{value:'1640-01-01T00:00:00Z'}})
+  const c=toCandidates([row('Q1234567','Fort Zzyzx',21.5,86.9),row('Q1234568','Honnavar',14.28,74.44),row('Q99','Q99',1,1)])
+  assert.deepEqual(c.map(x=>x.key),['Q1234567'],'a known site and a label-less item are dropped');assert.equal(c[0].payload.scope,'india')
+  const v=verifyCandidate(c[0].payload,buildIndex({places:[],polities:[],externalPolities:[]},[]));assert.notEqual(v.decision,'reject',v.reasons.join())
+  assert.equal(verifyCandidate({...c[0].payload,scope:undefined},buildIndex({places:[],polities:[],externalPolities:[]},[])).decision,'reject','without the India scope, Odisha is outside Karnataka')
+  const out=await run({params:{},log:()=>{},fetch:async()=>({ok:true,json:async()=>({results:{bindings:[row('Q1234567','Fort Zzyzx',21.5,86.9)]}})})});assert.equal(out.items.length,1)
+})

@@ -35,7 +35,7 @@ export const verifyCandidate=(candidate,index,{llmSameAs}={})=>{
   if(p.qid&&index.qids.has(p.qid))reasons.push(`Already in the atlas (${p.qid}).`)
   const exact=index.names.get(normName(p.title?.en))||index.names.get(normName(p.title?.kn))
   if(exact)reasons.push(`Same name as ${exact}.`)
-  if(p.coords&&!inKarnataka(p.coords))reasons.push('Point lies outside Karnataka.')
+  if(p.coords&&p.scope!=='india'&&!inKarnataka(p.coords))reasons.push('Point lies outside Karnataka.')
   if(p.source?.url&&index.urls.has(p.source.url)&&p.entity==='archive-item')reasons.push('Source already cited.')
   if(!reasons.length){
     for(const [name,label] of index.names)if(jaccard(p.title?.en,name)>=0.8){flags.push(`Possible duplicate of ${label}.`);break}
