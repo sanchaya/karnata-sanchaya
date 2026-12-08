@@ -17,3 +17,4 @@
 .dynasty-legend{max-height:150px;overflow:auto}
 .dynasty-legend-note summary{cursor:pointer;font-size:11px;color:#3a4cc0;font-weight:600;min-height:24px}
 .dynasty-legend-note small{display:block;max-height:110px;overflow:auto;margin-top:2px;font-size:11px;line-height:1.35}
+.polity-legend{display:grid;gap:3px;margin-top:6px;font-size:12px}.polity-legend span{display:flex;align-items:center;gap:6px}.polity-legend i{flex:none;width:14px;height:10px;border-radius:2px;opacity:.8}.polity-legend small{color:#6b6257}

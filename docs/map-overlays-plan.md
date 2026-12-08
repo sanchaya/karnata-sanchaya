@@ -1,6 +1,17 @@
 # Richer year maps: what the "India 1650" sheet does and how the atlas can match it
 
-Status: **plan, nothing built.** Written 2026-12-08 after reading a four-page "Historical Atlas: India, 1650" sheet supplied by the project owner.
+Status: **overlays 1 and 2 built (2026-12-08); the rest planned.** Decisions taken by the owner: build all possible overlays; do not credit the sheet's author; take the *cited works* as the sources; keep Karnataka as the focus with wider layers as context; use India-research material as it becomes useful.
+
+**Built**
+- **European trading posts** (layer “European trading posts” and the register page `#trading-posts`, Experience/Explore menu): 39 coastal sites with powers, dated status, approximate coordinates, the four Keladi forts marked, 24 numbered references with links, chronology checks and a method note. Data in `src/data/trading-posts.js`. Start years that no listed source gives are rounded and flagged `fromApprox`.
+- **Wider polities** (layer “Wider polities (generalised)”): Cliopatria v0.2.2 South Asia rows, 1,351 polity-year rows, years -300 to 1973, simplified to about 4 km, stored in `public/data/cliopatria-south-asia.json` (2 MB, about 0.2 MB compressed, loaded only when the layer is on). Drawn dashed and pale under the atlas's own evidence layers, with the credit, version and “not surveyed borders” in the legend and hover text. Credit and licence in `LICENSING.md` 3.20.
+- Both layers are off by default; switch them on in the map layers list or the map-only layers menu.
+
+**Refreshing Cliopatria:** download the newer `cliopatria.geojson.zip` from the repository, keep rows of type POLITY whose points lie mostly in 60 to 98 E and 5 to 37 N, simplify with a 0.04 degree Douglas-Peucker tolerance, round to 2 decimals, write the same JSON shape, and update the version in `LICENSING.md` and the file.
+
+**Not built yet:** ports and routes, regional insets, the per-year printable sheet, Natural Earth relief, and the weekly collectors for ports and forts.
+
+Original plan, written 2026-12-08 after reading a four-page "Historical Atlas: India, 1650" sheet supplied by the project owner.
 
 ## How the 1650 sheet is made
 

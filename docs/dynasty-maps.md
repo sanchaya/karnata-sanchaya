@@ -61,6 +61,10 @@ of claiming ground. Hovering says "no record yet"; the popup links to
 id. Add a lead only with a place name and a reason a contributor can check;
 promote it to evidence by adding a cited inscription, monument or event.
 
+## Wider context layers
+
+Two optional layers sit beside the dynasty washes: **Wider polities (generalised)** from Cliopatria, and **European trading posts** with a register page. Details, sources and the refresh recipe are in [map-overlays-plan.md](map-overlays-plan.md).
+
 ## Pages and controls
 
 - **`#dynasties` (Explore → Dynasty map)**, `src/DynastyMapPage.jsx`. Three tabs:

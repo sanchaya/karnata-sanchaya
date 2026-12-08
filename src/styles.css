@@ -316,3 +316,11 @@ footer .pwa-install{padding:3px 12px;border:1px solid var(--sanchaya-blue,#4361e
 .exam-options li button.right{background:#e6f6ea;border-color:#2e8b4f}.exam-options li button.wrong{background:#fdecec;border-color:#c0392b}
 .exam-result{display:grid;gap:8px}.exam-result button,.exam-done button{justify-self:start;padding:8px 16px;border:0;border-radius:8px;background:#4361ee;color:#fff;font:inherit;cursor:pointer}
 .exam-safe{color:#2e6b3f!important}.exam-unsafe{color:#8a5a00!important}
+
+/* The atlas shell lays every <main> out as a three-column grid with a fixed height; page-style views must opt out (as the globe and people pages do), or their sections overlap. */
+.app-shell main.trading-posts-page,.app-shell main.exam-page{display:block;height:auto;min-height:calc(100vh - 142px);grid-template-columns:none;overflow:visible}
+.app-shell main.trading-posts-page{width:min(1280px,100%);max-width:none;margin:0 auto}
+.app-shell main.exam-page{width:min(760px,100%);max-width:none;margin:0 auto}
+.app-shell main.trading-posts-page>header.tp-hero,.app-shell main.exam-page>header.exam-hero{display:block;background:transparent;padding:0;box-shadow:none;border:0}
+.app-shell main.trading-posts-page>header.tp-hero h2,.app-shell main.exam-page>header.exam-hero h2{font-size:clamp(26px,3.4vw,40px);line-height:1.15}
+.app-shell main.trading-posts-page>header.tp-hero,.app-shell main.exam-page>header.exam-hero{height:auto!important;min-height:0;margin:0 0 18px;overflow:visible;position:static}
