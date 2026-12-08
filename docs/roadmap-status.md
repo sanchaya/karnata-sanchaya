@@ -142,3 +142,5 @@ The supplied Bengaluru infographic and portals such as BharatRajya can be used t
 - Wiki discovery queue: [`docs/wiki-discovery-and-community-queue.md`](wiki-discovery-and-community-queue.md)
 - Overseas connections audit: [`docs/overseas-connections-audit.md`](overseas-connections-audit.md)
 - India political-relations review queue: [`docs/political-relations-review-queue.md`](political-relations-review-queue.md)
+
+See also [gaps-and-next.md](gaps-and-next.md): open gaps, unverified items, current statistics and the suggested order for the next session.

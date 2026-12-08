@@ -13,7 +13,7 @@
       "updatedAt": "2026-08-23"
     },
     "datasetDepth": {
-      "totalRecords": 48429,
+      "totalRecords": 48431,
       "researchLeads": 38571,
       "geographyRecords": 2655,
       "languageRegions": 7,
@@ -28,7 +28,7 @@
       "credit": "Karnataka Historical Atlas · Sanchaya",
       "originToken": "kha:karnata.sanchaya.net",
       "notice": "Retain this attribution and the cited record-level sources when reusing public data.",
-      "payloadSha256": "5e6e20aa482afefff2d0b80a095ffbd3e85f171a09cd82a7ec5c42d767899c3d"
+      "payloadSha256": "e500d6309d3be90263151a86adb7d15c3318323d15d0b48bc9b1cb236affbdc9"
     }
   },
   "catalogue": {
@@ -135157,6 +135157,50 @@
         "_attribution": "[kha:132864j] Karnataka Historical Atlas — https://karnata.sanchaya.net"
       },
       {
+        "id": "collaboration-palimpsest-world-atlas",
+        "name": {
+          "en": "Palimpsest, an open world-history globe (Bhuvanesh)",
+          "kn": "ಪ್ಯಾಲಿಂಪ್ಸೆಸ್ಟ್, ಮುಕ್ತ ವಿಶ್ವ ಇತಿಹಾಸ ಭೂಗೋಳ (ಭುವನೇಶ್)"
+        },
+        "entityKind": "individual",
+        "stage": "complete",
+        "collaborationType": "open-world-history-resource",
+        "url": "https://palimpsest.world/",
+        "contribution": {
+          "en": "Acknowledged as an open historical globe whose year-ruler timeline inspired ours (its code is MIT) and whose realm, story and trail pages on Karnataka and India we link to from the Globe page. Its own writing and compiled data are CC BY-SA 4.0 and are linked, not copied, because share-alike cannot be merged into this atlas’s non-commercial terms; any reuse waits for the author’s written permission.",
+          "kn": "ಇದರ ವರ್ಷ-ಮಾಪಕ ಕಾಲರೇಖೆ ನಮ್ಮ ವಿನ್ಯಾಸಕ್ಕೆ ಸ್ಫೂರ್ತಿ (ಇದರ ಸಂಕೇತ MIT), ಮತ್ತು ಕರ್ನಾಟಕ ಹಾಗೂ ಭಾರತದ ರಾಜ್ಯ, ಕಥೆ, ಹಾದಿ ಪುಟಗಳಿಗೆ ಭೂಗೋಳ ಪುಟದಿಂದ ಕೊಂಡಿ ನೀಡಲಾಗಿದೆ. ಇದರ ಬರಹ ಮತ್ತು ಸಂಕಲಿತ ದತ್ತಾಂಶ CC BY-SA 4.0; ಅವುಗಳನ್ನು ನಕಲಿಸದೆ ಕೊಂಡಿಯಾಗಿ ಮಾತ್ರ ನೀಡಲಾಗಿದೆ, ಏಕೆಂದರೆ ಶೇರ್-ಅಲೈಕ್ ಈ ಅಟ್ಲಾಸ್‌ನ ವಾಣಿಜ್ಯೇತರ ನಿಯಮಗಳೊಂದಿಗೆ ಬೆರೆಯುವುದಿಲ್ಲ; ಮರುಬಳಕೆ ಲೇಖಕರ ಲಿಖಿತ ಅನುಮತಿಯ ನಂತರ ಮಾತ್ರ."
+        },
+        "contactPath": "#globe",
+        "review": {
+          "status": "published",
+          "reviewer": null,
+          "updatedAt": "2026-07-27"
+        },
+        "_attribution": "[kha:0760qjj] Karnataka Historical Atlas — https://karnata.sanchaya.net"
+      },
+      {
+        "id": "collaboration-karnataka-bird-monitoring-network",
+        "name": {
+          "en": "Team Karnataka Bird Monitoring Network",
+          "kn": "ಕರ್ನಾಟಕ ಪಕ್ಷಿ ಮೇಲ್ವಿಚಾರಣಾ ಜಾಲದ ತಂಡ"
+        },
+        "entityKind": "organization",
+        "stage": "complete",
+        "collaborationType": "species-checklist-contribution",
+        "url": "https://ebird.org/region/IN-KA",
+        "contribution": {
+          "en": "Contributed the Checklist of the Birds of Karnataka with Standardised Kannada Names (2025), compiled by Dr. Narasimhan S. V. and Shivaprakash A. from eBird (IN-KA) and the Praveen J., S. Subramanya and Vijay Mohan Raj checklist (2024). It gives 557 species their standardised Kannada names, taxonomic groups and IUCN categories on the species page. The contributors’ terms for redistribution are still to be confirmed.",
+          "kn": "ಕರ್ನಾಟಕದ ಪಕ್ಷಿಗಳ ಪ್ರಮಾಣೀಕೃತ ಕನ್ನಡ ಹೆಸರುಗಳ ಪಟ್ಟಿ (೨೦೨೫) ಕೊಡುಗೆ ನೀಡಿದ್ದಾರೆ; ಸಂಕಲನ: ಡಾ. ನರಸಿಂಹನ್ ಎಸ್. ವಿ. ಮತ್ತು ಶಿವಪ್ರಕಾಶ್ ಎ., ಇಬರ್ಡ್ (IN-KA) ಮತ್ತು ಪ್ರವೀಣ್ ಜೆ., ಎಸ್. ಸುಬ್ರಮಣ್ಯ, ವಿಜಯ್ ಮೋಹನ್ ರಾಜ್ ಅವರ ಪಟ್ಟಿ (೨೦೨೪) ಆಧರಿಸಿ. ಇದು ೫೫೭ ಪ್ರಭೇದಗಳಿಗೆ ಪ್ರಮಾಣೀಕೃತ ಕನ್ನಡ ಹೆಸರು, ವರ್ಗೀಕರಣ ಗುಂಪು ಮತ್ತು ಐಯುಸಿಎನ್ ವರ್ಗ ನೀಡುತ್ತದೆ. ಮರುಬಳಕೆಯ ನಿಯಮಗಳನ್ನು ಕೊಡುಗೆದಾರರಿಂದ ದೃಢಪಡಿಸಿಕೊಳ್ಳಬೇಕಿದೆ."
+        },
+        "contactPath": "#species",
+        "review": {
+          "status": "published",
+          "reviewer": null,
+          "updatedAt": "2026-07-27"
+        },
+        "_attribution": "Karnata Sanchaya record kha:1dixoe9 | https://karnata.sanchaya.net"
+      },
+      {
         "id": "collaboration-sanchaya-steward",
         "name": {
           "en": "Sanchaya",
@@ -135176,7 +135220,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "Karnata Sanchaya record kha:1nya7vd | https://karnata.sanchaya.net"
+        "_attribution": "[kha:0xoajfn] Karnataka Historical Atlas — https://karnata.sanchaya.net"
       },
       {
         "id": "collaboration-sanchi-foundation-steward",
@@ -135198,7 +135242,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "Source: Karnataka Historical Atlas · https://karnata.sanchaya.net · kha:1ruuubs"
+        "_attribution": "ಆಕರ: ಕರ್ನಾಟಕ ಇತಿಹಾಸ ಭೂಪಟ · https://karnata.sanchaya.net · kha:1gnslaq"
       },
       {
         "id": "collaboration-open-university-research",
@@ -135219,7 +135263,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "[kha:14vugh7] Karnataka Historical Atlas — https://karnata.sanchaya.net"
+        "_attribution": "Karnata Sanchaya record kha:0ldgfat | https://karnata.sanchaya.net"
       },
       {
         "id": "collaboration-open-archives-museums",
@@ -135240,7 +135284,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "Karnata Sanchaya record kha:0g3npl9 | https://karnata.sanchaya.net"
+        "_attribution": "ಆಕರ: ಕರ್ನಾಟಕ ಇತಿಹಾಸ ಭೂಪಟ · https://karnata.sanchaya.net · kha:0umfm6y"
       },
       {
         "id": "collaboration-open-field-documentation",
@@ -135261,7 +135305,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "Source: Karnataka Historical Atlas · https://karnata.sanchaya.net · kha:1xazhvo"
+        "_attribution": "Karnata Sanchaya record kha:04ifofh | https://karnata.sanchaya.net"
       },
       {
         "id": "collaboration-open-scholarly-review",
@@ -135282,7 +135326,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "Karnata Sanchaya record kha:0u9g6ap | https://karnata.sanchaya.net"
+        "_attribution": "[kha:0xqnc5n] Karnataka Historical Atlas — https://karnata.sanchaya.net"
       },
       {
         "id": "collaboration-prospective-state-archaeology",
@@ -135303,7 +135347,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "Source: Karnataka Historical Atlas · https://karnata.sanchaya.net · kha:19w3x5c"
+        "_attribution": "ಆಕರ: ಕರ್ನಾಟಕ ಇತಿಹಾಸ ಭೂಪಟ · https://karnata.sanchaya.net · kha:1mqbvky"
       },
       {
         "id": "collaboration-prospective-kannada-university",
@@ -135324,7 +135368,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "ಆಕರ: ಕರ್ನಾಟಕ ಇತಿಹಾಸ ಭೂಪಟ · https://karnata.sanchaya.net · kha:1wmtk9q"
+        "_attribution": "Source: Karnataka Historical Atlas · https://karnata.sanchaya.net · kha:1abik28"
       },
       {
         "id": "collaboration-prospective-bengaluru-inscription-network",
@@ -135346,7 +135390,7 @@
           "reviewer": null,
           "updatedAt": "2026-07-27"
         },
-        "_attribution": "[kha:0u6qton] Karnataka Historical Atlas — https://karnata.sanchaya.net"
+        "_attribution": "Karnata Sanchaya record kha:1xzx00l | https://karnata.sanchaya.net"
       }
     ],
     "openDatasetCatalogue": [

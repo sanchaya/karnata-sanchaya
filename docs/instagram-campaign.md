@@ -7,7 +7,7 @@ the images are read from `public/data/open/atlas-summary.json` at render time, s
 
 ## Idea and tone
 
-**"Our history, in our language"** (ನಮ್ಮ ಇತಿಹಾಸ, ನಮ್ಮ ಭಾಷೆಯಲ್ಲಿ). The honest hook is that a lot is built and much is still unchecked: 48,429 records, 2,078 sources, 8,259 relationships, and
+**"Our history, in our language"** (ನಮ್ಮ ಇತಿಹಾಸ, ನಮ್ಮ ಭಾಷೆಯಲ್ಲಿ). The honest hook is that a lot is built and much is still unchecked: 48,431 records, 2,078 sources, 8,259 relationships, and
 38,571 leads waiting for a person to review them. People fund work they can see is real and unfinished. Tone: plain, warm, Kannada first, no guilt, no hard sell.
 Never promise outcomes, never show a fundraising target the owners have not set, and never invent testimonials or beneficiary counts.
 
@@ -39,8 +39,8 @@ Post at the hour your audience is on (start with 7–9 pm IST and compare). Repl
 English: Our history, in our language 📜 Maps, inscriptions, dynasties, birds and people of Karnataka, in Kannada first and free for everyone. Built by volunteers since 2011. 👉 karnata.sanchaya.net
 
 **02 · Numbers**
-ಕನ್ನಡ: ಇಷ್ಟೆಲ್ಲ ದಾಖಲೆ ಇದೆ. ಆದರೆ ಇನ್ನೂ ಬಹಳ ಬಾಕಿ. 48,429 ದಾಖಲೆಗಳು, 2,078 ಆಕರಗಳು, 8,259 ಸಂಬಂಧಗಳು. ಅದರಲ್ಲಿ 38,571 ಸುಳಿವುಗಳು ಇನ್ನೂ ಪರಿಶೀಲನೆಗೆ ಕಾಯುತ್ತಿವೆ. ನೀವು ಸಹಾಯ ಮಾಡಬಹುದು.
-English: This much is built, and much more is waiting. 48,429 records, 2,078 sources, 8,259 relationships. 38,571 research leads still need a person to check them. You can help.
+ಕನ್ನಡ: ಇಷ್ಟೆಲ್ಲ ದಾಖಲೆ ಇದೆ. ಆದರೆ ಇನ್ನೂ ಬಹಳ ಬಾಕಿ. 48,431 ದಾಖಲೆಗಳು, 2,078 ಆಕರಗಳು, 8,259 ಸಂಬಂಧಗಳು. ಅದರಲ್ಲಿ 38,571 ಸುಳಿವುಗಳು ಇನ್ನೂ ಪರಿಶೀಲನೆಗೆ ಕಾಯುತ್ತಿವೆ. ನೀವು ಸಹಾಯ ಮಾಡಬಹುದು.
+English: This much is built, and much more is waiting. 48,431 records, 2,078 sources, 8,259 relationships. 38,571 research leads still need a person to check them. You can help.
 
 **03 · Honest**
 ಕನ್ನಡ: ಪ್ರತಿ ದಾಖಲೆಗೂ ಆಕರ ✅ ಪರಿಶೀಲನೆ ಆಗದಿದ್ದರೆ ಹಾಗೆಂದೇ ಹೇಳುತ್ತೇವೆ. ತಪ್ಪು ಕಂಡರೆ ಆಕರದೊಂದಿಗೆ ಸೂಚಿಸಿ.
