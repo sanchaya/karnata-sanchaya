@@ -20,5 +20,6 @@ COPY --from=build /app/dist ./dist
 COPY --from=build /app/server ./server
 COPY --from=build /app/scripts ./scripts
 COPY --from=build /app/src/data ./src/data
+COPY --from=build /app/data/inbox ./data/inbox
 EXPOSE 8787
 CMD ["sh", "-c", "npm run db:migrate && npm run db:sync-dataset && npm start"]

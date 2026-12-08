@@ -10,6 +10,8 @@ export function startAgentsAutorun({pool,env=process.env,log=console.log}){
     try{
       const [{runCycle},{poolStore},{makeLlm}]=await Promise.all([import('../scripts/agents/runner.mjs'),import('../scripts/agents/store.mjs'),import('../scripts/agents/llm.mjs')])
       llm??=await makeLlm()
+      // Merged inbox files (weekly GitHub collection) become proposed items in the Agents tab.
+      await (await import('../scripts/agents/inbox.mjs')).importInbox(poolStore(pool),{log:message=>log(`[agents] ${message}`)})
       await runCycle({store:poolStore(pool),llm,schedule:true,log:message=>log(`[agents] ${message}`)})
     }catch(error){log(`[agents] cycle failed: ${error.message}`)}finally{busy=false}
   }

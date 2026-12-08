@@ -62,7 +62,7 @@ Everything below is reached only through the administrator portal (Admin, then t
 
 You decide at every step: nothing here accepts anything, and the staged data still goes through the Builder and a pull request.
 
-> Planned: moving data collection from the server to GitHub workflows that open pull requests instead of calling the app. See [data-collection-practice.md](data-collection-practice.md).
+> Data collection is moving from the server to a weekly GitHub workflow that opens pull requests (`collect.yml`, `data/inbox/`). Merging accepts; the server then stages the files here. See [data-collection-practice.md](data-collection-practice.md).
 
 ## Running it
 

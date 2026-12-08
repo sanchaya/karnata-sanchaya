@@ -1,0 +1,58 @@
+name: Collect (weekly, opens a pull request)
+
+# The weekly collectors from docs/data-collection-practice.md. They read public sources (Wikidata, the Internet Archive), never the app or its database, apply the
+# Verifier's rules, write data/inbox/<agent>/<date>.json and open ONE pull request. Merging the pull request accepts the candidates; the server then stages them
+# in the Agents tab. No secrets and no model are used. Run by hand from the Actions tab at any time.
+# One-time setting: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests" must be ticked.
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+    inputs:
+      agents:
+        description: 'Collectors to run (space separated; empty = all)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pull-requests: write
+  statuses: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: ${{ vars.AGENTS_ENABLED != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Collect
+        run: node scripts/agents/collect.mjs ${{ github.event.inputs.agents }}
+      - name: Open a pull request if there is anything new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain data/inbox)" ]; then echo "Nothing new this week."; exit 0; fi
+          day=$(date -u +%F); branch="collect/$day"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"; git add data/inbox
+          git commit -m "Weekly collection $day: candidates from public sources"
+          # The pull request is only opened if the whole check passes; the check below is reported as the required "check" status,
+          # because pull requests opened with the workflow token do not start the normal pull-request checks.
+          npm run check
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "Weekly collection $day" --label "agent:collect" \
+            --body "Candidates found by the weekly collectors (see data/inbox). Merge to accept; the server then stages them in the Agents tab for review. Each file lists what the Verifier's rules rejected and why." \
+            || gh pr create --base main --head "$branch" --title "Weekly collection $day" --body "Candidates found by the weekly collectors (see data/inbox). Merge to accept."
+          sha=$(git rev-parse HEAD)
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$sha" -f state=success -f context=check -f description="npm run check passed in the collect workflow"

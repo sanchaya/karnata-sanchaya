@@ -1,6 +1,14 @@
 # Data collection as an engineering practice (plan)
 
-Status: **plan, not built.** Written 2026-12-07. Nothing here changes the running system until a phase below is chosen.
+Status: **Phases 1 and 2 built (2026-12-08); the rest planned.** Decisions taken: the repository stays public; merging a pull request accepts collected candidates; the first collectors are `scout-wikidata`, `scout-archive` and `scout-library` (Wikidata, the Internet Archive and the library collections); pull requests are weekly.
+
+**What exists now**
+- `.github/workflows/collect.yml`: Mondays 02:00 UTC and by hand. Runs `scripts/agents/collect.mjs`, which runs the three scouts against the public sources only, screens each candidate with the Verifier's rules (duplicate, outside Karnataka, licence gate), writes `data/inbox/<agent>/<date>.json` (and the rejects with reasons), runs `npm run check`, opens one pull request and reports the required `check` status on it (pull requests opened with the workflow token do not start the normal checks).
+- `data/inbox/seen.json` remembers everything proposed, so nothing is proposed twice, even after files are pruned.
+- `test/inbox.test.js` validates every merged inbox file on every run of `npm test` (schema, https source, no rejected candidate, no duplicates, no pasted source text, at most 500 items).
+- After a merge and deploy the server stages the files in the Agents tab as proposed candidates (`importInbox`, once per runner cycle, idempotent). Still needed before anything is public: the usual review in the Agents tab.
+- One-time setting: Settings, Actions, General, tick **Allow GitHub Actions to create and approve pull requests**.
+- The server's own scouts keep running too. Switch them off once the pull requests are flowing (`AGENTS_AUTORUN=false`, or just ignore the duplicates: the same key is stored once).
 
 ## Where we are
 
