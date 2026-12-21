@@ -1,0 +1,1331 @@
+{
+ "agent": "scout-wikidata",
+ "date": "2026-12-21",
+ "summary": "284 candidates from 300 Wikidata rows. Kept 32; 30 rejected by the checks; 222 already seen.",
+ "items": [
+  {
+   "kind": "candidate",
+   "key": "Q16011659",
+   "payload": {
+    "entity": "person",
+    "qid": "Q16011659",
+    "title": {
+     "en": "Laxmanrao Sardesai",
+     "kn": "ಲಕ್ಷ್ಮಣ ರಾವ್ ಸರ್ದೇಸಾಯಿ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q16011659",
+     "title": "Wikidata Q16011659"
+    },
+    "born": 1904,
+    "place": "Savoi Verem",
+    "coords": [
+     74.018991666,
+     15.480461111
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q142589386",
+   "payload": {
+    "entity": "person",
+    "qid": "Q142589386",
+    "title": {
+     "en": "Vaibhav Joshi",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q142589386",
+     "title": "Wikidata Q142589386"
+    },
+    "born": 1970,
+    "place": "Solapur",
+    "coords": [
+     75.901111111,
+     17.670277777
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q807098",
+   "payload": {
+    "entity": "person",
+    "qid": "Q807098",
+    "title": {
+     "en": "Baptist Mudartha",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q807098",
+     "title": "Wikidata Q807098"
+    },
+    "born": 1911,
+    "place": "Mangaluru",
+    "coords": [
+     74.8425,
+     12.871666666
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17007379",
+   "payload": {
+    "entity": "person",
+    "qid": "Q17007379",
+    "title": {
+     "en": "Khamakha Hyderabadi",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17007379",
+     "title": "Wikidata Q17007379"
+    },
+    "born": 1929,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q18089610",
+   "payload": {
+    "entity": "person",
+    "qid": "Q18089610",
+    "title": {
+     "en": "Taqi Abedi",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q18089610",
+     "title": "Wikidata Q18089610"
+    },
+    "born": 1952,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19560952",
+   "payload": {
+    "entity": "person",
+    "qid": "Q19560952",
+    "title": {
+     "en": "Gnanananda Kavi",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19560952",
+     "title": "Wikidata Q19560952"
+    },
+    "born": 1922,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19667894",
+   "payload": {
+    "entity": "person",
+    "qid": "Q19667894",
+    "title": {
+     "en": "Jameela Nishat",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19667894",
+     "title": "Wikidata Q19667894"
+    },
+    "born": 1955,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20684358",
+   "payload": {
+    "entity": "person",
+    "qid": "Q20684358",
+    "title": {
+     "en": "Suleman Khateeb",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20684358",
+     "title": "Wikidata Q20684358"
+    },
+    "born": 1922,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q56007217",
+   "payload": {
+    "entity": "person",
+    "qid": "Q56007217",
+    "title": {
+     "en": "Francis Carnac Brown",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q56007217",
+     "title": "Wikidata Q56007217"
+    },
+    "born": 1792,
+    "place": "Mahé",
+    "coords": [
+     75.536666666,
+     11.701111111
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q51489",
+   "payload": {
+    "entity": "person",
+    "qid": "Q51489",
+    "title": {
+     "en": "M. Night Shyamalan",
+     "kn": "ಮನೋಜ್ ನೈಟ್ ಶ್ಯಾಮಲನ್"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q51489",
+     "title": "Wikidata Q51489"
+    },
+    "born": 1970,
+    "place": "Mahé",
+    "coords": [
+     75.536666666,
+     11.701111111
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4765757",
+   "payload": {
+    "entity": "person",
+    "qid": "Q4765757",
+    "title": {
+     "en": "Anjana Appachana",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4765757",
+     "title": "Wikidata Q4765757"
+    },
+    "born": 1972,
+    "place": "Kodagu district",
+    "coords": [
+     75.7397,
+     12.4208
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6324136",
+   "payload": {
+    "entity": "person",
+    "qid": "Q6324136",
+    "title": {
+     "en": "K. Ullas Karanth",
+     "kn": "ಡಾ. ಕೆ. ಉಲ್ಲಾಸ ಕಾರಂತ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6324136",
+     "title": "Wikidata Q6324136"
+    },
+    "born": 1948,
+    "place": "Puttur",
+    "coords": [
+     75.22,
+     12.77
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7137087",
+   "payload": {
+    "entity": "person",
+    "qid": "Q7137087",
+    "title": {
+     "en": "Parijnanashram II",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7137087",
+     "title": "Wikidata Q7137087"
+    },
+    "born": null,
+    "place": "Kollur",
+    "coords": [
+     74.811666666,
+     13.698888888
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q16136329",
+   "payload": {
+    "entity": "person",
+    "qid": "Q16136329",
+    "title": {
+     "en": "C. K. Revathi Amma",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q16136329",
+     "title": "Wikidata Q16136329"
+    },
+    "born": 1891,
+    "place": "Thalassery",
+    "coords": [
+     75.49,
+     11.75
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q16348041",
+   "payload": {
+    "entity": "person",
+    "qid": "Q16348041",
+    "title": {
+     "en": "K. Kushalappa Gowda",
+     "kn": "ಕೋಡಿ ಕುಶಾಲಪ್ಪ ಗೌಡ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q16348041",
+     "title": "Wikidata Q16348041"
+    },
+    "born": 1931,
+    "place": "Madikeri",
+    "coords": [
+     75.733333333,
+     12.416666666
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20640931",
+   "payload": {
+    "entity": "person",
+    "qid": "Q20640931",
+    "title": {
+     "en": "N Prabhakaran",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20640931",
+     "title": "Wikidata Q20640931"
+    },
+    "born": 1952,
+    "place": "Parassinikkadavu",
+    "coords": [
+     75.40206944,
+     11.98298056
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q23059263",
+   "payload": {
+    "entity": "person",
+    "qid": "Q23059263",
+    "title": {
+     "en": "Marie Hesse",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q23059263",
+     "title": "Wikidata Q23059263"
+    },
+    "born": 1842,
+    "place": "Thalassery",
+    "coords": [
+     75.49,
+     11.75
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q25589038",
+   "payload": {
+    "entity": "person",
+    "qid": "Q25589038",
+    "title": {
+     "en": "Payyannur Kunhiraman",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q25589038",
+     "title": "Wikidata Q25589038"
+    },
+    "born": 1946,
+    "place": "Payyanur",
+    "coords": [
+     75.2,
+     12.1
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q27586997",
+   "payload": {
+    "entity": "person",
+    "qid": "Q27586997",
+    "title": {
+     "en": "T.K.D. Muzhappilangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q27586997",
+     "title": "Wikidata Q27586997"
+    },
+    "born": 1946,
+    "place": "Muzhappilangad",
+    "coords": [
+     75.45,
+     11.8
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q28545026",
+   "payload": {
+    "entity": "person",
+    "qid": "Q28545026",
+    "title": {
+     "en": "Waheeda Naseem",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q28545026",
+     "title": "Wikidata Q28545026"
+    },
+    "born": 1927,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q33296376",
+   "payload": {
+    "entity": "person",
+    "qid": "Q33296376",
+    "title": {
+     "en": "Aleem Khan Falaki",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q33296376",
+     "title": "Wikidata Q33296376"
+    },
+    "born": 1956,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q47454068",
+   "payload": {
+    "entity": "person",
+    "qid": "Q47454068",
+    "title": {
+     "en": "Shafi Bin Khalid",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q47454068",
+     "title": "Wikidata Q47454068"
+    },
+    "born": 1999,
+    "place": "Kanhileri",
+    "coords": [
+     75.5914364,
+     11.8863066
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q94944192",
+   "payload": {
+    "entity": "person",
+    "qid": "Q94944192",
+    "title": {
+     "en": "Ludwig Reinhardt",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q94944192",
+     "title": "Wikidata Q94944192"
+    },
+    "born": 1864,
+    "place": "Thalassery",
+    "coords": [
+     75.49,
+     11.75
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q96418233",
+   "payload": {
+    "entity": "person",
+    "qid": "Q96418233",
+    "title": {
+     "en": "Anna Maria Jungck [-Reinhardt]",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q96418233",
+     "title": "Wikidata Q96418233"
+    },
+    "born": 1868,
+    "place": "Thalassery",
+    "coords": [
+     75.49,
+     11.75
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97302901",
+   "payload": {
+    "entity": "person",
+    "qid": "Q97302901",
+    "title": {
+     "en": "R. Rajasree",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97302901",
+     "title": "Wikidata Q97302901"
+    },
+    "born": null,
+    "place": "Parassinikkadavu",
+    "coords": [
+     75.40206944,
+     11.98298056
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q105070540",
+   "payload": {
+    "entity": "person",
+    "qid": "Q105070540",
+    "title": {
+     "en": "Zayn al-Dīn ibn ʻAlī Muʻabbirī al-Malībārī",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q105070540",
+     "title": "Wikidata Q105070540"
+    },
+    "born": 1467,
+    "place": "Malabar",
+    "coords": [
+     75.283333333,
+     12.016666666
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q105675711",
+   "payload": {
+    "entity": "person",
+    "qid": "Q105675711",
+    "title": {
+     "en": "Prakash Nambiar",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q105675711",
+     "title": "Wikidata Q105675711"
+    },
+    "born": null,
+    "place": "Pariyaram",
+    "coords": [
+     75.332411111,
+     12.096138888
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q107555693",
+   "payload": {
+    "entity": "person",
+    "qid": "Q107555693",
+    "title": {
+     "en": "Abin Joseph",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q107555693",
+     "title": "Wikidata Q107555693"
+    },
+    "born": 1990,
+    "place": "Keezhpally",
+    "coords": [
+     75.78166667,
+     11.97333333
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q110653959",
+   "payload": {
+    "entity": "person",
+    "qid": "Q110653959",
+    "title": {
+     "en": "Sreedharan Champad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q110653959",
+     "title": "Wikidata Q110653959"
+    },
+    "born": 1938,
+    "place": "Thalassery",
+    "coords": [
+     75.49,
+     11.75
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q112604177",
+   "payload": {
+    "entity": "person",
+    "qid": "Q112604177",
+    "title": {
+     "en": "Ashok Chakravarthy Tholana",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q112604177",
+     "title": "Wikidata Q112604177"
+    },
+    "born": 1960,
+    "place": "Hyderabad",
+    "coords": [
+     78.474722222,
+     17.361666666
+    ],
+    "occupation": "poet",
+    "cluster": "people:poet",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q117468544",
+   "payload": {
+    "entity": "person",
+    "qid": "Q117468544",
+    "title": {
+     "en": "Thayat Sankaran",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q117468544",
+     "title": "Wikidata Q117468544"
+    },
+    "born": 1924,
+    "place": "Panniyannur",
+    "coords": [
+     75.552838888,
+     11.7538
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q118641028",
+   "payload": {
+    "entity": "person",
+    "qid": "Q118641028",
+    "title": {
+     "en": "Nitin Kushalappa",
+     "kn": "ನಿತಿನ್ ಕುಶಾಲಪ್ಪ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q118641028",
+     "title": "Wikidata Q118641028"
+    },
+    "born": null,
+    "place": "Virajpet",
+    "coords": [
+     75.805,
+     12.196388888
+    ],
+    "occupation": "writer",
+    "cluster": "people:writer",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "key": "Q1391321",
+   "title": "Jayachamarajendra Wadiyar",
+   "reasons": [
+    "Same name as people:person-jayachamarajendra."
+   ]
+  },
+  {
+   "key": "Q3536450",
+   "title": "K. Shivaram Karanth",
+   "reasons": [
+    "Already in the atlas (Q3536450).",
+    "Same name as people:person-ff-19."
+   ]
+  },
+  {
+   "key": "Q3595272",
+   "title": "M. Govinda Pai",
+   "reasons": [
+    "Already in the atlas (Q3595272).",
+    "Same name as author:govinda-pai."
+   ]
+  },
+  {
+   "key": "Q4834109",
+   "title": "B. M. Idinabba",
+   "reasons": [
+    "Already in the atlas (Q4834109).",
+    "Same name as people:person-ff-230."
+   ]
+  },
+  {
+   "key": "Q6323946",
+   "title": "K. S. Narasimhaswamy",
+   "reasons": [
+    "Already in the atlas (Q6323946).",
+    "Same name as author:narasimhaswamy."
+   ]
+  },
+  {
+   "key": "Q7908699",
+   "title": "Vaidehi",
+   "reasons": [
+    "Already in the atlas (Q7908699)."
+   ]
+  },
+  {
+   "key": "Q15719655",
+   "title": "Banu Mushtaq",
+   "reasons": [
+    "Already in the atlas (Q15719655).",
+    "Same name as author:banu-mushtaq."
+   ]
+  },
+  {
+   "key": "Q724089",
+   "title": "U. R. Ananthamurthy",
+   "reasons": [
+    "Already in the atlas (Q724089).",
+    "Same name as author:ur-ananthamurthy."
+   ]
+  },
+  {
+   "key": "Q2350157",
+   "title": "Purandara Dasa",
+   "reasons": [
+    "Already in the atlas (Q2350157).",
+    "Same name as author:purandara-dasa."
+   ]
+  },
+  {
+   "key": "Q3521481",
+   "title": "Sarvajna",
+   "reasons": [
+    "Same name as author:sarvajna."
+   ]
+  },
+  {
+   "key": "Q3595870",
+   "title": "V. K. Gokak",
+   "reasons": [
+    "Already in the atlas (Q3595870).",
+    "Same name as author:gokak."
+   ]
+  },
+  {
+   "key": "Q4834111",
+   "title": "B. M. Srikantaiah",
+   "reasons": [
+    "Already in the atlas (Q4834111).",
+    "Same name as author:bm-srikantaiah."
+   ]
+  },
+  {
+   "key": "Q5277920",
+   "title": "Dinakara Desai",
+   "reasons": [
+    "Already in the atlas (Q5277920).",
+    "Same name as people:person-ff-226."
+   ]
+  },
+  {
+   "key": "Q5512471",
+   "title": "G. S. Shivarudrappa",
+   "reasons": [
+    "Already in the atlas (Q5512471).",
+    "Same name as author:shivarudrappa."
+   ]
+  },
+  {
+   "key": "Q5584216",
+   "title": "Gopalakrishna Adiga",
+   "reasons": [
+    "Already in the atlas (Q5584216).",
+    "Same name as author:adiga."
+   ]
+  },
+  {
+   "key": "Q5657389",
+   "title": "Harihara",
+   "reasons": [
+    "Already in the atlas (Q5657389).",
+    "Same name as people:person-harihara."
+   ]
+  },
+  {
+   "key": "Q6360377",
+   "title": "Kanaka Dasa",
+   "reasons": [
+    "Already in the atlas (Q6360377).",
+    "Same name as author:kanaka-dasa."
+   ]
+  },
+  {
+   "key": "Q7228864",
+   "title": "Poornachandra Tejaswi",
+   "reasons": [
+    "Already in the atlas (Q7228864).",
+    "Same name as author:tejaswi."
+   ]
+  },
+  {
+   "key": "Q13158193",
+   "title": "Allama Prabhu",
+   "reasons": [
+    "Already in the atlas (Q13158193).",
+    "Same name as people:person-allama-prabhu."
+   ]
+  },
+  {
+   "key": "Q13159401",
+   "title": "T. Sunandamma",
+   "reasons": [
+    "Already in the atlas (Q13159401).",
+    "Same name as author:t-sunandamma."
+   ]
+  },
+  {
+   "key": "Q771686",
+   "title": "Basava",
+   "reasons": [
+    "Already in the atlas (Q771686)."
+   ]
+  },
+  {
+   "key": "Q1611385",
+   "title": "Adikavi Pampa",
+   "reasons": [
+    "Already in the atlas (Q1611385).",
+    "Same name as people:person-pampa."
+   ]
+  },
+  {
+   "key": "Q3595865",
+   "title": "Chandrashekhara Kambara",
+   "reasons": [
+    "Already in the atlas (Q3595865).",
+    "Same name as author:kambara."
+   ]
+  },
+  {
+   "key": "Q5203844",
+   "title": "D. V. Gundappa",
+   "reasons": [
+    "Already in the atlas (Q5203844).",
+    "Same name as people:person-dvg."
+   ]
+  },
+  {
+   "key": "Q6443521",
+   "title": "Kumara Vyasa",
+   "reasons": [
+    "Already in the atlas (Q6443521)."
+   ]
+  },
+  {
+   "key": "Q7293381",
+   "title": "Ranna",
+   "reasons": [
+    "Already in the atlas (Q7293381).",
+    "Same name as people:person-ranna."
+   ]
+  },
+  {
+   "key": "Q7499110",
+   "title": "Shishunala Sharif",
+   "reasons": [
+    "Same name as author:shishunala-sharif."
+   ]
+  },
+  {
+   "key": "Q13159219",
+   "title": "Chennaveera Kanavi",
+   "reasons": [
+    "Already in the atlas (Q13159219).",
+    "Same name as author:kanavi."
+   ]
+  },
+  {
+   "key": "Q13158971",
+   "title": "Kodagina Gowramma",
+   "reasons": [
+    "Already in the atlas (Q13158971).",
+    "Same name as author:kodagina-gowramma."
+   ]
+  },
+  {
+   "key": "Q13161431",
+   "title": "Sara Aboobacker",
+   "reasons": [
+    "Already in the atlas (Q13161431).",
+    "Same name as author:sara-aboobacker."
+   ]
+  }
+ ]
+}
