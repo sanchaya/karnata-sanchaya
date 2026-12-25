@@ -17,6 +17,7 @@ async function addReadonlyPeopleSeed(){
 }
 
 async function loadStaticPublication(){
+  if(!__ATLAS_HAS_PUBLISHED_SNAPSHOT__)return false
   try{
     const response=await fetch(`${import.meta.env.BASE_URL}data/published-atlas.json`,{headers:{Accept:'application/json'}})
     if(!response.ok||!response.headers.get('content-type')?.includes('application/json'))return false

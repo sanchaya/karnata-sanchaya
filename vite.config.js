@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const peopleSeed=readFileSync(fileURLToPath(new URL('./server/seeds/wikimedia-people-candidates.json',import.meta.url)))
@@ -36,6 +36,7 @@ const earlyDatasetPlugin={
 }
 
 export default defineConfig({
+  define: { __ATLAS_HAS_PUBLISHED_SNAPSHOT__: JSON.stringify(existsSync(new URL('./public/data/published-atlas.json',import.meta.url))) },
   plugins: [react(),peopleSeedPlugin,osmTileEndpointPlugin,earlyDatasetPlugin,cloudflareScriptOptOutPlugin],
   base: './',
   server: {

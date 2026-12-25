@@ -86,6 +86,8 @@ npm run publish:static
 
 Commit the generated publication artifacts before the Pages build. Live Admin
 edits do not appear on GitHub Pages until this approved export occurs.
+Without that export, the frontend uses the repository dataset directly.
+Sign-in and administration are handled on the live site.
 
 ## Educational institutions
 

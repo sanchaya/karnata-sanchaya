@@ -44,6 +44,13 @@ test('live application hydrates before App evaluates and public API reads MariaD
   assert.match(server,/app\.get\('\/api\/dataset'[\s\S]*latestDataset\(pool\)/)
 })
 
+test('static startup only requests an exported snapshot when it exists and skips live session lookup',async()=>{
+  const [app,runtime,vite]=await Promise.all([source('src/App.jsx'),source('src/data/runtime.js'),source('vite.config.js')])
+  assert.match(vite,/__ATLAS_HAS_PUBLISHED_SNAPSHOT__: JSON.stringify\(existsSync\(new URL\('\.\/public\/data\/published-atlas\.json'/)
+  assert.match(runtime,/if\(!__ATLAS_HAS_PUBLISHED_SNAPSHOT__\)return false[\s\S]*?fetch\(/)
+  assert.match(app,/if\(import\.meta\.env\.VITE_STATIC_DATASET==='true'\)\{setCommunityAuthChecked\(true\);return\}[^\n]*\/api\/auth\/me/)
+})
+
 test('research records and assignments have no browser persistence path',async()=>{
   const [admin,evidence,people,discovery]=await Promise.all([source('src/Admin.jsx'),source('src/EvidenceWorkflow.jsx'),source('src/PeopleExplorer.jsx'),source('src/AdminDiscoveryQueue.jsx')])
   for(const [name,value] of Object.entries({admin,evidence,people,discovery})){
