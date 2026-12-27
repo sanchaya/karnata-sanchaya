@@ -21,6 +21,7 @@ import TradeRoutesLayer, { TradeRoutesLegend } from './TradeRoutesLayer'
 import HistoricalMapLayer, { HistoricalMapLegend } from './HistoricalMapLayer'
 import { isIndiaPoint, isKarnatakaPoint, mapViewForScope, mapZoomForPoint, mapZoomForPositions, regionalPoints } from './map-focus'
 import { createShareUrlWriter, readAtlasUrlState } from './share-state'
+import { timelineCameraAction, stepTimelineYear, timelineOwnsKey } from './timeline-map-interaction'
 import { inscriptionsForMap } from './map-record-visibility'
 import { eventsForPrimaryAtlas, inscriptionsForPrimaryAtlas } from './timeline-record-visibility'
 import { compactTimelineStories } from './timeline-story-utils'
@@ -143,8 +144,19 @@ const personRoleLabel=(role,locale)=>personRoleLabels[role]?.[locale]||role.repl
 const personColorFor=person=>(person.roles||[]).map(role=>personRoleColors[role]).find(Boolean)||'#b26a22'
 const reviewedStatuses=new Set(['reviewed','verified','published'])
 const needsHumanReview=value=>!reviewedStatuses.has(typeof value==='string'?value:value?.status)
-const categoryMarkerIcon=(record,{pending=false,selected=false,color='#5361c9'}={})=>{const kind=objectKindFor(record);const size=selected?34:28;return divIcon({className:'atlas-object-marker-shell',html:`<span class="atlas-object-marker ${kind}${pending?' pending':''}${selected?' selected':''}" style="--marker-color:${color}" aria-hidden="true"><b>${objectIcon(kind)}</b></span>`,iconSize:[size,size],iconAnchor:[size/2,size/2],popupAnchor:[0,-size/2]})}
-const reviewClusterIcon=count=>divIcon({className:'review-cluster-shell',html:`<span class="review-cluster-marker" aria-hidden="true"><b>${count}</b></span>`,iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-17]})
+// React-Leaflet calls setIcon whenever the icon object changes. Reuse icons
+// whose appearance is unchanged while thousands of records are being filtered.
+const atlasMarkerIcons=new Map()
+const categoryMarkerIcon=(record,{pending=false,selected=false,color='#5361c9'}={})=>{
+  const kind=objectKindFor(record),size=selected?34:28,key=JSON.stringify([kind,pending,selected,color])
+  if(!atlasMarkerIcons.has(key))atlasMarkerIcons.set(key,divIcon({className:'atlas-object-marker-shell',html:`<span class="atlas-object-marker ${kind}${pending?' pending':''}${selected?' selected':''}" style="--marker-color:${color}" aria-hidden="true"><b>${objectIcon(kind)}</b></span>`,iconSize:[size,size],iconAnchor:[size/2,size/2],popupAnchor:[0,-size/2]}))
+  return atlasMarkerIcons.get(key)
+}
+const reviewClusterIcons=new Map()
+const reviewClusterIcon=count=>{
+  if(!reviewClusterIcons.has(count))reviewClusterIcons.set(count,divIcon({className:'review-cluster-shell',html:`<span class="review-cluster-marker" aria-hidden="true"><b>${count}</b></span>`,iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-17]}))
+  return reviewClusterIcons.get(count)
+}
 const territoryColors={'core-administered':'#4361ee','tributary-influence':'#7357a6','contested-zone':'#d28b27','temporary-occupation':'#bd4a45','campaign-reach':'#2e7d70'}
 const territoryStyles={
   'core-administered':{fillOpacity:.18,weight:1.5,dashArray:null},
@@ -389,6 +401,7 @@ const timelineStories=[
   ...heritageTimelineStories,
   ...bceResearchStories,
 ].filter(record=>Number.isFinite(record.year)).sort((a,b)=>a.year-b.year)
+const localTimelineStories=timelineStories.filter(story=>story.storyCategory!=='externalKingdoms')
 const firstTimelineStory=timelineStories.find(story=>story.coords)||timelineStories[0]
 const reviewBounds=date=>date&&Number.isFinite(date.from)?{startYear:chronologicalYear(date),endYear:date.era==='BCE'?-Number(date.to??date.from):Number(date.to??date.from)}:{startYear:null,endYear:null}
 const sourceContextFor=record=>{const citation=record.citations?.[0];const source=citation&&sourceById.get(citation.sourceId);return {sourceTitle:source?.title||null,sourceUrl:source?.url||null,sourceLocator:citation?.locator||''}}
@@ -609,34 +622,40 @@ function buildInspectorRecord(record,kind,locale,t,related={}){
   return {id:stableId,kind,name,nameAlt,typeLabel,dateLabel,description,descriptionAlt,summary,review:{status:reviewStatus,label:statusText},authority,stableId,meta,connections,evidence,actions:{viewFull:true,suggestCorrection:true}}
 }
 
-function MapViewport({scope,selectedEvent,selectedTerritory,selectedCulture,selectedWorkPosition,selectedPersonPosition,selectedInscription,selectedSearchPlace,comparisonPositions,preserveInitialMapView=false}){
+function MapViewport({scope,scopeReset,selectedEvent,selectedTerritory,selectedCulture,selectedWorkPosition,selectedPersonPosition,selectedInscription,selectedSearchPlace,comparisonPositions,comparing,preserveInitialMapView=false}){
   const map=useMap()
-  const preserveInitialView=useRef(preserveInitialMapView)
+  const previous=useRef(null)
   useEffect(()=>{
-    if(preserveInitialView.current){preserveInitialView.current=false;return}
-    const focusPosition=position=>{
-      if(!position)return
-      const targetZoom=mapZoomForPoint(position)
-      const visible=map.getBounds().contains(position)
-      const currentZoom=map.getZoom()
-      if(!visible||currentZoom<targetZoom||currentZoom>targetZoom+1.25)map.setView(position,targetZoom,{animate:true})
-    }
     const eventPositions=regionalPoints(selectedEvent?.connectionPositions?.length?selectedEvent.connectionPositions:(selectedEvent?.coords?[selectedEvent.coords]:[]))
-    const hasSelection=Boolean(selectedEvent||selectedTerritory||selectedCulture||selectedWorkPosition||selectedPersonPosition||selectedInscription||selectedSearchPlace||comparisonPositions?.length)
-    if(eventPositions.length>1) map.fitBounds(eventPositions,{padding:[45,45],maxZoom:mapZoomForPositions(eventPositions)})
-    else if(eventPositions.length===1) focusPosition(eventPositions[0])
-    else if(selectedTerritory?.positions.length) {const territory=regionalPoints(selectedTerritory.positions);map.fitBounds(territory,{padding:[45,45],maxZoom:mapZoomForPositions(territory)})}
-    else if(selectedCulture?.coords) focusPosition(selectedCulture.coords)
-    else if(selectedWorkPosition) focusPosition(selectedWorkPosition)
-    else if(selectedPersonPosition) focusPosition(selectedPersonPosition)
-    else if(selectedInscription?.coords) focusPosition(selectedInscription.coords)
-    else if(selectedSearchPlace?.coords&&selectedSearchPlace.overview) map.setView([14.7,76.2],6.35,{animate:true})
-    else if(selectedSearchPlace?.coords) focusPosition(selectedSearchPlace.coords)
-    else if(comparisonPositions?.length) map.fitBounds(regionalPoints(comparisonPositions),{padding:[45,45],maxZoom:6})
-    // A record with incomplete coordinates must never reset a user's map to a
-    // world view. Keep the current view until a researcher supplies a location.
-    else if(!hasSelection){const target=mapViewForScope(scope);map.setView(target.center,target.zoom,{animate:true})}
-  },[map,scope,selectedEvent,selectedTerritory,selectedCulture,selectedWorkPosition,selectedPersonPosition,selectedInscription,selectedSearchPlace,comparisonPositions])
+    const territory=regionalPoints(selectedTerritory?.positions)
+    const focus=eventPositions.length>1?{kind:'bounds',id:selectedEvent.id,positions:eventPositions}:
+      eventPositions.length===1?{kind:'point',id:selectedEvent.id,position:eventPositions[0]}:
+      territory.length?{kind:'bounds',id:selectedTerritory.id,positions:territory}:
+      selectedCulture?.coords?{kind:'point',id:selectedCulture.id,position:selectedCulture.coords}:
+      selectedWorkPosition?{kind:'point',position:selectedWorkPosition}:
+      selectedPersonPosition?{kind:'point',position:selectedPersonPosition}:
+      selectedInscription?.coords?{kind:'point',id:selectedInscription.id,position:selectedInscription.coords}:
+      selectedSearchPlace?.coords?{kind:selectedSearchPlace.overview?'overview':'point',position:selectedSearchPlace.coords}:null
+    const next={scope,reset:scopeReset,comparing,focusKey:focus?JSON.stringify(focus):null}
+    const action=timelineCameraAction(previous.current,next,preserveInitialMapView)
+    previous.current=next
+    if(!action)return
+    map.stop()
+    if(action==='stop')return
+    if(action==='scope'){const target=mapViewForScope(scope);map.setView(target.center,target.zoom,{animate:true});return}
+    if(action==='compare'){
+      const points=regionalPoints(comparisonPositions)
+      if(points.length)map.fitBounds(points,{padding:[45,45],maxZoom:6})
+      return
+    }
+    if(focus.kind==='bounds')map.fitBounds(focus.positions,{padding:[45,45],maxZoom:mapZoomForPositions(focus.positions)})
+    else if(focus.kind==='overview')map.setView([14.7,76.2],6.35,{animate:true})
+    else {
+      const targetZoom=mapZoomForPoint(focus.position)
+      const currentZoom=map.getZoom()
+      if(!map.getBounds().contains(focus.position)||currentZoom<targetZoom||currentZoom>targetZoom+1.25)map.setView(focus.position,targetZoom,{animate:true})
+    }
+  },[map,scope,scopeReset,selectedEvent,selectedTerritory,selectedCulture,selectedWorkPosition,selectedPersonPosition,selectedInscription,selectedSearchPlace,comparisonPositions,comparing,preserveInitialMapView])
   return null
 }
 
@@ -714,20 +733,31 @@ function Timeline({year,setYear,compareYear,setCompareYear,onPreset,t,locale}){
 function EventRail({locale,t,year,stories,selectedId,onSelect,onCategoryChange}){
   const [category,setCategory]=useState('all')
   const [query,setQuery]=useState('')
+  const track=useRef(null)
   const [expanded,setExpanded]=useState(()=>typeof window==='undefined'||!window.matchMedia('(max-width: 720px), (max-height: 820px)').matches)
   useEffect(()=>{const query=window.matchMedia('(max-width: 720px), (max-height: 820px)');const follow=event=>setExpanded(!event.matches);query.addEventListener('change',follow);return()=>query.removeEventListener('change',follow)},[])
   const timelineCategories=['all','wars','freedom','unification','political','connections','people','literature','periodicals','artifacts','inscriptions','temples','monuments','heritage','reigns','territory','externalKingdoms','culture']
   const chooseCategory=value=>{setCategory(value);onCategoryChange?.(value)}
   const needle=query.trim().toLowerCase()
-  const visibleStories=compactTimelineStories(stories.filter(story=>(category==='all'||story.storyCategory===category)&&(!needle||JSON.stringify(story).toLowerCase().includes(needle))))
+  const visibleStories=useMemo(()=>compactTimelineStories(stories.filter(story=>(category==='all'||story.storyCategory===category)&&(!needle||JSON.stringify(story).toLowerCase().includes(needle)))),[stories,category,needle])
   const isStorySelected=story=>story.id===selectedId||story.timelineGroupIds?.includes(selectedId)
   const selectedIndex=visibleStories.findIndex(isStorySelected)
+  useEffect(()=>{
+    const rail=track.current
+    if(!rail||!visibleStories.length)return
+    const nearest=visibleStories.reduce((best,story,index)=>Math.abs(story.year-year)<Math.abs(visibleStories[best].year-year)?index:best,0)
+    const target=selectedIndex>=0&&Math.abs(visibleStories[selectedIndex].year-year)<=18?selectedIndex:nearest
+    const card=rail.children[target]
+    if(!card)return
+    const bounds=rail.getBoundingClientRect(),item=card.getBoundingClientRect()
+    if(item.left<bounds.left||item.right>bounds.right)rail.scrollLeft+=item.left-bounds.left
+  },[year,visibleStories,selectedIndex,expanded])
   const primaryStory=story=>story.timelineGroupItems?.find(item=>item.id===selectedId)||story.timelineGroupItems?.[0]||story
   const moveSelection=event=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(event.key)||!visibleStories.length)return;event.preventDefault();const current=selectedIndex<0?0:selectedIndex;const next=event.key==='Home'?0:event.key==='End'?visibleStories.length-1:Math.max(0,Math.min(visibleStories.length-1,current+(['ArrowLeft','ArrowUp'].includes(event.key)?-1:1)));onSelect(primaryStory(visibleStories[next]))}
   useEffect(()=>{const handler=event=>{if(!event.target.closest?.('.event-rail')||['INPUT','SELECT','TEXTAREA'].includes(event.target.tagName))return;moveSelection(event)};window.addEventListener('keydown',handler);return()=>window.removeEventListener('keydown',handler)},[selectedIndex,visibleStories,selectedId])
   const colorFor=story=>story.storyKind==='research-candidate'?'#b06a1f':story.storyKind==='event'?(story.storyCategory==='unification'?'#8a5a2b':story.reach?connectionColors[story.connectionCategory]:eventColors[story.type]||'#785f45'):story.storyKind==='literature'?cultureColors.literature:story.storyKind==='periodical'?'#5f6796':story.storyKind==='artifact'?'#8b5aa5':story.storyKind==='person'?'#b26a22':story.storyKind==='inscription'?'#9a6b24':story.storyKind==='reign'?'#315f91':story.storyKind==='territory'?territoryColors[story.classification]:story.storyKind==='external-kingdom'?story.color:story.storyCategory==='temples'?'#a65f24':cultureColors[story.category]||'#8b5aa5'
   const labelFor=story=>story.storyKind==='research-candidate'?t.researchCandidate:story.storyKind==='event'?(story.reach?t.connectionTypes[story.connectionCategory]:t.timelineCategories[story.storyCategory]):story.storyKind==='person'?`${t.timelineCategories.people} · ${story.contributionCount}`:story.storyKind==='inscription'?`${t.timelineCategories.inscriptions} · ${primary(story.storyPolityName,locale)}`:t.timelineCategories[story.storyCategory]||t.timelineCategories.history
-  return <section className={`event-rail ${expanded?'':'is-collapsed'}`}><div className="event-rail-title"><strong>{t.timelineStories}</strong><div className="event-rail-actions">{expanded&&<label><span>{t.searchTimeline}</span><input aria-label={t.searchTimeline} value={query} onChange={event=>setQuery(event.target.value)} placeholder={t.searchTimelinePlaceholder}/></label>}<button className="event-rail-toggle" type="button" aria-expanded={expanded} aria-controls="timeline-stories-content" onClick={()=>setExpanded(value=>!value)}>{expanded?t.minimizeTimelineStories:t.showTimelineStories}<span aria-hidden="true">{expanded?'▾':'▴'}</span></button></div></div>{expanded&&<div id="timeline-stories-content"><select className="timeline-category-select" aria-label={t.timelineCategoryLabel} value={category} onChange={event=>chooseCategory(event.target.value)}>{timelineCategories.map(value=><option key={value} value={value}>{t.timelineCategories[value]}</option>)}</select><div className="timeline-filters">{timelineCategories.map(value=><button key={value} className={category===value?'active':''} onClick={()=>chooseCategory(value)}><span aria-hidden="true">{value==='all'?'':objectIcon(value==='temples'?'temple':value==='monuments'?'monument':value==='wars'?'war':value==='freedom'?'person':value==='connections'?'connection':value==='inscriptions'?'inscription':value==='people'?'person':value==='reigns'?'reign':value==='territory'||value==='externalKingdoms'?'territory':value==='periodicals'?'literature':value==='artifacts'?'artifact':value)}</span>{t.timelineCategories[value]}</button>)}</div><div className="event-track">{visibleStories.map(story=>{const kind=objectKindFor(story);const storyDate=story.date||{};const periodText=(story.storyKind==='reign'||story.storyKind==='external-kingdom')&&storyDate.to!=null?`${timelineYearLabel(storyDate.from,locale)}–${timelineYearLabel(storyDate.to,locale)}`:`${storyDate.precision==='circa'?(locale==='kn'?'ಸು. ':'c. '):''}${timelineYearLabel(story.year,locale)}`;const groupCount=story.timelineGroupCount||1;return <button key={story.timelineCardId||`${story.storyKind}-${story.id}`} data-story-category={story.storyCategory} className={`${story.storyKind} ${story.reach?'connection-event':''} ${groupCount>1?'compact-group':''} ${isStorySelected(story)?'selected':''} ${Math.abs(story.year-year)<=18?'near':''}`} onClick={()=>onSelect(primaryStory(story))} style={{'--event-color':colorFor(story)}} title={groupCount>1?story.timelineGroupItems.map(item=>primary(item.name,locale)).join(' · '):undefined}><i aria-hidden="true"><span>{objectIcon(kind)}</span></i><span>{periodText}</span><strong title={primary(story.name,locale)}>{primary(story.name,locale)}</strong>{(story.storyKind!=='research-candidate'||groupCount>1)&&<em>{story.storyKind==='research-candidate'?'':labelFor(story)}{groupCount>1?`${story.storyKind==='research-candidate'?'':' · '}+${groupCount-1}`:''}</em>}<small className="story-more" aria-hidden="true">{locale==='kn'?'ಇನ್ನಷ್ಟು ›':'More ›'}</small></button>})}{visibleStories.length===0&&<p className="timeline-empty">{t.noTimelineStories}</p>}</div></div>}</section>
+  return <section className={`event-rail ${expanded?'':'is-collapsed'}`}><div className="event-rail-title"><strong>{t.timelineStories}</strong><div className="event-rail-actions">{expanded&&<label><span>{t.searchTimeline}</span><input aria-label={t.searchTimeline} value={query} onChange={event=>setQuery(event.target.value)} placeholder={t.searchTimelinePlaceholder}/></label>}<button className="event-rail-toggle" type="button" aria-expanded={expanded} aria-controls="timeline-stories-content" onClick={()=>setExpanded(value=>!value)}>{expanded?t.minimizeTimelineStories:t.showTimelineStories}<span aria-hidden="true">{expanded?'▾':'▴'}</span></button></div></div>{expanded&&<div id="timeline-stories-content"><select className="timeline-category-select" aria-label={t.timelineCategoryLabel} value={category} onChange={event=>chooseCategory(event.target.value)}>{timelineCategories.map(value=><option key={value} value={value}>{t.timelineCategories[value]}</option>)}</select><div className="timeline-filters">{timelineCategories.map(value=><button key={value} className={category===value?'active':''} onClick={()=>chooseCategory(value)}><span aria-hidden="true">{value==='all'?'':objectIcon(value==='temples'?'temple':value==='monuments'?'monument':value==='wars'?'war':value==='freedom'?'person':value==='connections'?'connection':value==='inscriptions'?'inscription':value==='people'?'person':value==='reigns'?'reign':value==='territory'||value==='externalKingdoms'?'territory':value==='periodicals'?'literature':value==='artifacts'?'artifact':value)}</span>{t.timelineCategories[value]}</button>)}</div><div className="event-track" ref={track}>{visibleStories.map(story=>{const kind=objectKindFor(story);const storyDate=story.date||{};const periodText=(story.storyKind==='reign'||story.storyKind==='external-kingdom')&&storyDate.to!=null?`${timelineYearLabel(storyDate.from,locale)}–${timelineYearLabel(storyDate.to,locale)}`:`${storyDate.precision==='circa'?(locale==='kn'?'ಸು. ':'c. '):''}${timelineYearLabel(story.year,locale)}`;const groupCount=story.timelineGroupCount||1;return <button key={story.timelineCardId||`${story.storyKind}-${story.id}`} data-story-category={story.storyCategory} className={`${story.storyKind} ${story.reach?'connection-event':''} ${groupCount>1?'compact-group':''} ${isStorySelected(story)?'selected':''} ${Math.abs(story.year-year)<=18?'near':''}`} onClick={()=>onSelect(primaryStory(story))} style={{'--event-color':colorFor(story)}} title={groupCount>1?story.timelineGroupItems.map(item=>primary(item.name,locale)).join(' · '):undefined}><i aria-hidden="true"><span>{objectIcon(kind)}</span></i><span>{periodText}</span><strong title={primary(story.name,locale)}>{primary(story.name,locale)}</strong>{(story.storyKind!=='research-candidate'||groupCount>1)&&<em>{story.storyKind==='research-candidate'?'':labelFor(story)}{groupCount>1?`${story.storyKind==='research-candidate'?'':' · '}+${groupCount-1}`:''}</em>}<small className="story-more" aria-hidden="true">{locale==='kn'?'ಇನ್ನಷ್ಟು ›':'More ›'}</small></button>})}{visibleStories.length===0&&<p className="timeline-empty">{t.noTimelineStories}</p>}</div></div>}</section>
 }
 
 function BceResearchContext({locale,t,year,onOpenEpigraphy}){
@@ -880,7 +910,8 @@ export default function App(){
   const [embedGame]=useState(()=>{const q=new URLSearchParams(window.location.search);return q.get('embed')==='1'})
   const [locale,setLocale]=useState(()=>{const lang=new URLSearchParams(window.location.search).get('lang');return lang==='kn'||lang==='en'?lang:getInitialLocale()})
   const [year,setYear]=useState(()=>initialShareState.year??firstTimelineStory?.year??MIN_YEAR)
-  const [atlasMapView]=useState(()=>initialShareState.map||{lat:14.7,lng:76.2,zoom:6.35})
+  const lastAtlasMapView=useRef(initialShareState.map)
+  const atlasMapView=lastAtlasMapView.current||{lat:14.7,lng:76.2,zoom:6.35}
   const [mapZoom,setMapZoom]=useState(()=>initialShareState.map?.zoom||6.35)
   // Little room (narrow or short window, touch device): the key starts closed and follows the window as it is resized.
   const [mapLegendOpen,setMapLegendOpen]=useState(false)
@@ -897,6 +928,7 @@ export default function App(){
   const [selectedPeriodicalSite,setSelectedPeriodicalSite]=useState(null)
   const [selectedSearchPlace,setSelectedSearchPlace]=useState(()=>initialShareState.year==null&&!initialShareState.map&&firstTimelineStory?.coords?{coords:firstTimelineStory.coords,reviewCandidateId:firstTimelineStory.id,overview:true}:null)
   const [scope,setScope]=useState('karnataka')
+  const [scopeReset,setScopeReset]=useState(0)
   const [layers,setLayers]=useState({boundaries:false,territorialReach:false,externalKingdoms:false,polityBase:false,tradingPosts:false,tradeRoutes:false,historicalMap:false,terrain:false,dynastyAreas:true,districts:true,heritageSites:true,culture:true,periodicals:true,artifacts:true,temples:true,inscriptions:true,researchCandidates:true,events:true,people:true,modern:true})
   const [query,setQuery]=useState('')
   const [searchFilters,setSearchFilters]=useState({kind:'all',century:'all',polity:'all',language:'all',script:'all',district:'all',review:'all'})
@@ -929,16 +961,15 @@ export default function App(){
   useEffect(()=>{
     if(!mapOnlyMode)return
     const step=event=>{
-      if(['INPUT','SELECT','TEXTAREA'].includes(event.target?.tagName))return
+      if(timelineOwnsKey(event))return
       const delta=event.key==='ArrowLeft'?-10:event.key==='ArrowRight'?10:event.key==='ArrowDown'?-1:event.key==='ArrowUp'?1:0
       if(!delta)return
       event.preventDefault()
-      setYear(value=>Math.max(MIN_YEAR,Math.min(MAX_YEAR,value+delta)))
-      clearRecordDetails()
+      changeTimelineYear(stepTimelineYear(year,delta,MIN_YEAR,MAX_YEAR))
     }
     window.addEventListener('keydown',step)
     return()=>window.removeEventListener('keydown',step)
-  },[mapOnlyMode])
+  },[mapOnlyMode,year])
   const lastShareYear=useRef(year)
   const replaceShareUrl=useMemo(()=>createShareUrlWriter(),[])
   useEffect(()=>{if(lastShareYear.current===year)return;lastShareYear.current=year;if(view==='atlas')replaceShareUrl({year})},[year,view])
@@ -1005,7 +1036,7 @@ export default function App(){
   const activeTerritoryIds=new Set(activeTerritories.map(item=>item.id))
   const comparisonChanges=comparisonTerritories.filter(item=>!activeTerritoryIds.has(item.id))
   const unchangedTerritoryCount=comparisonTerritories.length-comparisonChanges.length
-  const comparisonPositions=useMemo(()=>compareYear==null?[]:[...activeTerritories,...comparisonTerritories].flatMap(item=>item.positions),[activeTerritories,comparisonTerritories,compareYear])
+  const comparisonPositions=useMemo(()=>compareYear==null?null:[...activeTerritories,...comparisonTerritories].flatMap(item=>item.positions),[activeTerritories,comparisonTerritories,compareYear])
   const activeCulture=culturalRecords.filter(item=>isCultureActive(item,year))
   const activeMapCulture=activeCulture.filter(item=>isTempleRecord(item)?layers.temples:layers.culture)
   const activePeriodicalSites=periodicalMapRecords.filter(site=>site.year==null||site.year<=year)
@@ -1028,8 +1059,16 @@ export default function App(){
   const handleAuthenticated=user=>{setCommunityUser(user);window.location.hash='account'}
   const handleLoggedOut=()=>setCommunityUser(null)
   const clearRecordDetails=()=>{setSelectedPerson(null);setSelectedWork(null);setSelectedInscription(null);setSelectedPeriodicalSite(null);setSelectedSearchPlace(null);if(window.matchMedia('(max-width: 1050px)').matches)setInspectorOpen(false)}
+  const changeTimelineYear=value=>{
+    if(value===year)return
+    setYear(value)
+    clearRecordDetails()
+    setSelectedEvent(current=>current&&Math.abs(current.year-value)>18?null:current)
+    setSelectedTerritory(current=>current&&(value<current.date.from||value>current.date.to)?null:current)
+    setSelectedCulture(current=>current&&!isCultureActive(current,value)?null:current)
+  }
   const captureFocus=()=>{lastFocusedRef.current=document.activeElement}
-  const chooseMapScope=next=>{setScope(next);setCompareYear(null);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails()}
+  const chooseMapScope=next=>{setScope(next);setScopeReset(value=>value+1);setCompareYear(null);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails()}
   const enableMapLayer=key=>setLayers(value=>value[key]?value:{...value,[key]:true})
   const coordinateTimelineCategory=category=>{if(category==='unification'){setLayers(value=>({...value,events:true,boundaries:true}));return}const layerByCategory={wars:'events',freedom:'events',political:'events',connections:'events',people:'people',inscriptions:'inscriptions',temples:'temples',monuments:'culture',heritage:'heritageSites',culture:'culture',literature:'periodicals',periodicals:'periodicals',artifacts:'artifacts',reigns:'boundaries',territory:'territorialReach',externalKingdoms:'externalKingdoms'};const layer=layerByCategory[category];if(layer)enableMapLayer(layer)}
   const chooseEvent=event=>{captureFocus();enableMapLayer('events');setSelectedEvent(event);const eventPolity=event.participants?.find(item=>item.polityId)?.polityId;if(eventPolity)setSelected(eventPolity);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails();const hasRoute=event.connectionPositions?.length>1;const isKarnataka=isKarnatakaPoint(event.coords);const isIndia=isIndiaPoint(event.coords);if(hasRoute&&event.reach?.scale==='overseas')setScope('world');else if(hasRoute&&isIndia&&!isKarnataka)setScope('india');else if(isKarnataka&&scope==='world')setScope('karnataka')}
@@ -1039,7 +1078,7 @@ export default function App(){
   const chooseInscription=item=>{enableMapLayer('inscriptions');captureFocus();setYear(item.year);setSelected(item.polityId);setSelectedInscription(item);setSelectedPerson(null);setSelectedWork(null);setSelectedSearchPlace(null);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null)}
   const choosePerson=(person,anchorYear=null)=>{captureFocus();const story=personStories.find(item=>item.id===person.id);const targetYear=Number.isFinite(anchorYear)?anchorYear:story?.year;if(Number.isFinite(targetYear))setYear(targetYear);if(person.polityId)setSelected(person.polityId);setSelectedPerson(person);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);setSelectedWork(null);setSelectedInscription(null);setSelectedSearchPlace(null)}
   const choosePersonRecord=(kind,record)=>{if(kind==='person')return choosePerson(record);if(kind==='events')return chooseEvent(record);if(kind==='works')return chooseWork(record);if(kind==='culture')return chooseCulture(record);const ruler=(record.rulerIds||[]).map(id=>personById.get(id)).find(Boolean);if(ruler)return choosePerson(ruler,record.date.from)}
-  const chooseTimelineStory=story=>{setYear(story.year);if(story.storyKind==='research-candidate'){enableMapLayer('researchCandidates');clearRecordDetails();if(story.coords)setSelectedSearchPlace({coords:story.coords,reviewCandidateId:story.id});setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);return}if(story.storyKind==='periodical'){enableMapLayer('periodicals');clearRecordDetails();setSelectedPeriodicalSite(story);setSelectedSearchPlace({coords:story.coords,periodicalSiteId:story.id});return}if(story.storyKind==='artifact'){enableMapLayer('artifacts');clearRecordDetails();setSelectedSearchPlace({coords:story.coords,artifactId:story.id});setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);return}if(story.storyKind==='external-kingdom'){enableMapLayer('externalKingdoms');setSelected(story.id);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails();if(story.contextScope==='world')setScope('world');else if(scope==='karnataka')setScope('india');return}if(story.storyKind==='event')return chooseEvent(story);if(story.storyKind==='literature')return chooseWork(story);if(story.storyKind==='person')return choosePerson(story.person);if(story.storyKind==='inscription')return chooseInscription(story);if(story.storyKind==='territory')return chooseTerritory(story);if(story.storyKind==='governance'){enableMapLayer('boundaries');setSelected(story.id);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails();setScope('karnataka');return}if(story.storyKind==='reign'){enableMapLayer('boundaries');const ruler=(story.rulerIds||[]).map(id=>personById.get(id)).find(Boolean);if(ruler)return choosePerson(ruler,story.year);setSelected(story.polityId);clearRecordDetails();setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);return}return chooseCulture(story)}
+  const chooseTimelineStory=story=>{setYear(story.year);setSelectedPeriodicalSite(null);if(story.storyKind==='research-candidate'){enableMapLayer('researchCandidates');clearRecordDetails();if(story.coords)setSelectedSearchPlace({coords:story.coords,reviewCandidateId:story.id});setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);return}if(story.storyKind==='periodical'){enableMapLayer('periodicals');clearRecordDetails();setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);setSelectedPeriodicalSite(story);setSelectedSearchPlace({coords:story.coords,periodicalSiteId:story.id});return}if(story.storyKind==='artifact'){enableMapLayer('artifacts');clearRecordDetails();setSelectedSearchPlace({coords:story.coords,artifactId:story.id});setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);return}if(story.storyKind==='external-kingdom'){enableMapLayer('externalKingdoms');setSelected(story.id);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails();if(story.contextScope==='world')setScope('world');else if(scope==='karnataka')setScope('india');return}if(story.storyKind==='event')return chooseEvent(story);if(story.storyKind==='literature')return chooseWork(story);if(story.storyKind==='person')return choosePerson(story.person);if(story.storyKind==='inscription')return chooseInscription(story);if(story.storyKind==='territory')return chooseTerritory(story);if(story.storyKind==='governance'){enableMapLayer('boundaries');setSelected(story.id);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails();setScope('karnataka');return}if(story.storyKind==='reign'){enableMapLayer('boundaries');const ruler=(story.rulerIds||[]).map(id=>personById.get(id)).find(Boolean);if(ruler)return choosePerson(ruler,story.year);setSelected(story.polityId);clearRecordDetails();setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);return}return chooseCulture(story)}
   const chooseSearchResult=result=>{
     if(result.kind==='work')return chooseWork(result.record)
     if(result.kind==='inscription')return chooseInscription(result.record)
@@ -1054,7 +1093,7 @@ export default function App(){
     if(result.year)setYear(Math.max(MIN_YEAR,Math.min(MAX_YEAR,result.year)))
     if(result.coords){setSelectedSearchPlace({coords:result.coords});if(result.coords[0]>19.5||result.coords[1]<73||result.coords[1]>81)setScope('india')}
   }
-  const returnToStateView=()=>{setScope('karnataka');setCompareYear(null);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails();requestAnimationFrame(()=>lastFocusedRef.current?.focus())}
+  const returnToStateView=()=>{setScope('karnataka');setScopeReset(value=>value+1);setCompareYear(null);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails();requestAnimationFrame(()=>lastFocusedRef.current?.focus())}
   const closeAdmin=()=>{window.location.hash='atlas';window.location.reload()}
   const navigateView=next=>{setView(next);window.location.hash=next;window.scrollTo({top:0,behavior:'smooth'})}
   const exploreNavItems=[['atlas',t.atlas],['dynasties',locale==='kn'?'ರಾಜವಂಶ ಭೂಪಟ':'Dynasty map'],['who-ruled',locale==='kn'?'ಇಲ್ಲಿ ಯಾರು ಆಳಿದರು?':'Who ruled here?'],['karnataka-history',locale==='kn'?'ಹೆಸರು ಮತ್ತು ಆಡಳಿತ':'Name and administration'],['relations',locale==='kn'?'ಜಾಗತಿಕ ಸಂಬಂಧಗಳು':'Global relations'],['globe',locale==='kn'?'ಭೂಗೋಳ':'Globe'],['trading-posts',locale==='kn'?'ಯುರೋಪಿಯನ್ ವ್ಯಾಪಾರ ನೆಲೆಗಳು':'European trading posts'],['year-sheet',locale==='kn'?'ವರ್ಷದ ಹಾಳೆ':'Year sheet'],['historical-maps',locale==='kn'?'ಐತಿಹಾಸಿಕ ನಕ್ಷೆಗಳು':'Historical maps'],['people',locale==='kn'?'ವ್ಯಕ್ತಿಗಳು':'People'],['press',locale==='kn'?'ಪತ್ರಿಕೆಗಳು':'Press'],['education',locale==='kn'?'ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು':'Education'],['freedom',locale==='kn'?'ಸ್ವಾತಂತ್ರ್ಯ ಚಳವಳಿ':'Freedom movement']]
@@ -1090,9 +1129,9 @@ export default function App(){
         <button type="button" className="panel-toggle panel-toggle-right" aria-expanded={!hiddenPanels.right} onClick={()=>togglePanel('right')} title={hiddenPanels.right?(locale==='kn'?'ವಿವರ ಫಲಕ ತೋರಿಸಿ':'Show details panel'):(locale==='kn'?'ವಿವರ ಫಲಕ ಮರೆಮಾಡಿ':'Hide details panel')}>{hiddenPanels.right?'‹':'›'}</button>
         {mapOnlyMode&&<div className="map-only-controls"><div><strong>{timelineYearLabel(year,locale)}</strong><span>{t.mapOnlyHint}</span></div><div className="map-only-scope" role="group" aria-label={t.mapScope}><button className={scope==='karnataka'?'active':''} onClick={()=>chooseMapScope('karnataka')}>{t.karnatakaView}</button><button className={scope==='india'?'active':''} onClick={()=>chooseMapScope('india')}>{t.indiaView}</button><button className={scope==='world'?'active':''} onClick={()=>chooseMapScope('world')}>{t.worldView}</button></div><details><summary>{t.mapOnlyLayers}</summary><div>{[['boundaries',t.boundaries],['territorialReach',t.territorialReach],['dynastyAreas',locale==='kn'?'ರಾಜವಂಶ ಪ್ರದೇಶಗಳು (ಅಂದಾಜು)':'Dynasty areas (approximate)'],['externalKingdoms',t.externalKingdoms],['polityBase',locale==='kn'?'ವಿಶಾಲ ಸಂದರ್ಭದ ರಾಜ್ಯಗಳು':'Wider polities'],['tradingPosts',locale==='kn'?'ಯುರೋಪಿಯನ್ ವ್ಯಾಪಾರ ನೆಲೆಗಳು':'European trading posts'],['tradeRoutes',locale==='kn'?'ಬಂದರು ಮತ್ತು ಮಾರ್ಗಗಳು':'Ports and routes'],['historicalMap',locale==='kn'?'ಹಳೆಯ ನಕ್ಷೆ (1914)':'Historic map (1914)'],['terrain',locale==='kn'?'ಭೂರೂಪ ಹಿನ್ನೆಲೆ':'Terrain background'],['events',t.events],['people',t.people],['inscriptions',t.inscriptions],['temples',t.searchKinds.templeSites],['culture',t.culturalHeritage],['artifacts',t.timelineCategories.artifacts],['researchCandidates',t.mapResearchCandidates]].map(renderMapLayerControl)}{renderReviewLayerNote()}</div></details></div>}
         <MapContainer center={[atlasMapView.lat,atlasMapView.lng]} zoom={atlasMapView.zoom} minZoom={2} scrollWheelZoom><IndiaBoundary/>
-          <MapViewport scope={scope} selectedEvent={selectedEvent} selectedTerritory={selectedTerritory} selectedCulture={selectedCulture} selectedWorkPosition={selectedWorkPosition} selectedPersonPosition={selectedPersonPosition} selectedInscription={selectedInscription} selectedSearchPlace={selectedSearchPlace} comparisonPositions={comparisonPositions} preserveInitialMapView={Boolean(initialShareState.map)}/>
+          <MapViewport scope={scope} scopeReset={scopeReset} comparing={compareYear!=null} selectedEvent={selectedEvent} selectedTerritory={selectedTerritory} selectedCulture={selectedCulture} selectedWorkPosition={selectedWorkPosition} selectedPersonPosition={selectedPersonPosition} selectedInscription={selectedInscription} selectedSearchPlace={selectedSearchPlace} comparisonPositions={comparisonPositions} preserveInitialMapView={Boolean(lastAtlasMapView.current)}/>
           <MapResizeOnMode active={mapOnlyMode}/>
-          <MapShareSync onMapMove={position=>{setMapZoom(position.zoom);if(view==='atlas')replaceShareUrl({map:position})}}/>
+          <MapShareSync onMapMove={position=>{lastAtlasMapView.current=position;setMapZoom(position.zoom);if(view==='atlas')replaceShareUrl({map:position})}}/>
           {layers.terrain?<TileLayer maxZoom={17} attribution='Map data &copy; OpenStreetMap contributors, SRTM | Style &copy; <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA)' url="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png"/>:layers.modern&&<TileLayer attribution='&copy; OpenStreetMap contributors' url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>}
           <LocalizedMapLabels locale={locale} capitalIds={activeCapitalIds} districtGeojson={districtGeojson} showDistricts={layers.districts} suppressLabels={Boolean(selectedEvent||selectedTerritory||selectedCulture||selectedPerson||selectedWork||selectedInscription||selectedSearchPlace)}/>
           {layers.historicalMap&&<HistoricalMapLayer year={year} opacity={historicalOpacity}/>}
@@ -1131,8 +1170,8 @@ export default function App(){
           <div className="map-legend-content">{layers.dynastyAreas&&<DynastyAreasLegend year={year} locale={locale}/>}{layers.polityBase&&<PolityBaseLegend year={year} locale={locale}/>}{layers.tradingPosts&&<TradingPostsLegend year={year} locale={locale}/>}{layers.tradeRoutes&&<TradeRoutesLegend year={year} locale={locale}/>}{layers.historicalMap&&<HistoricalMapLegend year={year} locale={locale} opacity={historicalOpacity} onOpacity={setHistoricalOpacity}/>}{compareYear!=null?<div className="comparison-legend"><span><i className="territory-symbol core"></i>{year}: {t.beforeLayer}</span><span><i className="territory-symbol comparison"></i>{compareYear}: {t.afterLayer}</span><span>{t.unchangedEvidence}: {unchangedTerritoryCount}</span><small>{t.comparisonHelp}</small></div>:<><span><i className="territory-symbol core"></i>{t.territoryClasses['core-administered']}</span>{layers.districts&&<><span><i className="district-symbol"></i>{t.districtBoundaries}</span><a href="https://mapservice.gov.in/mapserviceserv176/rest/services/BharatMapService_Karnataka/Admin_Boundary_District/MapServer" target="_blank" rel="noreferrer">{t.districtBoundarySource} ↗</a></>}{layers.heritageSites&&<><span><i className="dot heritage-dot"></i>{t.heritageCandidates} · {visibleHeritage.length}</span><div className="heritage-authority-legend"><b>{t.heritageAuthorityFilter}</b>{['unesco','asi','state','research'].map(tag=><span key={tag}>{t.heritageAuthorityLabels[tag]}</span>)}</div></>}{layers.territorialReach&&<><span><i className="territory-symbol influence"></i>{t.territoryClasses['tributary-influence']}</span><span><i className="territory-symbol contested"></i>{t.territoryClasses['contested-zone']}</span><span><i className="territory-symbol temporary"></i>{t.territoryClasses['temporary-occupation']}</span></>}<span><i className="dot event-dot"></i>{t.events}</span>{(layers.events||layers.researchCandidates||layers.inscriptions||layers.culture||layers.temples||layers.heritageSites)&&<span><i className="research-ring"></i>{t.pendingHumanReview}</span>}{layers.events&&<div className="connection-legend"><b>{t.historicalConnections}</b>{Object.entries(connectionColors).filter(([key])=>key!=='military'&&key!=='other').map(([key,color])=><span key={key}><i className="connection-line" style={{'--connection-color':color}}></i>{t.connectionTypes[key]}</span>)}</div>}{layers.culture&&<span><i className="dot culture-dot"></i>{t.culturalHeritage} · {activeMapCulture.filter(item=>!isTempleRecord(item)).length}</span>}{layers.temples&&<span><i className="dot culture-dot"></i>{t.searchKinds.templeSites} · {activeMapCulture.filter(isTempleRecord).length}</span>}{layers.territorialReach&&highlightedReachTerritories.length>0&&<div className="active-territories"><b>{t.activeTerritorialEvidence}</b>{highlightedReachTerritories.map(territory=><button key={territory.id} className={selectedTerritory?.id===territory.id?'active':''} onClick={()=>chooseTerritory(territory)}><i style={{background:territoryColors[territory.classification]}}></i>{primary(territory.name,locale)}</button>)}</div>}</>}</div>
         </div>
         <div className="map-bottom-stack">
-        <EventRail locale={locale} t={t} year={year} stories={layers.externalKingdoms?timelineStories:timelineStories.filter(story=>story.storyCategory!=='externalKingdoms')} selectedId={selectedEvent?.id||selectedTerritory?.id||selectedPerson?.id||selectedWork?.id||selectedInscription?.id||selectedCulture?.id||selectedPeriodicalSite?.id||selectedSearchPlace?.reviewCandidateId||selectedSearchPlace?.periodicalSiteId||selectedSearchPlace?.artifactId||selected} onSelect={chooseTimelineStory} onCategoryChange={coordinateTimelineCategory}/>
-        <Timeline year={year} setYear={value=>{setYear(value);clearRecordDetails();if(selectedEvent&&Math.abs(selectedEvent.year-value)>18)setSelectedEvent(null);if(selectedTerritory&&(value<selectedTerritory.date.from||value>selectedTerritory.date.to))setSelectedTerritory(null);if(selectedCulture&&!isCultureActive(selectedCulture,value))setSelectedCulture(null)}} compareYear={compareYear} setCompareYear={setCompareYear} onPreset={preset=>{setYear(preset.from);setCompareYear(preset.to);setScope('india');setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails()}} t={t} locale={locale}/>
+        <EventRail locale={locale} t={t} year={year} stories={layers.externalKingdoms?timelineStories:localTimelineStories} selectedId={selectedEvent?.id||selectedTerritory?.id||selectedPerson?.id||selectedWork?.id||selectedInscription?.id||selectedCulture?.id||selectedPeriodicalSite?.id||selectedSearchPlace?.reviewCandidateId||selectedSearchPlace?.periodicalSiteId||selectedSearchPlace?.artifactId||selected} onSelect={chooseTimelineStory} onCategoryChange={coordinateTimelineCategory}/>
+        <Timeline year={year} setYear={changeTimelineYear} compareYear={compareYear} setCompareYear={setCompareYear} onPreset={preset=>{setYear(preset.from);setCompareYear(preset.to);setScope('india');setScopeReset(value=>value+1);setSelectedEvent(null);setSelectedTerritory(null);setSelectedCulture(null);clearRecordDetails()}} t={t} locale={locale}/>
         </div>
       </section>
       <section className="detail-panel-stack">
