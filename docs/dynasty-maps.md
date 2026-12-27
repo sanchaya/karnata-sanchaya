@@ -253,3 +253,22 @@ every phase has a capital and in-India points; evidence grows with the year and
 a multi-phase polity keeps only its own phase; Cholas and Marathas have leads
 that are never evidence; the atlas layer, toolbar button and route exist; the
 QR file exists.
+
+
+## Home atlas timeline and map navigation
+
+The time ruler updates the displayed year immediately and batches expensive
+map/filter updates during a drag; pointer release applies the final year.
+Scrubbing changes the evidence, not the viewport. A selected story can focus
+its mapped point or route, and an explicit scope click resets the viewport.
+Clearing an expired story stops any remaining automatic camera animation but
+does not recenter. Comparison initially fits its evidence; subsequent year
+scrubbing preserves the current view. The last map position is also retained
+when returning to the atlas after opening another portal section.
+The map-only keyboard shortcuts defer to the ruler and story rail.
+
+Regression tests: `node --test tests/timeline-map-interaction.test.js`.
+For browser QA, pan/zoom, select a story, then drag forward and backward across
+its date range; verify the map remains navigable, its evidence changes and an
+explicit scope click restores the overview. Repeat in map-only mode, with a
+touch gesture, and across the BCE/CE transition.
