@@ -16,7 +16,7 @@ The project has two publication surfaces:
 
 Research leads remain visibly `needs-review`. OCR matches, approximate map
 points and reconstructed boundaries are not presented as verified evidence.
-The main timeline includes a dedicated Karnataka-unification view. The
+The main timeline includes a dedicated Karnataka-unification view. Dragging the time ruler updates historical layers without resetting a manually positioned map; selecting a timeline story or map scope still focuses the corresponding geography. The
 geography page maps source-backed parks, sanctuaries, Ramsar wetlands, the
 Nilgiri biosphere reserve and a reserved-forest research lead, plus dams, lakes and river landmarks (approximate, needs-review), while linking
 to the official Bhuvan viewer for statutory forest and protected-area
