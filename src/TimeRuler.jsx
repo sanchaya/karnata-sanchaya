@@ -1,13 +1,19 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import './time-ruler.css'
+import { createTimelineScrubber, stepTimelineYear } from './timeline-map-interaction'
 // A ruler of years: the red needle stays in the middle and the scale slides beneath it, so the year being read is always in the same place.
 // The idea and layout follow the timeline of Palimpsest (github.com/bebhuvan/Palimpsest, MIT licence, Copyright (c) 2026 Bhuvanesh); this is a fresh React version.
 const H=66,RULE=40,NUM=58
 const STEPS=[10,25,50,100,250,500]
 const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v))
-export default function TimeRuler({year,min,max,onChange,format,marks=[],eras=[],ariaLabel,onMark,locale='en'}){
-  const ref=useRef(null),drag=useRef(null)
-  const [width,setWidth]=useState(900),[dragging,setDragging]=useState(false)
+export default function TimeRuler({year:committedYear,min,max,onChange,format,marks=[],eras=[],ariaLabel,onMark,locale='en'}){
+  const ref=useRef(null),drag=useRef(null),change=useRef(onChange)
+  change.current=onChange
+  const scrubber=useMemo(()=>createTimelineScrubber(value=>change.current(value)),[])
+  const [width,setWidth]=useState(900),[draftYear,setDraftYear]=useState(null)
+  const dragging=draftYear!==null
+  const year=draftYear??committedYear
+  useEffect(()=>()=>scrubber.cancel(),[scrubber])
   useEffect(()=>{
     const el=ref.current;if(!el)return
     const watch=new ResizeObserver(()=>setWidth(el.clientWidth||900));watch.observe(el);setWidth(el.clientWidth||900)
@@ -43,22 +49,50 @@ export default function TimeRuler({year,min,max,onChange,format,marks=[],eras=[]
     return out
   },[inView,year,width])
   const bands=eras.filter(e=>e.to>=lo&&e.from<=hi).map(e=>({...e,x0:X(Math.max(e.from,lo)),x1:X(Math.min(e.to,hi))}))
-  const set=v=>onChange(clamp(Math.round(v),min,max))
-  const down=e=>{drag.current={x:e.clientX,year,moved:false};e.currentTarget.setPointerCapture(e.pointerId);setDragging(true)}
-  const move=e=>{const d=drag.current;if(!d)return;const dx=e.clientX-d.x;if(Math.abs(dx)>3)d.moved=true;set(d.year-dx/ppy)}
-  const up=e=>{const d=drag.current;drag.current=null;setDragging(false)
-    // A tap that did not drag moves the needle to the tapped year.
-    if(d&&!d.moved){const r=e.currentTarget.getBoundingClientRect();set(year+(e.clientX-r.left-cx)/ppy)}}
+  const bounded=v=>{const rounded=clamp(Math.round(v),min,max);return rounded===0&&min<0&&max>0?1:rounded}
+  const set=v=>onChange(bounded(v))
+  const down=e=>{
+    if(drag.current||e.button!==0||!e.isPrimary)return
+    drag.current={pointerId:e.pointerId,x:e.clientX,year,ppy,moved:false,last:year}
+    e.currentTarget.setPointerCapture(e.pointerId)
+    setDraftYear(year)
+  }
+  const move=e=>{
+    const d=drag.current
+    if(!d||d.pointerId!==e.pointerId)return
+    const dx=e.clientX-d.x
+    if(Math.abs(dx)>3)d.moved=true
+    if(!d.moved)return
+    const next=bounded(d.year-dx/d.ppy)
+    if(next===d.last)return
+    d.last=next
+    setDraftYear(next)
+    scrubber.push(next)
+  }
+  const finish=(e,cancelled=false)=>{
+    const d=drag.current
+    if(!d||d.pointerId!==e.pointerId)return
+    drag.current=null
+    if(!cancelled){
+      const dx=e.clientX-d.x
+      const r=e.currentTarget.getBoundingClientRect()
+      const next=d.moved||Math.abs(dx)>3?d.year-dx/d.ppy:d.year+(e.clientX-r.left-r.width/2)/d.ppy
+      scrubber.flush(bounded(next))
+    }else if(d.moved)scrubber.flush(d.last)
+    else scrubber.cancel()
+    setDraftYear(null)
+  }
   const key=e=>{
     const big=e.shiftKey?10:1,keys={ArrowLeft:-big,ArrowDown:-big,ArrowRight:big,ArrowUp:big,PageDown:-50,PageUp:50}
-    if(e.key in keys){e.preventDefault();set(year+keys[e.key])}
-    else if(e.key==='Home'){e.preventDefault();set(min)}else if(e.key==='End'){e.preventDefault();set(max)}
+    if(e.key in keys){e.preventDefault();e.stopPropagation();set(stepTimelineYear(year,keys[e.key],min,max))}
+    else if(e.key==='Home'){e.preventDefault();e.stopPropagation();set(min)}
+    else if(e.key==='End'){e.preventDefault();e.stopPropagation();set(max)}
   }
   const era=eras.find(x=>year>=x.from&&year<=x.to)
   return <div className={`time-ruler ${dragging?'dragging':''}`} ref={ref}>
     <div className="time-ruler-read"><strong>{format(year)}</strong>{era&&<span>{era.label}</span>}</div>
     <svg role="slider" tabIndex={0} aria-label={ariaLabel} aria-valuemin={min} aria-valuemax={max} aria-valuenow={year} aria-valuetext={format(year)} width="100%" height={H} viewBox={`0 0 ${width} ${H}`}
-      onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{drag.current=null;setDragging(false)}} onKeyDown={key}>
+      onPointerDown={down} onPointerMove={move} onPointerUp={e=>finish(e)} onPointerCancel={e=>finish(e,true)} onLostPointerCapture={e=>finish(e,true)} onKeyDown={key}>
       {bands.map(b=><g key={b.id}>
         {b.from>lo&&<line className="tr-edge" x1={b.x0} x2={b.x0} y1={4} y2={RULE}/>}
         {b.x1-b.x0>b.label.length*7.6+30&&<text className="tr-era" x={(b.x0+b.x1)/2} y={11} textAnchor="middle">{b.label}</text>}
