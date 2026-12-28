@@ -1,0 +1,1717 @@
+{
+ "agent": "scout-archive",
+ "date": "2026-12-28",
+ "summary": "64 new Internet Archive items in the last 8 days. Kept 63; 1 rejected by the checks; 0 already seen.",
+ "items": [
+  {
+   "kind": "candidate",
+   "key": "mpl.704.948945.kri.162",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "South Indian Of Gods And Goddesses"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.704.948945.kri.162",
+     "title": "Internet Archive mpl.704.948945.kri.162"
+    },
+    "creator": "Krishna Sastri",
+    "year": 1916,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.705.ind.3.2376",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Indian Art And Letters Vol. III No. 1 First Issue For 1929"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.705.ind.3.2376",
+     "title": "Internet Archive mpl.705.ind.3.2376"
+    },
+    "creator": null,
+    "year": 1929,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.705.ind.4.2377",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "indian Art And Letters Vol . IV No . I First Issue For 1930"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.705.ind.4.2377",
+     "title": "Internet Archive mpl.705.ind.4.2377"
+    },
+    "creator": null,
+    "year": 1930,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.705.ind.1.2374",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Indian Art And Letters Vol. i No.2 Second Issue For 1927"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.705.ind.1.2374",
+     "title": "Internet Archive mpl.705.ind.1.2374"
+    },
+    "creator": null,
+    "year": 1927,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.705.ind.1.2372",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Indian Art And Letters Vol . I No.1 May 1925"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.705.ind.1.2372",
+     "title": "Internet Archive mpl.705.ind.1.2372"
+    },
+    "creator": null,
+    "year": 1925,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kmv.india25thanniver0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "India - 25th Anniversary Of Independence Commemoration Stamp"
+    },
+    "source": {
+     "url": "https://archive.org/details/kmv.india25thanniver0000unse",
+     "title": "Internet Archive kmv.india25thanniver0000unse"
+    },
+    "creator": null,
+    "year": 1973,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kmv.indiakumaranasan0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "India - Kumaran Asan Commemoration Stamp"
+    },
+    "source": {
+     "url": "https://archive.org/details/kmv.indiakumaranasan0000unse",
+     "title": "Internet Archive kmv.indiakumaranasan0000unse"
+    },
+    "creator": null,
+    "year": 1973,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kmv.indiaswamishradd0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "India - Swami Shraddhanand Commemoration Stamp"
+    },
+    "source": {
+     "url": "https://archive.org/details/kmv.indiaswamishradd0000unse",
+     "title": "Internet Archive kmv.indiaswamishradd0000unse"
+    },
+    "creator": null,
+    "year": 1970,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kmv.indiapostagestam0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "India Postage Stamps To Commemorate Gandhi Centenary"
+    },
+    "source": {
+     "url": "https://archive.org/details/kmv.indiapostagestam0000unse",
+     "title": "Internet Archive kmv.indiapostagestam0000unse"
+    },
+    "creator": null,
+    "year": 1969,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2010000.jan.2013",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2013"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2010000.jan.2013",
+     "title": "Internet Archive lbg.flowershowjan2010000.jan.2013"
+    },
+    "creator": null,
+    "year": 2013,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kmv.indiadrbrambedka0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "India - Dr. B. R. Ambedkar Commemoration Stamp"
+    },
+    "source": {
+     "url": "https://archive.org/details/kmv.indiadrbrambedka0000unse",
+     "title": "Internet Archive kmv.indiadrbrambedka0000unse"
+    },
+    "creator": null,
+    "year": 1973,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug.2011",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2011"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug.2011",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug.2011"
+    },
+    "creator": null,
+    "year": 2011,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug.2013",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2013"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug.2013",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug.2013"
+    },
+    "creator": null,
+    "year": 2013,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2010000.jan.2017",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2017"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2010000.jan.2017",
+     "title": "Internet Archive lbg.flowershowjan2010000.jan.2017"
+    },
+    "creator": null,
+    "year": 2017,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.lalbhagpresscove0000.2022",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Lalbhag - Press Coverage - 2022"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.lalbhagpresscove0000.2022",
+     "title": "Internet Archive lbg.lalbhagpresscove0000.2022"
+    },
+    "creator": null,
+    "year": 2022,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug.2012",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2012"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug.2012",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug.2012"
+    },
+    "creator": null,
+    "year": 2012,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.yesunijavadabood0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Yesu Nijavada Boodakanu"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.yesunijavadabood0000unse",
+     "title": "Internet Archive ang.yesunijavadabood0000unse"
+    },
+    "creator": null,
+    "year": 1980,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug_2017",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2017"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug_2017",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug_2017"
+    },
+    "creator": null,
+    "year": 2017,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2000000.jan.2009",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2009"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2000000.jan.2009",
+     "title": "Internet Archive lbg.flowershowjan2000000.jan.2009"
+    },
+    "creator": null,
+    "year": 2009,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.lalbaghpresscove0000.2008",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Lalbagh - Press Coverage - 2008"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.lalbaghpresscove0000.2008",
+     "title": "Internet Archive lbg.lalbaghpresscove0000.2008"
+    },
+    "creator": null,
+    "year": 2008,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.lalbaghpresscove0000.2003",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Lalbagh Press Coverage - 2003"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.lalbaghpresscove0000.2003",
+     "title": "Internet Archive lbg.lalbaghpresscove0000.2003"
+    },
+    "creator": null,
+    "year": 2003,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug.2016",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2016"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug.2016",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug.2016"
+    },
+    "creator": null,
+    "year": 2016,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.bareeavantara0000ragh",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Baree Avantara"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.bareeavantara0000ragh",
+     "title": "Internet Archive ang.bareeavantara0000ragh"
+    },
+    "creator": "Raghusuta",
+    "year": 1962,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2020000.jan.2023",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2023"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2020000.jan.2023",
+     "title": "Internet Archive lbg.flowershowjan2020000.jan.2023"
+    },
+    "creator": null,
+    "year": 2023,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2010000.jan.2012",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2012"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2010000.jan.2012",
+     "title": "Internet Archive lbg.flowershowjan2010000.jan.2012"
+    },
+    "creator": null,
+    "year": 2012,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2000000.aug.2007",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2007"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2000000.aug.2007",
+     "title": "Internet Archive lbg.flowershowaug2000000.aug.2007"
+    },
+    "creator": null,
+    "year": 2007,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug.2018",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2018"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug.2018",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug.2018"
+    },
+    "creator": null,
+    "year": 2018,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug.2015",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2015"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug.2015",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug.2015"
+    },
+    "creator": null,
+    "year": 2015,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.ramanioct19710000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Ramani Oct 1971"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.ramanioct19710000unse",
+     "title": "Internet Archive ang.ramanioct19710000unse"
+    },
+    "creator": null,
+    "year": 1971,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2020000.jan.2020",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2020"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2020000.jan.2020",
+     "title": "Internet Archive lbg.flowershowjan2020000.jan.2020"
+    },
+    "creator": null,
+    "year": 2020,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2017"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000unse",
+     "title": "Internet Archive lbg.flowershowaug2010000unse"
+    },
+    "creator": null,
+    "year": 2017,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2010000.Jan.2018",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2018"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2010000.Jan.2018",
+     "title": "Internet Archive lbg.flowershowjan2010000.Jan.2018"
+    },
+    "creator": null,
+    "year": 2018,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2020000.aug.2022",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2022"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2020000.aug.2022",
+     "title": "Internet Archive lbg.flowershowaug2020000.aug.2022"
+    },
+    "creator": null,
+    "year": 2022,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2010000.jan.2019",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2019"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2010000.jan.2019",
+     "title": "Internet Archive lbg.flowershowjan2010000.jan.2019"
+    },
+    "creator": null,
+    "year": 2019,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2010000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2016"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2010000unse",
+     "title": "Internet Archive lbg.flowershowjan2010000unse"
+    },
+    "creator": null,
+    "year": 2016,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2020000.aug.2026",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2026"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2020000.aug.2026",
+     "title": "Internet Archive lbg.flowershowaug2020000.aug.2026"
+    },
+    "creator": null,
+    "year": 2026,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2020000.jan.2024",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2024"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2020000.jan.2024",
+     "title": "Internet Archive lbg.flowershowjan2020000.jan.2024"
+    },
+    "creator": null,
+    "year": 2024,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.lalbhagpresscove0000.2025",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Lalbhag - Press Coverage - 2025"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.lalbhagpresscove0000.2025",
+     "title": "Internet Archive lbg.lalbhagpresscove0000.2025"
+    },
+    "creator": null,
+    "year": 2025,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.705.ind.11.2384",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Indian Art And letters Second Issue For 1937 Vol . XI.,No. 2"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.705.ind.11.2384",
+     "title": "Internet Archive mpl.705.ind.11.2384"
+    },
+    "creator": "Ragini Devi",
+    "year": 1937,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.705.rup.2198",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Rupam An illustrated Quarterly Journal Of Oriental Art"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.705.rup.2198",
+     "title": "Internet Archive mpl.705.rup.2198"
+    },
+    "creator": "Ordhendra C. Gangoly",
+    "year": 1920,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "vec.007004.kannadauttararam0000cpkr",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kannada Uttara ramacharita"
+    },
+    "source": {
+     "url": "https://archive.org/details/vec.007004.kannadauttararam0000cpkr",
+     "title": "Internet Archive vec.007004.kannadauttararam0000cpkr"
+    },
+    "creator": "C. P. Krishna Kumar",
+    "year": 1984,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.dharmamattukarma0000bhoo",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Dharma Mattu Karma Artharth Manava Dharma"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.dharmamattukarma0000bhoo",
+     "title": "Internet Archive ang.dharmamattukarma0000bhoo"
+    },
+    "creator": "Bhoodana",
+    "year": 1973,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lokayatha.artha.december.2026",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Artha Magazine - December 2026"
+    },
+    "source": {
+     "url": "https://archive.org/details/lokayatha.artha.december.2026",
+     "title": "Internet Archive lokayatha.artha.december.2026"
+    },
+    "creator": "ಟಿ. ಎಸ್. ವೇಣುಗೋಪಾಲ್",
+    "year": 2026,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.sevakahaidarali0000mnmu",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sevaka-Haidarali"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.sevakahaidarali0000mnmu",
+     "title": "Internet Archive ang.sevakahaidarali0000mnmu"
+    },
+    "creator": "M. N. Murthy",
+    "year": 1964,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ksu.brnri.826.tattvaratnavali0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Tattvaratnavali"
+    },
+    "source": {
+     "url": "https://archive.org/details/ksu.brnri.826.tattvaratnavali0000unse",
+     "title": "Internet Archive ksu.brnri.826.tattvaratnavali0000unse"
+    },
+    "creator": null,
+    "year": 1912,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "vec.008334.aaydaprabandhaga0000gopa",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Aayda Prabandhagalu"
+    },
+    "source": {
+     "url": "https://archive.org/details/vec.008334.aaydaprabandhaga0000gopa",
+     "title": "Internet Archive vec.008334.aaydaprabandhaga0000gopa"
+    },
+    "creator": "Gopalakrishna",
+    "year": 1981,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.sharadeshamale0000rama",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sharade-Shamale"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.sharadeshamale0000rama",
+     "title": "Internet Archive ang.sharadeshamale0000rama"
+    },
+    "creator": "Ramatanaya",
+    "year": 1966,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.srisrichaitanyac0000prab_k3",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Srisrichaitanya-Charitavali Khand : 3"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.srisrichaitanyac0000prab_k3",
+     "title": "Internet Archive ang.srisrichaitanyac0000prab_k3"
+    },
+    "creator": "Prabhudat Bhrahmachari",
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.ugraparikshebhag0000anan_p1",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Ugraparikshe Bhaga-1"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.ugraparikshebhag0000anan_p1",
+     "title": "Internet Archive ang.ugraparikshebhag0000anan_p1"
+    },
+    "creator": "Ananda",
+    "year": 1959,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.529.3245.pil.6.1294",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "An Indian Ephemeris A.D. 700 TO A.D. 1799 Vol VI"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.529.3245.pil.6.1294",
+     "title": "Internet Archive mpl.529.3245.pil.6.1294"
+    },
+    "creator": "L. D. Swamikannu Pillai",
+    "year": 1922,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "MPL.529.3245PIL.3.1291",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "An Indian Ephemeris A.D. 1000 TO A.D. 1199 Vol III"
+    },
+    "source": {
+     "url": "https://archive.org/details/MPL.529.3245PIL.3.1291",
+     "title": "Internet Archive MPL.529.3245PIL.3.1291"
+    },
+    "creator": "L. D. Swamikannu Pillai",
+    "year": 1922,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.tur.37",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Third International Symposium On Mudbrick (adobe) Presevation"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.tur.37",
+     "title": "Internet Archive mpl.069.53.tur.37"
+    },
+    "creator": "Emre Madran",
+    "year": 1980,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2020000.jan.2026",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2026"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2020000.jan.2026",
+     "title": "Internet Archive lbg.flowershowjan2020000.jan.2026"
+    },
+    "creator": null,
+    "year": 2026,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowjan2020000.jan.2025",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Jan 2025"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowjan2020000.jan.2025",
+     "title": "Internet Archive lbg.flowershowjan2020000.jan.2025"
+    },
+    "creator": null,
+    "year": 2025,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.lalbhagpresscove0000.2023",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Lalbhag - Press Coverage - 2023"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.lalbhagpresscove0000.2023",
+     "title": "Internet Archive lbg.lalbhagpresscove0000.2023"
+    },
+    "creator": null,
+    "year": 2023,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.lalbaghpresscove0000.2017_2020_f2",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Lalbagh - Press Coverage - 2017 To 2020"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.lalbaghpresscove0000.2017_2020_f2",
+     "title": "Internet Archive lbg.lalbaghpresscove0000.2017_2020_f2"
+    },
+    "creator": null,
+    "year": 2020,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75412.cho.4241",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Select Inscription Of Bihar"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75412.cho.4241",
+     "title": "Internet Archive mpl.411.75412.cho.4241"
+    },
+    "creator": "Prof . Radha Krishna Choudhary",
+    "year": 1958,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.nagr.8386",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Copper Plate Inscriptions From Karnataka :Recent Discoveries"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.nagr.8386",
+     "title": "Internet Archive mpl.411.75487.nagr.8386"
+    },
+    "creator": "Dr. M . S . Nagaraja Rao",
+    "year": 1985,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2020000.aug.2025",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2025"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2020000.aug.2025",
+     "title": "Internet Archive lbg.flowershowaug2020000.aug.2025"
+    },
+    "creator": null,
+    "year": 2025,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "lbg.flowershowaug2010000.aug.2019",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Flower Show - Aug 2019"
+    },
+    "source": {
+     "url": "https://archive.org/details/lbg.flowershowaug2010000.aug.2019",
+     "title": "Internet Archive lbg.flowershowaug2010000.aug.2019"
+    },
+    "creator": null,
+    "year": 2019,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.011.31.548.gun.1.12170",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Catalogue of Ancient Tiglari Palm Leaf Manuscripts in India - Volume I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.011.31.548.gun.1.12170",
+     "title": "Internet Archive mpl.011.31.548.gun.1.12170"
+    },
+    "creator": "Keladi Gunda Jois",
+    "year": 1997,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.509.3all.6029",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Impact Of The Natural Sciences On Archaeology"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.509.3all.6029",
+     "title": "Internet Archive mpl.509.3all.6029"
+    },
+    "creator": "T E Allibone",
+    "year": 1970,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.ran.4.1738",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Vol. IV - Inscriptions Of Achyutaraya \"S Time"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.ran.4.1738",
+     "title": "Internet Archive mpl.411.75487.ran.4.1738"
+    },
+    "creator": "M. R. Ry., A. Ranganatha Mudaliyar Avargal",
+    "year": 1936,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "key": "mpl.411.75487.laks.11972",
+   "title": "Epigraphical Studies",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-damh-epigraphicalstud0000drbr."
+   ]
+  }
+ ]
+}
