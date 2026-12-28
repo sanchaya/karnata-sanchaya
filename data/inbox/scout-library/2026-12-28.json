@@ -1,0 +1,1724 @@
+{
+ "agent": "scout-library",
+ "date": "2026-12-28",
+ "summary": "63 candidates. karnataka epigraphy: 298 matches (JaiGyan 298, ServantsOfKnowledge 98); 10 staged from page 2 | karnataka archaeology: 719 matches (JaiGyan 719, ServantsOfKnowledge 249); 10 staged from page 2 | karnataka history: 2009 matches (JaiGyan 2009, ServantsOfKnowledge 691); 14 staged from page 2 | karnataka language: 763 matches (JaiGyan 763, ServantsOfKnowledge 134); 12 staged from page 2 | other-state epigraphy: 559 matches (JaiGyan 559, ServantsOfKnowledge 30); 9 staged from page 2 | other-state archaeology: 4066 matches (JaiGyan 4066, ServantsOfKnowledge 19); 3 staged from page 2 | other-state history: 34393 matches (JaiGyan 34392, ServantsOfKnowledge 495); 4 staged from page 2 | other-state language: 11168 matches (JaiGyan 11168, ServantsOfKnowledge 107); 2 staged from page 2 Kept 40; 23 rejected by the checks; 0 already seen.",
+ "items": [
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.367411",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Karnatak Inscriptions Vol Iii Part I"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.367411",
+     "title": "Internet Archive in.ernet.dli.2015.367411"
+    },
+    "creator": "R.s.panchamukhi",
+    "year": 1953,
+    "language": "mul",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "karnataka",
+    "states": [
+     "karnatak"
+    ],
+    "relevance": 3,
+    "downloads": 4428,
+    "cluster": "library:epigraphy-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kannadashasanaga0000drmc",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ಕನ್ನಡ ಶಾಸನಗಳ ಸಾಂಸ್ಕ್ರೃತಿಕ ಅಧ್ಯಯನ"
+    },
+    "source": {
+     "url": "https://archive.org/details/kannadashasanaga0000drmc",
+     "title": "Internet Archive kannadashasanaga0000drmc"
+    },
+    "creator": "ಡಾ. ಎಂ. ಚಿದಾನಂದಮೂರ್ತಿ",
+    "year": 1979,
+    "language": "Kan",
+    "collection": "ServantsOfKnowledge",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "karnataka",
+    "states": [
+     "ಕನ್ನಡ"
+    ],
+    "relevance": 2,
+    "downloads": 3359,
+    "cluster": "library:epigraphy-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.bengal.10689.12385",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "THE HISTORY OF VIJAYANAGAR EMPIRE VOL.1"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.bengal.10689.12385",
+     "title": "Internet Archive dli.bengal.10689.12385"
+    },
+    "creator": "GOPAL, M.H,ED.",
+    "year": 1956,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "vijayanagar",
+     "bengal"
+    ],
+    "relevance": 3,
+    "downloads": 8157,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.ernet.535406",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hisoire Detaillee Des Rois Du Carnatic"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.ernet.535406",
+     "title": "Internet Archive dli.ernet.535406"
+    },
+    "creator": "Narayanampoulle; Imprimerie Moderen, Pondichery",
+    "year": 1939,
+    "language": "por",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "carnatic",
+     "goa"
+    ],
+    "relevance": 3,
+    "downloads": 8008,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.281494",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "History Of Mysore 1399 1799 Ad Vol I"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.281494",
+     "title": "Internet Archive in.ernet.dli.2015.281494"
+    },
+    "creator": "C.hayavadana Rao",
+    "year": null,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "mysore"
+    ],
+    "relevance": 2,
+    "downloads": 7762,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "journeyfrommadra01hami",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A journey from Madras through the countries of Mysore, Canara, and Malabar"
+    },
+    "source": {
+     "url": "https://archive.org/details/journeyfrommadra01hami",
+     "title": "Internet Archive journeyfrommadra01hami"
+    },
+    "creator": "Buchanan-Hamilton, Francis, 1762-1829",
+    "year": 1807,
+    "language": null,
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "mysore",
+     "madras",
+     "malabar"
+    ],
+    "relevance": 4,
+    "downloads": 7644,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.23674",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A History Of Vijayanagar Vol.1"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.23674",
+     "title": "Internet Archive in.ernet.dli.2015.23674"
+    },
+    "creator": "Row, B. Suryanarain",
+    "year": 1905,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "vijayanagar"
+    ],
+    "relevance": 2,
+    "downloads": 7617,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.460357",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "History Of Mysore Vol. 1"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.460357",
+     "title": "Internet Archive in.ernet.dli.2015.460357"
+    },
+    "creator": "Rao, C Hayavadana",
+    "year": 1943,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "mysore"
+    ],
+    "relevance": 2,
+    "downloads": 7157,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.osmania.3063",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯ ಪ್ರಾಚೀನ ಇತಿಹಾಸ"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.osmania.3063",
+     "title": "Internet Archive dli.osmania.3063"
+    },
+    "creator": "ಎಮ್. ಗಣಪತಿರಾವ್",
+    "year": 1923,
+    "language": "kan",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "ಕನ್ನಡ"
+    ],
+    "relevance": 3,
+    "downloads": 6923,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "historyofkannada0000nara",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "History of Kannada literature: Readership Lectures"
+    },
+    "source": {
+     "url": "https://archive.org/details/historyofkannada0000nara",
+     "title": "Internet Archive historyofkannada0000nara"
+    },
+    "creator": "ಆರ್. ನರಸಿಂಹಾಚಾರ್ಯ",
+    "year": 1934,
+    "language": "kan",
+    "collection": "ServantsOfKnowledge",
+    "topics": [
+     "history",
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada",
+     "ಕನ್ನಡ"
+    ],
+    "relevance": 4,
+    "downloads": 6576,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.gov.ignca.6686",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kadamba Kula: a history of ancient and Mediaeval Karnatka"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.gov.ignca.6686",
+     "title": "Internet Archive in.gov.ignca.6686"
+    },
+    "creator": "Moraes, George M.",
+    "year": 1931,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "karnataka",
+     "karnatak",
+     "kadamba"
+    ],
+    "relevance": 4,
+    "downloads": 6476,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.480302",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The History Of The Vijayanagar Empire"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.480302",
+     "title": "Internet Archive in.ernet.dli.2015.480302"
+    },
+    "creator": "M.h. Rama Sharma",
+    "year": 1917,
+    "language": "hin",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "karnataka",
+    "states": [
+     "vijayanagar"
+    ],
+    "relevance": 2,
+    "downloads": 6287,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.language.1764",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ಹೊಸಗನ್ನಡ ವ್ಯಾಕರಣ ಛಂದಸ್ಸು ಮತ್ತು ವ್ಯಾವಹಾರಿಕ ಕನ್ನಡ"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.language.1764",
+     "title": "Internet Archive dli.language.1764"
+    },
+    "creator": "Dr T V Venkatachala Shastry; Dr. K R Ganesh; Prof. G Ashwathanarayana",
+    "year": 2014,
+    "language": "kan",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "ಕನ್ನಡ"
+    ],
+    "relevance": 3,
+    "downloads": 11449,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.ernet.287311",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Samakaleena Kannada Sanna Kathegalu"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.ernet.287311",
+     "title": "Internet Archive dli.ernet.287311"
+    },
+    "creator": null,
+    "year": 1999,
+    "language": "kan",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada"
+    ],
+    "relevance": 3,
+    "downloads": 11194,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.CiXIV80a",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A Kannaḍa-English dictionary"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.CiXIV80a",
+     "title": "Internet Archive dli.CiXIV80a"
+    },
+    "creator": "Kittel, Ferdinand",
+    "year": 1894,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada"
+    ],
+    "relevance": 2,
+    "downloads": 10787,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.gov.ignca.23507",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Telugu-English dictionary"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.gov.ignca.23507",
+     "title": "Internet Archive in.gov.ignca.23507"
+    },
+    "creator": "Sankarnarayana, P.",
+    "year": 1900,
+    "language": "English",
+    "collection": "JaiGyan",
+    "topics": [
+     "history",
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada"
+    ],
+    "relevance": 4,
+    "downloads": 10691,
+    "cluster": "library:history-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kannada-dict-vol-1",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kittel's Kannada - English Dictionary in 4 Volumes - Vol 1"
+    },
+    "source": {
+     "url": "https://archive.org/details/kannada-dict-vol-1",
+     "title": "Internet Archive kannada-dict-vol-1"
+    },
+    "creator": "Prof. M. Mariappa Bhat; Kittel, Ferdinand",
+    "year": 1894,
+    "language": "kan,eng",
+    "collection": "ServantsOfKnowledge",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada"
+    ],
+    "relevance": 2,
+    "downloads": 10054,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.127254",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Historical Grammar Of Old Kannada"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.127254",
+     "title": "Internet Archive in.ernet.dli.2015.127254"
+    },
+    "creator": "Gai,govind Swamirao",
+    "year": 1946,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada"
+    ],
+    "relevance": 2,
+    "downloads": 8333,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "bhshridharsamagra5",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ಬಿ. ಎಚ್. ಶ್ರೀಧರ ಸಮಗ್ರ ಸಾಹಿತ್ಯ ಸಂಪುಟ 5 ಅನುವಾದ 1"
+    },
+    "source": {
+     "url": "https://archive.org/details/bhshridharsamagra5",
+     "title": "Internet Archive bhshridharsamagra5"
+    },
+    "creator": "ಬಿ. ಎಚ್. ಶ್ರೀಧರ; ರಾಜಶೇಖರ ಹೆಬ್ಬಾರ",
+    "year": 2013,
+    "language": "kan",
+    "collection": "ServantsOfKnowledge",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada",
+     "ಕನ್ನಡ"
+    ],
+    "relevance": 3,
+    "downloads": 6712,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.382574",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Pathways To God In Kannada Literature"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.382574",
+     "title": "Internet Archive in.ernet.dli.2015.382574"
+    },
+    "creator": "Ranade.r.d.",
+    "year": 1960,
+    "language": "mul",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada"
+    ],
+    "relevance": 2,
+    "downloads": 6405,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.CiXIV115",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A dictionary, Canarese and English"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.CiXIV115",
+     "title": "Internet Archive dli.CiXIV115"
+    },
+    "creator": "Reeve, William; Sanderson, Daniel",
+    "year": 1858,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "kannada"
+    ],
+    "relevance": 2,
+    "downloads": 5420,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "vachana_paribhashakosha001",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ವಚನ ಪರಿಭಾಷಾಕೋಶ - ೧೫"
+    },
+    "source": {
+     "url": "https://archive.org/details/vachana_paribhashakosha001",
+     "title": "Internet Archive vachana_paribhashakosha001"
+    },
+    "creator": "ಡಾ. ಎನ್. ಜಿ. ಮಹಾದೇವಪ್ಪ",
+    "year": 1993,
+    "language": "kan",
+    "collection": "ServantsOfKnowledge",
+    "topics": [
+     "language"
+    ],
+    "region": "karnataka",
+    "states": [
+     "ಕನ್ನಡ"
+    ],
+    "relevance": 2,
+    "downloads": 5205,
+    "cluster": "library:language-karnataka",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.34625",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A Topographical List Of The Inscriptions Of The Madras Presindency (collected Till 1915) With Notes And References"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.34625",
+     "title": "Internet Archive in.ernet.dli.2015.34625"
+    },
+    "creator": "Rangacharya, V.",
+    "year": 1919,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "other-state",
+    "states": [
+     "madras"
+    ],
+    "relevance": 3,
+    "downloads": 7516,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.55089",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Inscriptions Of Bengal Vol. 3"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.55089",
+     "title": "Internet Archive in.ernet.dli.2015.55089"
+    },
+    "creator": "Majumdar, Nani Gopal, Ed.",
+    "year": 1929,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "other-state",
+    "states": [
+     "bengal"
+    ],
+    "relevance": 3,
+    "downloads": 7245,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.206690",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Indian Antiquary Vol-xxviii(1899)"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.206690",
+     "title": "Internet Archive in.ernet.dli.2015.206690"
+    },
+    "creator": "Education Society’s Press, Byculla Bombay",
+    "year": 1899,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "other-state",
+    "states": [
+     "bombay"
+    ],
+    "relevance": 2,
+    "downloads": 6962,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.149393",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Corpus Of Bengal Inscriptions Bearing On History And Civilization Of Bengal"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.149393",
+     "title": "Internet Archive in.ernet.dli.2015.149393"
+    },
+    "creator": "Maity. Sachindra Kumar",
+    "year": null,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy",
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "bengal"
+    ],
+    "relevance": 4,
+    "downloads": 6886,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.csl.6727",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Tamil and Sanskrit inscriptions with some notes on village antiquitties collected chiefly in the South of the Madras presidency"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.csl.6727",
+     "title": "Internet Archive dli.csl.6727"
+    },
+    "creator": "Burgess, Jas",
+    "year": 1886,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "other-state",
+    "states": [
+     "madras"
+    ],
+    "relevance": 3,
+    "downloads": 6709,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.207413",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Indian Antiquary Vol-xxvi(1897)"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.207413",
+     "title": "Internet Archive in.ernet.dli.2015.207413"
+    },
+    "creator": "Education Society’s Press, Byculla Bombay",
+    "year": 1897,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "other-state",
+    "states": [
+     "bombay"
+    ],
+    "relevance": 2,
+    "downloads": 6685,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.236279",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "List Of Inscriptions On Tombs Or Monuments In Madras Vol-ii (1946)"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.236279",
+     "title": "Internet Archive in.ernet.dli.2015.236279"
+    },
+    "creator": "Cotton Julian James",
+    "year": 1946,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy",
+     "archaeology"
+    ],
+    "region": "other-state",
+    "states": [
+     "madras"
+    ],
+    "relevance": 4,
+    "downloads": 6360,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.207409",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Indian Antiquary Vol-xli(1912)"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.207409",
+     "title": "Internet Archive in.ernet.dli.2015.207409"
+    },
+    "creator": "British India Press Bombay",
+    "year": 1912,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "other-state",
+    "states": [
+     "bombay"
+    ],
+    "relevance": 2,
+    "downloads": 6355,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.78738",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Indian Antiquary Vol-56"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.78738",
+     "title": "Internet Archive in.ernet.dli.2015.78738"
+    },
+    "creator": "Richard Carnac Temple ,c.i.e,bombay",
+    "year": 1927,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "epigraphy"
+    ],
+    "region": "other-state",
+    "states": [
+     "bombay"
+    ],
+    "relevance": 2,
+    "downloads": 6183,
+    "cluster": "library:epigraphy-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.56807",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "History Of Bengal Vol.2"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.56807",
+     "title": "Internet Archive in.ernet.dli.2015.56807"
+    },
+    "creator": "Sarkar, Ul-jadu-nath",
+    "year": 1948,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "bengal"
+    ],
+    "relevance": 2,
+    "downloads": 13895,
+    "cluster": "library:history-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.283945",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Tungkhungia Buranji Or A History Of Assam 1681-1826"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.283945",
+     "title": "Internet Archive in.ernet.dli.2015.283945"
+    },
+    "creator": "S.k.bhuyan",
+    "year": 1933,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "assam"
+    ],
+    "relevance": 2,
+    "downloads": 13636,
+    "cluster": "library:history-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.280747",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kashir Being A History Of Kashmir Vol. I"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.280747",
+     "title": "Internet Archive in.ernet.dli.2015.280747"
+    },
+    "creator": "G.m.d.sufi",
+    "year": 1948,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "kashmir"
+    ],
+    "relevance": 2,
+    "downloads": 11377,
+    "cluster": "library:history-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.ernet.260180",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A History Of Political Theory"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.ernet.260180",
+     "title": "Internet Archive dli.ernet.260180"
+    },
+    "creator": "Sabine George H.",
+    "year": 1937,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "kashmir"
+    ],
+    "relevance": 2,
+    "downloads": 23704,
+    "cluster": "library:history-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.pahar.3309",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The history of medieval Assam : (from the thirteenth to the seventeenth century) ; a critical and comprehensive history of Assam during the first four centuries of Ahom rule, based on original Assames"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.pahar.3309",
+     "title": "Internet Archive dli.pahar.3309"
+    },
+    "creator": "Acharyya, N. N",
+    "year": 1992,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "assam"
+    ],
+    "relevance": 2,
+    "downloads": 22656,
+    "cluster": "library:history-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.24396",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "History Of Bengal Vol. 2"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.24396",
+     "title": "Internet Archive in.ernet.dli.2015.24396"
+    },
+    "creator": "Sarkar, Jadunath, Ed.",
+    "year": 1943,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "bengal"
+    ],
+    "relevance": 2,
+    "downloads": 19574,
+    "cluster": "library:history-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "in.ernet.dli.2015.136250",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Political, Socio-economic And Cultural History Of Rajasthan, Ed. 1st"
+    },
+    "source": {
+     "url": "https://archive.org/details/in.ernet.dli.2015.136250",
+     "title": "Internet Archive in.ernet.dli.2015.136250"
+    },
+    "creator": "Phariya, N. C.",
+    "year": 1947,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "history"
+    ],
+    "region": "other-state",
+    "states": [
+     "rajasthan"
+    ],
+    "relevance": 2,
+    "downloads": 17347,
+    "cluster": "library:history-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.bengal.10689.11614",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "DICTIONARY OF NATIONAL BIOGRAPHY SUPPLEMENT VOL.1"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.bengal.10689.11614",
+     "title": "Internet Archive dli.bengal.10689.11614"
+    },
+    "creator": "RAY, N.R,ED.",
+    "year": 1986,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "other-state",
+    "states": [
+     "bengal"
+    ],
+    "relevance": 2,
+    "downloads": 24146,
+    "cluster": "library:language-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "dli.bengal.10689.11619",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "DICTIONARY OF NATIONAL BIOGRAPHY VOL.1"
+    },
+    "source": {
+     "url": "https://archive.org/details/dli.bengal.10689.11619",
+     "title": "Internet Archive dli.bengal.10689.11619"
+    },
+    "creator": "SEN, S.P,ED.",
+    "year": 1972,
+    "language": "eng",
+    "collection": "JaiGyan",
+    "topics": [
+     "language"
+    ],
+    "region": "other-state",
+    "states": [
+     "bengal"
+    ],
+    "relevance": 2,
+    "downloads": 22233,
+    "cluster": "library:language-other-state",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "key": "in.ernet.dli.2015.95713",
+   "title": "Sources Of Karnataka History,vol.1",
+   "reasons": [
+    "Same name as source:src-ff-50."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.181624",
+   "title": "Mysore Inscriptions",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-dli-csl-8894.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "epigraphia_carnatica_vol15_mysore",
+   "title": "Epigraphia Carnatica vol15 mysore",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-epigraphia-carnatica-vol15-mysore.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "dli.csl.8894",
+   "title": "Mysore inscriptions",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-dli-csl-8894.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.277420",
+   "title": "Mysore Inscriptions",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-dli-csl-8894.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.367403",
+   "title": "Epigraphia Carnatica Vol Xvi",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-ernet-dli-2015-367403.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.501538",
+   "title": "Annual Report Of The Mysore Archaeological Department, For The Year 1936",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-dli-ministry-09542.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.142571",
+   "title": "Epigraphia Carnatica Vol-iv Part-ii",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-ernet-dli-2015-125947.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.107053",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1925",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22769.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.107060",
+   "title": "Annual Report Of The Archaeological Survey Of Mysore For The Year 1910 To 1912",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22780.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.536415",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1924",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22767.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.107055",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1927",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22771.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.536417",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1927",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22771.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "dli.ministry.09579",
+   "title": "Annual report of the mysore archaeological department For the year1925",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-dli-ministry-09579.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.63134",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1929",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22774.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.530966",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1933",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-dli-ministry-09527.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.107057",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1929",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22774.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.107058",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1931",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22777.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.536412",
+   "title": "Annual Report Of The Archaeological Survey Of Mysore For The Year 1904 To 1913",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22763.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.107048",
+   "title": "Annual Report Of The Archaeological Survey Of Mysore For The Year 1904 To 1913",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22763.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.501532",
+   "title": "Annual Report Of The Mysore Archaeological Department, For The Year 1930",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-ernet-dli-2015-501532.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.536416",
+   "title": "Annual Report Of The Mysore Archaeological Department For The Year 1925",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-gov-ignca-22769.",
+    "Source already cited."
+   ]
+  },
+  {
+   "key": "in.ernet.dli.2015.358271",
+   "title": "Epigraphia Carnatica Vol Vi",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-ernet-dli-2015-358271.",
+    "Source already cited."
+   ]
+  }
+ ]
+}
