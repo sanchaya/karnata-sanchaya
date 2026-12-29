@@ -1,0 +1,9679 @@
+{
+ "agent": "scout-ports",
+ "date": "2026-12-14",
+ "summary": "286 port and fort candidates from 300 Wikidata rows. Kept 284; 2 rejected by the checks; 0 already seen.",
+ "items": [
+  {
+   "kind": "candidate",
+   "key": "Q3524002",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3524002",
+    "title": {
+     "en": "Chennai Port",
+     "kn": "ಚೆನ್ನೈ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3524002",
+     "title": "Wikidata Q3524002"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     80.2899,
+     13.08441
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5139316",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5139316",
+    "title": {
+     "en": "Cochin Port",
+     "kn": "ಕೊಚ್ಚಿ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5139316",
+     "title": "Wikidata Q5139316"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     76.26816,
+     9.96756
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5688293",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5688293",
+    "title": {
+     "en": "Hazira Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5688293",
+     "title": "Wikidata Q5688293"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.633333333,
+     21.083333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6349454",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6349454",
+    "title": {
+     "en": "Kakinada Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6349454",
+     "title": "Wikidata Q6349454"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     82.279,
+     16.975
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6434319",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6434319",
+    "title": {
+     "en": "Kottayam Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6434319",
+     "title": "Wikidata Q6434319"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     76.506433034,
+     9.558878917
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6437585",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6437585",
+    "title": {
+     "en": "Krishnapatnam Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6437585",
+     "title": "Wikidata Q6437585"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     80.11629,
+     14.25635
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7231164",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7231164",
+    "title": {
+     "en": "Port of Jakhau",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7231164",
+     "title": "Wikidata Q7231164"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     68.58333333,
+     23.23333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7231186",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7231186",
+    "title": {
+     "en": "Port of Magdalla",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7231186",
+     "title": "Wikidata Q7231186"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.65,
+     21.08
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7319042",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7319042",
+    "title": {
+     "en": "Rewas Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7319042",
+     "title": "Wikidata Q7319042"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.946571,
+     18.820661
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7425788",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7425788",
+    "title": {
+     "en": "Sassoon Docks",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7425788",
+     "title": "Wikidata Q7425788"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.82614167,
+     18.91161389
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10986919",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10986919",
+    "title": {
+     "en": "Ennore Port",
+     "kn": "ಕಾಮರಾಜರ್ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10986919",
+     "title": "Wikidata Q10986919"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     80.32683,
+     13.25164
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q12988613",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q12988613",
+    "title": {
+     "en": "V.O. Chidambaranar Port Authority",
+     "kn": "ವಿ.ಓ. ಚಿದಂಬರನಾರ್ ಬಂದರು ಪ್ರಾಧಿಕಾರ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q12988613",
+     "title": "Wikidata Q12988613"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     78.1215,
+     8.473
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q15260223",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q15260223",
+    "title": {
+     "en": "Mumbai Port",
+     "kn": "ಮುಂಬೈ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q15260223",
+     "title": "Wikidata Q15260223"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.842156,
+     18.939427
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17067699",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17067699",
+    "title": {
+     "en": "Kollam Port",
+     "kn": "ಕೊಲ್ಲಂ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17067699",
+     "title": "Wikidata Q17067699"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     76.5817127,
+     8.8777762
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17072061",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17072061",
+    "title": {
+     "en": "Nagapattinam Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17072061",
+     "title": "Wikidata Q17072061"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     79.85112,
+     10.75947
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q18359172",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q18359172",
+    "title": {
+     "en": "Vijaydurg Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q18359172",
+     "title": "Wikidata Q18359172"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     73.338028,
+     16.556194
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q21074409",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q21074409",
+    "title": {
+     "en": "Colachel Seaport",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q21074409",
+     "title": "Wikidata Q21074409"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     77.18361111,
+     8.22416667
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q23585025",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q23585025",
+    "title": {
+     "en": "Machilipatnam Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q23585025",
+     "title": "Wikidata Q23585025"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     81.230029,
+     16.2241647
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q26780951",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q26780951",
+    "title": {
+     "en": "New Mangalore",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q26780951",
+     "title": "Wikidata Q26780951"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     74.820833333,
+     12.927777777
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q34964062",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q34964062",
+    "title": {
+     "en": "Port Anson",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q34964062",
+     "title": "Wikidata Q34964062"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     92.733333333,
+     12.3
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q34965034",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q34965034",
+    "title": {
+     "en": "Port of Nhāva-Sheba",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q34965034",
+     "title": "Wikidata Q34965034"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.933333333,
+     18.95
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q34966174",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q34966174",
+    "title": {
+     "en": "Revadanda Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q34966174",
+     "title": "Wikidata Q34966174"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.916666666,
+     18.533333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q34966286",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q34966286",
+    "title": {
+     "en": "Sewri Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q34966286",
+     "title": "Wikidata Q34966286"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.85,
+     18.983333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q48734307",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q48734307",
+    "title": {
+     "en": "Victor Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q48734307",
+     "title": "Wikidata Q48734307"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     71.55888889,
+     20.97194444
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q55886132",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q55886132",
+    "title": {
+     "en": "Port Blair Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q55886132",
+     "title": "Wikidata Q55886132"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     92.731305,
+     11.67409
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q60296757",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q60296757",
+    "title": {
+     "en": "Port of Mormugao",
+     "kn": "ಮರ್ಮಗೋವ ಬಂದರು ಪ್ರಾಧಿಕಾರ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q60296757",
+     "title": "Wikidata Q60296757"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     73.8012,
+     15.4089
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111386909",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111386909",
+    "title": {
+     "en": "Panaji",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111386909",
+     "title": "Wikidata Q111386909"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     73.816666666,
+     15.5
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387008",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387008",
+    "title": {
+     "en": "Veraval Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387008",
+     "title": "Wikidata Q111387008"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     70.366666666,
+     20.9
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387009",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387009",
+    "title": {
+     "en": "Mumbai",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387009",
+     "title": "Wikidata Q111387009"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.866666666,
+     18.966666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387014",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387014",
+    "title": {
+     "en": "Azhikal",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387014",
+     "title": "Wikidata Q111387014"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     75.3,
+     11.916666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387018",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387018",
+    "title": {
+     "en": "Beypore",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387018",
+     "title": "Wikidata Q111387018"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     75.8,
+     11.166666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387021",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387021",
+    "title": {
+     "en": "Kolachel",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387021",
+     "title": "Wikidata Q111387021"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     77.25,
+     8.166666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387267",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387267",
+    "title": {
+     "en": "Pondicherry",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387267",
+     "title": "Wikidata Q111387267"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     79.833333333,
+     11.933333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387265",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387265",
+    "title": {
+     "en": "Nagappattinam",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387265",
+     "title": "Wikidata Q111387265"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     79.85,
+     10.766666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387503",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387503",
+    "title": {
+     "en": "Trivandrum",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387503",
+     "title": "Wikidata Q111387503"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     76.95,
+     8.483333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387504",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387504",
+    "title": {
+     "en": "Ratnagiri",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387504",
+     "title": "Wikidata Q111387504"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     73.283333333,
+     16.983333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q114633218",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q114633218",
+    "title": {
+     "en": "Dighi Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q114633218",
+     "title": "Wikidata Q114633218"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.968366,
+     18.2751329
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q114649340",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q114649340",
+    "title": {
+     "en": "Jaigad Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q114649340",
+     "title": "Wikidata Q114649340"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     73.2063366,
+     17.3037609
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q127061124",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q127061124",
+    "title": {
+     "en": "Ramayapatnam Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q127061124",
+     "title": "Wikidata Q127061124"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     80.0525,
+     15.019166666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q2663176",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q2663176",
+    "title": {
+     "en": "St. Angelo Fort",
+     "kn": "ಸೇಂಟ್ ಆಂಜೆಲೋ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q2663176",
+     "title": "Wikidata Q2663176"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.372435,
+     11.853781
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3296456",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3296456",
+    "title": {
+     "en": "Fortaleza da São Tomé",
+     "kn": "ಕ್ರಂಗನೂರ್ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3296456",
+     "title": "Wikidata Q3296456"
+    },
+    "place": "fort",
+    "year": 1523,
+    "coords": [
+     76.2119,
+     10.1963
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3519346",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3519346",
+    "title": {
+     "en": "Bekal Fort",
+     "kn": "ಬೇಕಲ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3519346",
+     "title": "Wikidata Q3519346"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.0336,
+     12.3929
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3520635",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3520635",
+    "title": {
+     "en": "Chandragiri Fort",
+     "kn": "ಚಂದ್ರಗಿರಿ ಕೋಟೆ, ಕೇರಳ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3520635",
+     "title": "Wikidata Q3520635"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.00325,
+     12.469444444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3522109",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3522109",
+    "title": {
+     "en": "Palakkad Fort",
+     "kn": "ಪಾಲಕ್ಕಾಡ್ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3522109",
+     "title": "Wikidata Q3522109"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.65668853,
+     10.7637251
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3523380",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3523380",
+    "title": {
+     "en": "Tellicherry Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3523380",
+     "title": "Wikidata Q3523380"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.4865445,
+     11.74816722
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3533901",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3533901",
+    "title": {
+     "en": "Udayagiri Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3533901",
+     "title": "Wikidata Q3533901"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.335083333,
+     8.242333333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3595357",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3595357",
+    "title": {
+     "en": "Pallipuram Fort",
+     "kn": "ಪಳ್ಳಿಪ್ಪುರಂ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3595357",
+     "title": "Wikidata Q3595357"
+    },
+    "place": "fort",
+    "year": 1503,
+    "coords": [
+     76.18098,
+     10.170087
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3595928",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3595928",
+    "title": {
+     "en": "Hosdurg Fort",
+     "kn": "ಹೊಸದುರ್ಗ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3595928",
+     "title": "Wikidata Q3595928"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.0947,
+     12.3091
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4752774",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4752774",
+    "title": {
+     "en": "Anchuthengu Fort",
+     "kn": "ಅಂಚುತೆಂಗು ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4752774",
+     "title": "Wikidata Q4752774"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.76448606,
+     8.662675132
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4991900",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4991900",
+    "title": {
+     "en": "Fort Aguada",
+     "kn": "ಅಗುವಾಡಾ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4991900",
+     "title": "Wikidata Q4991900"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.773647,
+     15.492288
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5269138",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5269138",
+    "title": {
+     "en": "Dharamtar",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5269138",
+     "title": "Wikidata Q5269138"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     73.0245,
+     18.7054
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5308351",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5308351",
+    "title": {
+     "en": "Droog Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5308351",
+     "title": "Wikidata Q5308351"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.82,
+     11.35
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5521085",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5521085",
+    "title": {
+     "en": "Gangavaram Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5521085",
+     "title": "Wikidata Q5521085"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     83.23333333,
+     17.61666667
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6379055",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6379055",
+    "title": {
+     "en": "Kavaledurga Fort",
+     "kn": "ಕವಲೇದುರ್ಗ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6379055",
+     "title": "Wikidata Q6379055"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.12198,
+     13.71879
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6416203",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6416203",
+    "title": {
+     "en": "Kirtania port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6416203",
+     "title": "Wikidata Q6416203"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     87.32928,
+     21.56121
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6727744",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6727744",
+    "title": {
+     "en": "Madikeri Fort",
+     "kn": "ಮಡಿಕೇರಿ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6727744",
+     "title": "Wikidata Q6727744"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.7389661,
+     12.4208474
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6873592",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6873592",
+    "title": {
+     "en": "Mirjan Fort",
+     "kn": "ಮಿರ್ಜಾನ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6873592",
+     "title": "Wikidata Q6873592"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.4175,
+     14.4888
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7155530",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7155530",
+    "title": {
+     "en": "Pavangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7155530",
+     "title": "Wikidata Q7155530"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.764,
+     11.323
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7231119",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7231119",
+    "title": {
+     "en": "Dahej port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7231119",
+     "title": "Wikidata Q7231119"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.53333333,
+     21.7
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7231171",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7231171",
+    "title": {
+     "en": "Port of Kolkata",
+     "kn": "ಕೋಲ್ಕತ್ತಾ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7231171",
+     "title": "Wikidata Q7231171"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     88.3014,
+     22.5481
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7231212",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7231212",
+    "title": {
+     "en": "Port of Navlakhi",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7231212",
+     "title": "Wikidata Q7231212"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     70.45,
+     22.96666667
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7595554",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7595554",
+    "title": {
+     "en": "St Thomas Fort",
+     "kn": "ಸೇಂಟ್ ಥಾಮಸ್ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7595554",
+     "title": "Wikidata Q7595554"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.56846644,
+     8.881608971
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7917189",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7917189",
+    "title": {
+     "en": "Vattakottai Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7917189",
+     "title": "Wikidata Q7917189"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.56490666,
+     8.125672967
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10283797",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10283797",
+    "title": {
+     "en": "Fortification of Tiswadi Island",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10283797",
+     "title": "Wikidata Q10283797"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.807166,
+     15.483464
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17380352",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17380352",
+    "title": {
+     "en": "Dugarajapatnam Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17380352",
+     "title": "Wikidata Q17380352"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     83.2786,
+     17.6983
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q18355920",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q18355920",
+    "title": {
+     "en": "Fort Emmanuel",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q18355920",
+     "title": "Wikidata Q18355920"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.239101,
+     9.9663155
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20650238",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q20650238",
+    "title": {
+     "en": "Mundra Port",
+     "kn": "ಮುಂದ್ರಾ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20650238",
+     "title": "Wikidata Q20650238"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     69.683055555,
+     22.774722222
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q22935673",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q22935673",
+    "title": {
+     "en": "Bhavnagar Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q22935673",
+     "title": "Wikidata Q22935673"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     72.09,
+     21.48
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q29053931",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q29053931",
+    "title": {
+     "en": "Haldia Dock Complex",
+     "kn": "ಹಲ್ದಿಯಾ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q29053931",
+     "title": "Wikidata Q29053931"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     88.088888888,
+     22.044722222
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q30124422",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q30124422",
+    "title": {
+     "en": "Tajpur Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q30124422",
+     "title": "Wikidata Q30124422"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     87.6101216,
+     21.6446941
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q31495432",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q31495432",
+    "title": {
+     "en": "Rayadurgam Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q31495432",
+     "title": "Wikidata Q31495432"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.8667,
+     14.7
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q56458685",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q56458685",
+    "title": {
+     "en": "Upper Aguada Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q56458685",
+     "title": "Wikidata Q56458685"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.77391891,
+     15.49224673
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q56458711",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q56458711",
+    "title": {
+     "en": "Lower Aguada Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q56458711",
+     "title": "Wikidata Q56458711"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.76665771,
+     15.49832704
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q62116002",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q62116002",
+    "title": {
+     "en": "Kulpi port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q62116002",
+     "title": "Wikidata Q62116002"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     88.225777777,
+     22.081311111
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97441092",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97441092",
+    "title": {
+     "en": "Shivappa Naik's Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97441092",
+     "title": "Wikidata Q97441092"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.03464524,
+     13.82121646
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97441101",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97441101",
+    "title": {
+     "en": "Madhugiri Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97441101",
+     "title": "Wikidata Q97441101"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.20636117,
+     13.65548961
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q102637694",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q102637694",
+    "title": {
+     "en": "Arikady Fort",
+     "kn": "ಅರಿಕಡಿ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q102637694",
+     "title": "Wikidata Q102637694"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.9393708,
+     12.6022207
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q104534046",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q104534046",
+    "title": {
+     "en": "Fort Zeeborg",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q104534046",
+     "title": "Wikidata Q104534046"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.5681,
+     8.88113
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q104534353",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q104534353",
+    "title": {
+     "en": "Fort Wilhelmus",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q104534353",
+     "title": "Wikidata Q104534353"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.0421,
+     10.5251
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q107380806",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q107380806",
+    "title": {
+     "en": "Haldia Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q107380806",
+     "title": "Wikidata Q107380806"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     88.08333,
+     22.01667
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111386490",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111386490",
+    "title": {
+     "en": "Porbandar",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111386490",
+     "title": "Wikidata Q111386490"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     69.6,
+     21.633333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111386511",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111386511",
+    "title": {
+     "en": "Bedi",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111386511",
+     "title": "Wikidata Q111386511"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     70.033333333,
+     22.516666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111386911",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111386911",
+    "title": {
+     "en": "Vadinar Terminal",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111386911",
+     "title": "Wikidata Q111386911"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     69.7,
+     22.516666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387056",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387056",
+    "title": {
+     "en": "Mandvi",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387056",
+     "title": "Wikidata Q111387056"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     69.35,
+     22.833333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387057",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387057",
+    "title": {
+     "en": "Okha",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387057",
+     "title": "Wikidata Q111387057"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     69.083333333,
+     22.466666666
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387270",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387270",
+    "title": {
+     "en": "Vishakhapatnam",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387270",
+     "title": "Wikidata Q111387270"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     83.3,
+     17.683333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q111387331",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q111387331",
+    "title": {
+     "en": "Sikka Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q111387331",
+     "title": "Wikidata Q111387331"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     69.833333333,
+     22.433333333
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q123746325",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q123746325",
+    "title": {
+     "en": "Jafrabad Port",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q123746325",
+     "title": "Wikidata Q123746325"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     71.38293,
+     20.8674
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q140077181",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q140077181",
+    "title": {
+     "en": "Dadanpatrabar Port",
+     "kn": "ದಾದನ್ಪಾತ್ರಬಾಡ್ ಬಂದರು"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q140077181",
+     "title": "Wikidata Q140077181"
+    },
+    "place": "port",
+    "year": null,
+    "coords": [
+     87.706666666,
+     21.67
+    ],
+    "cluster": "places:port",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3534110",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3534110",
+    "title": {
+     "en": "Dindigul Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3534110",
+     "title": "Wikidata Q3534110"
+    },
+    "place": "fort",
+    "year": 1605,
+    "coords": [
+     77.963055555,
+     10.360555555
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4121270",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4121270",
+    "title": {
+     "en": "Fort Tiracol",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4121270",
+     "title": "Wikidata Q4121270"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.682,
+     15.7306
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4784147",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4784147",
+    "title": {
+     "en": "Aranthangi Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4784147",
+     "title": "Wikidata Q4784147"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.9962,
+     10.1631
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4901776",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4901776",
+    "title": {
+     "en": "Bhimgad Fort",
+     "kn": "ಭೀಮಗಡ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4901776",
+     "title": "Wikidata Q4901776"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.2825,
+     15.525
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5073352",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5073352",
+    "title": {
+     "en": "Chapora Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5073352",
+     "title": "Wikidata Q5073352"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.73638889,
+     15.60611111
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5170732",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5170732",
+    "title": {
+     "en": "Corjuem Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5170732",
+     "title": "Wikidata Q5170732"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.8928,
+     15.5968
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6437519",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6437519",
+    "title": {
+     "en": "Krishnagiri Fort",
+     "kn": "ಕೃಷ್ಣದೇವರಾಯ ಪರ್ವತ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6437519",
+     "title": "Wikidata Q6437519"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.214638,
+     12.537721
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7135906",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7135906",
+    "title": {
+     "en": "Parasgad Fort",
+     "kn": "ಪರಸ್ಗಢ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7135906",
+     "title": "Wikidata Q7135906"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.11283889,
+     15.76780556
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7532312",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7532312",
+    "title": {
+     "en": "Sivaganga Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7532312",
+     "title": "Wikidata Q7532312"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.131666666,
+     10.784444444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7785352",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7785352",
+    "title": {
+     "en": "Thirumayam Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7785352",
+     "title": "Wikidata Q7785352"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.7508,
+     10.2471
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7809304",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7809304",
+    "title": {
+     "en": "Tiruchirappalli Rock Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7809304",
+     "title": "Wikidata Q7809304"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.697,
+     10.828
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7809308",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7809308",
+    "title": {
+     "en": "Tiruchirappalli Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7809308",
+     "title": "Wikidata Q7809308"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.685,
+     10.805
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10283773",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10283773",
+    "title": {
+     "en": "Alorna Fort",
+     "kn": "ಅಲೋರ್ನಾ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10283773",
+     "title": "Wikidata Q10283773"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.905388888,
+     15.700222222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10283821",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10283821",
+    "title": {
+     "en": "Fort Nanuz",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10283821",
+     "title": "Wikidata Q10283821"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.134906,
+     15.512125
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10283882",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10283882",
+    "title": {
+     "en": "Rachol Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10283882",
+     "title": "Wikidata Q10283882"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.00092,
+     15.308565
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10283885",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10283885",
+    "title": {
+     "en": "Fort Sankhali",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10283885",
+     "title": "Wikidata Q10283885"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.010048,
+     15.56413
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10284063",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10284063",
+    "title": {
+     "en": "Colvale Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10284063",
+     "title": "Wikidata Q10284063"
+    },
+    "place": "fort",
+    "year": 1635,
+    "coords": [
+     73.82972222,
+     15.61972222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10284074",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10284074",
+    "title": {
+     "en": "Fort of São Tiago of Banastarim",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10284074",
+     "title": "Wikidata Q10284074"
+    },
+    "place": "fort",
+    "year": 1635,
+    "coords": [
+     73.9565688,
+     15.4912217
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10284073",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10284073",
+    "title": {
+     "en": "Fort São Tomé de Tivim",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10284073",
+     "title": "Wikidata Q10284073"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.800556,
+     15.6325
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13119641",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13119641",
+    "title": {
+     "en": "Mansantoshgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13119641",
+     "title": "Wikidata Q13119641"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.969972222,
+     16.050388888
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13121907",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13121907",
+    "title": {
+     "en": "Samangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13121907",
+     "title": "Wikidata Q13121907"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.405158,
+     16.175716
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q15260872",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q15260872",
+    "title": {
+     "en": "Namakkal Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q15260872",
+     "title": "Wikidata Q15260872"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.166667,
+     11.233333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17986860",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17986860",
+    "title": {
+     "en": "Adoni Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17986860",
+     "title": "Wikidata Q17986860"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.276966261,
+     15.642159033
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q18479272",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q18479272",
+    "title": {
+     "en": "Ponda Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q18479272",
+     "title": "Wikidata Q18479272"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.989166666,
+     15.412777777
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19809014",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19809014",
+    "title": {
+     "en": "Purnagad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19809014",
+     "title": "Wikidata Q19809014"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.31491667,
+     16.80802778
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19810106",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19810106",
+    "title": {
+     "en": "Machindragad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19810106",
+     "title": "Wikidata Q19810106"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.268833333,
+     17.163527777
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19812310",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19812310",
+    "title": {
+     "en": "Rangana Fort",
+     "kn": "ರಂಗನ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19812310",
+     "title": "Wikidata Q19812310"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.850833333,
+     16.0775
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19899114",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19899114",
+    "title": {
+     "en": "Yashwantgad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19899114",
+     "title": "Wikidata Q19899114"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.6657,
+     15.7529
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24910495",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24910495",
+    "title": {
+     "en": "Gagangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24910495",
+     "title": "Wikidata Q24910495"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.8185,
+     16.5432
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q31379708",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q31379708",
+    "title": {
+     "en": "Thiagadurgam Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q31379708",
+     "title": "Wikidata Q31379708"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.075092862,
+     11.736849894
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q38251357",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q38251357",
+    "title": {
+     "en": "Ratnagiri Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q38251357",
+     "title": "Wikidata Q38251357"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.27027778,
+     16.99619444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q55605318",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q55605318",
+    "title": {
+     "en": "Bhagwantgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q55605318",
+     "title": "Wikidata Q55605318"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.496777777,
+     16.182472222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q55605342",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q55605342",
+    "title": {
+     "en": "Bharatgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q55605342",
+     "title": "Wikidata Q55605342"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.498666666,
+     16.171027777
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q76834627",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q76834627",
+    "title": {
+     "en": "Nargund Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q76834627",
+     "title": "Wikidata Q76834627"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.3819762,
+     15.7270983
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q76834749",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q76834749",
+    "title": {
+     "en": "Fort Wagingera",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q76834749",
+     "title": "Wikidata Q76834749"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.699166666,
+     16.522222222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q83135528",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q83135528",
+    "title": {
+     "en": "Marudupandiyan Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q83135528",
+     "title": "Wikidata Q83135528"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.656155132,
+     9.95959332
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q85756615",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q85756615",
+    "title": {
+     "en": "Devgad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q85756615",
+     "title": "Wikidata Q85756615"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.37225,
+     16.387139
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q96391524",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q96391524",
+    "title": {
+     "en": "Mahipalgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q96391524",
+     "title": "Wikidata Q96391524"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.386638888,
+     15.902472222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97142815",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97142815",
+    "title": {
+     "en": "Rangna Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97142815",
+     "title": "Wikidata Q97142815"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.844444444,
+     16.079444444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97144214",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97144214",
+    "title": {
+     "en": "Jagadevi Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97144214",
+     "title": "Wikidata Q97144214"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.315765449,
+     12.47703578
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97144423",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97144423",
+    "title": {
+     "en": "Kamuthi Kottai",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97144423",
+     "title": "Wikidata Q97144423"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.374957889,
+     9.414574865
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97144558",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97144558",
+    "title": {
+     "en": "Ruins of Kattabomman Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97144558",
+     "title": "Wikidata Q97144558"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.034269503,
+     8.933315108
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97340184",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97340184",
+    "title": {
+     "en": "Bhudargarh",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97340184",
+     "title": "Wikidata Q97340184"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.141020689,
+     16.252932679
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97481100",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97481100",
+    "title": {
+     "en": "Rayakottai Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97481100",
+     "title": "Wikidata Q97481100"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.036944444,
+     12.521388888
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q106670062",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q106670062",
+    "title": {
+     "en": "Yadgir Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q106670062",
+     "title": "Wikidata Q106670062"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.14,
+     16.766
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q107175578",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q107175578",
+    "title": {
+     "en": "Gandaulim Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q107175578",
+     "title": "Wikidata Q107175578"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.943577,
+     15.513819
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q107980299",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q107980299",
+    "title": {
+     "en": "Fort Naroa",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q107980299",
+     "title": "Wikidata Q107980299"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.922409,
+     15.53795
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q116290785",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q116290785",
+    "title": {
+     "en": "Fort Santo Estevão",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q116290785",
+     "title": "Wikidata Q116290785"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.95425,
+     15.53605
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q131303115",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q131303115",
+    "title": {
+     "en": "Badami Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q131303115",
+     "title": "Wikidata Q131303115"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.684,
+     15.923
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q468734",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q468734",
+    "title": {
+     "en": "Alamparai Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q468734",
+     "title": "Wikidata Q468734"
+    },
+    "place": "fort",
+    "year": 1735,
+    "coords": [
+     80.0101,
+     12.2659
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q1438739",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q1438739",
+    "title": {
+     "en": "Fort St. George",
+     "kn": "ಫೋರ್ಟ್ ಸೇಂಟ್ ಜಾರ್ಜ್"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q1438739",
+     "title": "Wikidata Q1438739"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.28694444,
+     13.07972222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q1883317",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q1883317",
+    "title": {
+     "en": "Madh Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q1883317",
+     "title": "Wikidata Q1883317"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.79478611,
+     19.13228333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3390913",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3390913",
+    "title": {
+     "en": "Vellore Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3390913",
+     "title": "Wikidata Q3390913"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.128333333,
+     12.920833333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3764606",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3764606",
+    "title": {
+     "en": "Kondaveedu Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3764606",
+     "title": "Wikidata Q3764606"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.2653,
+     16.2597
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3827817",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3827817",
+    "title": {
+     "en": "Khānderi Island",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3827817",
+     "title": "Wikidata Q3827817"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.8131,
+     18.7042
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5218318",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5218318",
+    "title": {
+     "en": "Worli Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5218318",
+     "title": "Wikidata Q5218318"
+    },
+    "place": "fort",
+    "year": 1675,
+    "coords": [
+     72.8166,
+     19.0238
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5266481",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5266481",
+    "title": {
+     "en": "Devanahalli Fort",
+     "kn": "ದೇವನಹಳ್ಳಿಯ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5266481",
+     "title": "Wikidata Q5266481"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.70836596,
+     13.24956863
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5471207",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5471207",
+    "title": {
+     "en": "Fort George",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5471207",
+     "title": "Wikidata Q5471207"
+    },
+    "place": "fort",
+    "year": 1769,
+    "coords": [
+     72.83759,
+     18.9409
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5471211",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5471211",
+    "title": {
+     "en": "Fort Geldria",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5471211",
+     "title": "Wikidata Q5471211"
+    },
+    "place": "fort",
+    "year": 1613,
+    "coords": [
+     80.316388888,
+     13.419444444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5472072",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5472072",
+    "title": {
+     "en": "Fort St. Anthony of Simbor",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5472072",
+     "title": "Wikidata Q5472072"
+    },
+    "place": "fort",
+    "year": 1722,
+    "coords": [
+     71.1516023,
+     20.7631565
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6428950",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6428950",
+    "title": {
+     "en": "Kondapalli Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6428950",
+     "title": "Wikidata Q6428950"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.5307,
+     16.6253
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q10283617",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q10283617",
+    "title": {
+     "en": "Moti Daman Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q10283617",
+     "title": "Wikidata Q10283617"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.83314,
+     20.40772
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q11917016",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q11917016",
+    "title": {
+     "en": "Devikottai",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q11917016",
+     "title": "Wikidata Q11917016"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.86666667,
+     11.37444444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q11964733",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q11964733",
+    "title": {
+     "en": "Fort Dansborg",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q11964733",
+     "title": "Wikidata Q11964733"
+    },
+    "place": "fort",
+    "year": 1620,
+    "coords": [
+     79.8558,
+     11.0246
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13115569",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13115569",
+    "title": {
+     "en": "Asheri Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13115569",
+     "title": "Wikidata Q13115569"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.92111111,
+     19.82041667
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q15271340",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q15271340",
+    "title": {
+     "en": "Raichur Fort",
+     "kn": "ರಾಯಚೂರು ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q15271340",
+     "title": "Wikidata Q15271340"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.37,
+     16.2
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q15698570",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q15698570",
+    "title": {
+     "en": "Gooty Fort",
+     "kn": "ಗೂಟಿ ಹಿಲ್ ಫೋರ್ಟ್"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q15698570",
+     "title": "Wikidata Q15698570"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.65030444,
+     15.11358156
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17284838",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17284838",
+    "title": {
+     "en": "Chandragiri Lower Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17284838",
+     "title": "Wikidata Q17284838"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.304786379,
+     13.582527796
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17284839",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17284839",
+    "title": {
+     "en": "Chandragiri Upper Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17284839",
+     "title": "Wikidata Q17284839"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.298114873,
+     13.587386007
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17284848",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17284848",
+    "title": {
+     "en": "Gurramkonda Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17284848",
+     "title": "Wikidata Q17284848"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.586103,
+     13.776811
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17351034",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17351034",
+    "title": {
+     "en": "Gandikota Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17351034",
+     "title": "Wikidata Q17351034"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.286325551,
+     14.813765873
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17351089",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17351089",
+    "title": {
+     "en": "Siddavatam Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17351089",
+     "title": "Wikidata Q17351089"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.9662749,
+     14.47104
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17783490",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17783490",
+    "title": {
+     "en": "Bandar Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17783490",
+     "title": "Wikidata Q17783490"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     81.149331024,
+     16.150885944
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q17986877",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q17986877",
+    "title": {
+     "en": "Konda Reddy Fort",
+     "kn": "ಕೊಂಡ ರೆಡ್ಡಿ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q17986877",
+     "title": "Wikidata Q17986877"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.048621807,
+     15.833738346
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q18170624",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q18170624",
+    "title": {
+     "en": "Udayagiri Fort",
+     "kn": "ಉದಯಗಿರಿ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q18170624",
+     "title": "Wikidata Q18170624"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.274980169,
+     14.865193172
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20056238",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q20056238",
+    "title": {
+     "en": "Saint Jeronimo's Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20056238",
+     "title": "Wikidata Q20056238"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.832133611,
+     20.413603611
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20582670",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q20582670",
+    "title": {
+     "en": "Sarjekot Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20582670",
+     "title": "Wikidata Q20582670"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.8642,
+     18.6344
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20583012",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q20583012",
+    "title": {
+     "en": "Sagargad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20583012",
+     "title": "Wikidata Q20583012"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.958916666,
+     18.656083333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q22090708",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q22090708",
+    "title": {
+     "en": "Fort Vijf Sinnen",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q22090708",
+     "title": "Wikidata Q22090708"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.8333,
+     10.75
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24906364",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24906364",
+    "title": {
+     "en": "Kenjalgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24906364",
+     "title": "Wikidata Q24906364"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.908055555,
+     18.535833333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24909257",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24909257",
+    "title": {
+     "en": "Revdanda Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24909257",
+     "title": "Wikidata Q24909257"
+    },
+    "place": "fort",
+    "year": 1524,
+    "coords": [
+     72.924679,
+     18.546867
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24950049",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24950049",
+    "title": {
+     "en": "Dronagiri Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24950049",
+     "title": "Wikidata Q24950049"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.935885,
+     18.866958
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q25568667",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q25568667",
+    "title": {
+     "en": "Siddavatam Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q25568667",
+     "title": "Wikidata Q25568667"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     78.965941666,
+     14.466422222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q56275796",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q56275796",
+    "title": {
+     "en": "Chennampalli Fort",
+     "kn": "ಚೆನ್ನಂಪಲ್ಲಿ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q56275796",
+     "title": "Wikidata Q56275796"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     77.594444444,
+     15.3025
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q65317408",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q65317408",
+    "title": {
+     "en": "Challapalli Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q65317408",
+     "title": "Wikidata Q65317408"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.929519,
+     16.115643
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97016557",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97016557",
+    "title": {
+     "en": "Bellamkonda Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97016557",
+     "title": "Wikidata Q97016557"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.007634,
+     16.497309
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97069003",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97069003",
+    "title": {
+     "en": "Dharanikota Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97069003",
+     "title": "Wikidata Q97069003"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.332594,
+     16.581206
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97144230",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97144230",
+    "title": {
+     "en": "Karunguzhi Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97144230",
+     "title": "Wikidata Q97144230"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.903009254,
+     12.528762863
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97144550",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97144550",
+    "title": {
+     "en": "Vandavasi Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97144550",
+     "title": "Wikidata Q97144550"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.134042981,
+     12.934914948
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97257371",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97257371",
+    "title": {
+     "en": "Nuzvid Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97257371",
+     "title": "Wikidata Q97257371"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.85012,
+     16.790728
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97308703",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97308703",
+    "title": {
+     "en": "Hirakota old Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97308703",
+     "title": "Wikidata Q97308703"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.86893889,
+     18.64833611
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97308722",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97308722",
+    "title": {
+     "en": "Sarja Kot",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97308722",
+     "title": "Wikidata Q97308722"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.865555555,
+     18.637777777
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q97308963",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q97308963",
+    "title": {
+     "en": "Old Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q97308963",
+     "title": "Wikidata Q97308963"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.9081,
+     18.536085
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q98601601",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q98601601",
+    "title": {
+     "en": "Fort Sadras",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q98601601",
+     "title": "Wikidata Q98601601"
+    },
+    "place": "fort",
+    "year": 1711,
+    "coords": [
+     80.163888888,
+     12.525555555
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q98871231",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q98871231",
+    "title": {
+     "en": "Vejal Kotho",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q98871231",
+     "title": "Wikidata Q98871231"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     71.045277777,
+     20.773611111
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q98871232",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q98871232",
+    "title": {
+     "en": "Shah Kotho",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q98871232",
+     "title": "Wikidata Q98871232"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     71.049722222,
+     20.775555555
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q104534038",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q104534038",
+    "title": {
+     "en": "Fort Gelderland",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q104534038",
+     "title": "Wikidata Q104534038"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     80.3163,
+     13.4194
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q138048660",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q138048660",
+    "title": {
+     "en": "Krishnagiri Fort, Gingee",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q138048660",
+     "title": "Wikidata Q138048660"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     79.405833333,
+     12.259166666
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q139807216",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q139807216",
+    "title": {
+     "en": "Mogalturu Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q139807216",
+     "title": "Wikidata Q139807216"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     81.609725,
+     16.427888
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q378531",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q378531",
+    "title": {
+     "en": "Korigad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q378531",
+     "title": "Wikidata Q378531"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.38611111,
+     18.62027778
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q2099096",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q2099096",
+    "title": {
+     "en": "Suvarnadurg Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q2099096",
+     "title": "Wikidata Q2099096"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.084448,
+     17.816874
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q2724028",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q2724028",
+    "title": {
+     "en": "Ghodbunder Fort",
+     "kn": "ಘೋಡ್ ಬಂದರ್ ಪೋರ್ಟ್"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q2724028",
+     "title": "Wikidata Q2724028"
+    },
+    "place": "fort",
+    "year": 1550,
+    "coords": [
+     72.8883,
+     19.2962
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3230299",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3230299",
+    "title": {
+     "en": "Fort Vasai",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3230299",
+     "title": "Wikidata Q3230299"
+    },
+    "place": "fort",
+    "year": 1184,
+    "coords": [
+     72.81460489,
+     19.32987469
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3633183",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3633183",
+    "title": {
+     "en": "Tikona",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3633183",
+     "title": "Wikidata Q3633183"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.5128,
+     18.6317
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3778583",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3778583",
+    "title": {
+     "en": "Arnala Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3778583",
+     "title": "Wikidata Q3778583"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.73247,
+     19.46577
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4699755",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4699755",
+    "title": {
+     "en": "Ajinkyatara Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4699755",
+     "title": "Wikidata Q4699755"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.995388888,
+     17.672361111
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4827896",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4827896",
+    "title": {
+     "en": "Avchitgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4827896",
+     "title": "Wikidata Q4827896"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.11833333,
+     18.475
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4940545",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4940545",
+    "title": {
+     "en": "Bombay Castle",
+     "kn": "ಬಾಂಬೆ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4940545",
+     "title": "Wikidata Q4940545"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.83777778,
+     18.93194444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5296013",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5296013",
+    "title": {
+     "en": "Dongri Fort",
+     "kn": "ಡೋಂಗ್ರಿ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5296013",
+     "title": "Wikidata Q5296013"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.7922,
+     19.3092806
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q5589978",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q5589978",
+    "title": {
+     "en": "Gowalkot",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q5589978",
+     "title": "Wikidata Q5589978"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.48780556,
+     17.54652778
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6123540",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6123540",
+    "title": {
+     "en": "Jaigad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6123540",
+     "title": "Wikidata Q6123540"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.22090282,
+     17.30211502
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6493909",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6493909",
+    "title": {
+     "en": "Shirgaon Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6493909",
+     "title": "Wikidata Q6493909"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.7135,
+     19.69616667
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6667935",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6667935",
+    "title": {
+     "en": "Lohagad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6667935",
+     "title": "Wikidata Q6667935"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.47640833,
+     18.70986111
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6747808",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6747808",
+    "title": {
+     "en": "Mandangad fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6747808",
+     "title": "Wikidata Q6747808"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.243611111,
+     17.979833333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7338999",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7338999",
+    "title": {
+     "en": "Riwa Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7338999",
+     "title": "Wikidata Q7338999"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.859982225,
+     19.051107746
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7402696",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7402696",
+    "title": {
+     "en": "Sajjangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7402696",
+     "title": "Wikidata Q7402696"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.91216813,
+     17.64956298
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7525357",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7525357",
+    "title": {
+     "en": "Sion Hillock Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7525357",
+     "title": "Wikidata Q7525357"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.86773,
+     19.04666
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7633748",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7633748",
+    "title": {
+     "en": "Sudhagad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7633748",
+     "title": "Wikidata Q7633748"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.32,
+     18.54
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7852984",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7852984",
+    "title": {
+     "en": "Tung Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7852984",
+     "title": "Wikidata Q7852984"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.4631,
+     18.6603
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7916886",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7916886",
+    "title": {
+     "en": "Vasota Fort",
+     "kn": "ವಸೋಟಾ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7916886",
+     "title": "Wikidata Q7916886"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.694792,
+     17.6633449
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13116668",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13116668",
+    "title": {
+     "en": "Kohoj",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13116668",
+     "title": "Wikidata Q13116668"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.9875099,
+     19.6700315
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13116997",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13116997",
+    "title": {
+     "en": "Goa Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13116997",
+     "title": "Wikidata Q13116997"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.090611,
+     17.815528
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13117917",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13117917",
+    "title": {
+     "en": "Dategad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13117917",
+     "title": "Wikidata Q13117917"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.864191,
+     17.379249
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13117922",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13117922",
+    "title": {
+     "en": "Dativare Fort",
+     "kn": "ದಾತಿವಾರ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13117922",
+     "title": "Wikidata Q13117922"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.77222,
+     19.51417
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13119026",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13119026",
+    "title": {
+     "en": "Fattegad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13119026",
+     "title": "Wikidata Q13119026"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.09061111,
+     17.81552778
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13119581",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13119581",
+    "title": {
+     "en": "Bhavangad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13119581",
+     "title": "Wikidata Q13119581"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.746639,
+     19.584278
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q14238582",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q14238582",
+    "title": {
+     "en": "Visapur Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q14238582",
+     "title": "Wikidata Q14238582"
+    },
+    "place": "fort",
+    "year": 1713,
+    "coords": [
+     73.49016667,
+     18.72173333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q15233143",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q15233143",
+    "title": {
+     "en": "Kamandurg",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q15233143",
+     "title": "Wikidata Q15233143"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.95638889,
+     19.3825
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q16893050",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q16893050",
+    "title": {
+     "en": "Kaldurg Fort",
+     "kn": "ಕಲ್ದುರ್ಗ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q16893050",
+     "title": "Wikidata Q16893050"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.817,
+     19.6913
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19805995",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19805995",
+    "title": {
+     "en": "Kurdugad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19805995",
+     "title": "Wikidata Q19805995"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.405916666,
+     18.365222222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19806079",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19806079",
+    "title": {
+     "en": "Kelve Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19806079",
+     "title": "Wikidata Q19806079"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.728278,
+     19.618083
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19807538",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19807538",
+    "title": {
+     "en": "Talagad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19807538",
+     "title": "Wikidata Q19807538"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.135553,
+     18.292475
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19809121",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19809121",
+    "title": {
+     "en": "Prachitgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19809121",
+     "title": "Wikidata Q19809121"
+    },
+    "place": "fort",
+    "year": 1404,
+    "coords": [
+     73.69027778,
+     17.22611111
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19810009",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19810009",
+    "title": {
+     "en": "Bhairavgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19810009",
+     "title": "Wikidata Q19810009"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.9580263,
+     17.545813
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19893668",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19893668",
+    "title": {
+     "en": "Fort Mangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19893668",
+     "title": "Wikidata Q19893668"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.3509,
+     18.3121
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20584295",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q20584295",
+    "title": {
+     "en": "Suamargad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20584295",
+     "title": "Wikidata Q20584295"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.511916666,
+     17.808472222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20584360",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q20584360",
+    "title": {
+     "en": "Surgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20584360",
+     "title": "Wikidata Q20584360"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.22616667,
+     18.45338889
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24884182",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24884182",
+    "title": {
+     "en": "Mrugagad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24884182",
+     "title": "Wikidata Q24884182"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.364361111,
+     18.688833333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24943477",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24943477",
+    "title": {
+     "en": "Birwadi Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24943477",
+     "title": "Wikidata Q24943477"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.04131125,
+     18.42446056
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24949391",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24949391",
+    "title": {
+     "en": "Jangali Jayagad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24949391",
+     "title": "Wikidata Q24949391"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.69377778,
+     17.45355556
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24950036",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24950036",
+    "title": {
+     "en": "Ghangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24950036",
+     "title": "Wikidata Q24950036"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.359583,
+     18.54575
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24950045",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24950045",
+    "title": {
+     "en": "Mahipatgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24950045",
+     "title": "Wikidata Q24950045"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.498722222,
+     17.838916666
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24950067",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24950067",
+    "title": {
+     "en": "Ghosalegad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24950067",
+     "title": "Wikidata Q24950067"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.09115556,
+     18.36406944
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24950082",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24950082",
+    "title": {
+     "en": "Rasalgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24950082",
+     "title": "Wikidata Q24950082"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.511555033,
+     17.764746839
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q28153959",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q28153959",
+    "title": {
+     "en": "Surat Castle",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q28153959",
+     "title": "Wikidata Q28153959"
+    },
+    "place": "fort",
+    "year": 1540,
+    "coords": [
+     72.817781944,
+     21.196266111
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q38251240",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q38251240",
+    "title": {
+     "en": "Anjanvel Fort",
+     "kn": "ಅಂಜನ್ವೇಲ್ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q38251240",
+     "title": "Wikidata Q38251240"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.15180556,
+     17.57147222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q38251261",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q38251261",
+    "title": {
+     "en": "Bankot Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q38251261",
+     "title": "Wikidata Q38251261"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.04252778,
+     17.97322222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q55603450",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q55603450",
+    "title": {
+     "en": "Akluj Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q55603450",
+     "title": "Wikidata Q55603450"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.02269444,
+     17.89419444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q60761583",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q60761583",
+    "title": {
+     "en": "Konkan Diva Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q60761583",
+     "title": "Wikidata Q60761583"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.422722222,
+     18.294222222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q119039589",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q119039589",
+    "title": {
+     "en": "Tarapur Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q119039589",
+     "title": "Wikidata Q119039589"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     72.6821,
+     19.8637
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3078248",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3078248",
+    "title": {
+     "en": "Sinhagad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3078248",
+     "title": "Wikidata Q3078248"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.75526944,
+     18.36566389
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3520074",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3520074",
+    "title": {
+     "en": "Shivneri Fort",
+     "kn": "ಶಿವನೇರಿ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3520074",
+     "title": "Wikidata Q3520074"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.85900088,
+     19.19664276
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3626515",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3626515",
+    "title": {
+     "en": "Raigad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3626515",
+     "title": "Wikidata Q3626515"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.445463,
+     18.235352
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3635161",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3635161",
+    "title": {
+     "en": "Rajmachi Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3635161",
+     "title": "Wikidata Q3635161"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.39503896,
+     18.83059701
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q3827807",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q3827807",
+    "title": {
+     "en": "Karnala Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q3827807",
+     "title": "Wikidata Q3827807"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.11805556,
+     18.88166667
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4696135",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4696135",
+    "title": {
+     "en": "Ahmednagar Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4696135",
+     "title": "Wikidata Q4696135"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.755,
+     19.095
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4866285",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4866285",
+    "title": {
+     "en": "Basavakalyana Fort",
+     "kn": "ಬಸವಕಲ್ಯಾಣ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4866285",
+     "title": "Wikidata Q4866285"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.95,
+     17.87
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4881907",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4881907",
+    "title": {
+     "en": "Belapur Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4881907",
+     "title": "Wikidata Q4881907"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.028403,
+     19.005524
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4902107",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4902107",
+    "title": {
+     "en": "Solapur Bhuikot Killa",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4902107",
+     "title": "Wikidata Q4902107"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.90213,
+     17.67447
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q4902228",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q4902228",
+    "title": {
+     "en": "Bhushangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q4902228",
+     "title": "Wikidata Q4902228"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.4063,
+     17.4648
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6203460",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6203460",
+    "title": {
+     "en": "Jivdhan",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6203460",
+     "title": "Wikidata Q6203460"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.6867189,
+     19.2774432
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6355699",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6355699",
+    "title": {
+     "en": "Kamalgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6355699",
+     "title": "Wikidata Q6355699"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.74519444,
+     17.96727778
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6433988",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6433988",
+    "title": {
+     "en": "Kothaligad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6433988",
+     "title": "Wikidata Q6433988"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.51240342,
+     18.99209614
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6741274",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6741274",
+    "title": {
+     "en": "Malanggad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6741274",
+     "title": "Wikidata Q6741274"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.178194444,
+     19.110055555
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6748699",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6748699",
+    "title": {
+     "en": "Mangalgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6748699",
+     "title": "Wikidata Q6748699"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.579361111,
+     18.051527777
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q6965545",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q6965545",
+    "title": {
+     "en": "Narayangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q6965545",
+     "title": "Wikidata Q6965545"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.033659303,
+     19.115069012
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7504205",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7504205",
+    "title": {
+     "en": "Shrivardhan Fort",
+     "kn": "ಶ್ರೀವರ್ಧನ್ ಕೋಟೆ"
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7504205",
+     "title": "Wikidata Q7504205"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.3957048,
+     18.8251413
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q7825964",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q7825964",
+    "title": {
+     "en": "Torna Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q7825964",
+     "title": "Wikidata Q7825964"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.6227,
+     18.2761
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q12941801",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q12941801",
+    "title": {
+     "en": "Lingana Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q12941801",
+     "title": "Wikidata Q12941801"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.5019,
+     18.2531
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13115923",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13115923",
+    "title": {
+     "en": "Irshalgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13115923",
+     "title": "Wikidata Q13115923"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.232031,
+     18.933568
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13117071",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13117071",
+    "title": {
+     "en": "Chandragad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13117071",
+     "title": "Wikidata Q13117071"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.61917137,
+     18.00155577
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13117799",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13117799",
+    "title": {
+     "en": "Tungi fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13117799",
+     "title": "Wikidata Q13117799"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.49,
+     19.042472222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13118310",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13118310",
+    "title": {
+     "en": "Nimgiri-Hanumantgad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13118310",
+     "title": "Wikidata Q13118310"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.773003,
+     19.294956
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13118637",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13118637",
+    "title": {
+     "en": "Pandavgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13118637",
+     "title": "Wikidata Q13118637"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.8614032,
+     17.9983984
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13118841",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13118841",
+    "title": {
+     "en": "Vikatgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13118841",
+     "title": "Wikidata Q13118841"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.279055555,
+     19.028694444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13119866",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13119866",
+    "title": {
+     "en": "Manikgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13119866",
+     "title": "Wikidata Q13119866"
+    },
+    "place": "fort",
+    "year": 1700,
+    "coords": [
+     73.193027777,
+     18.825916666
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13121299",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13121299",
+    "title": {
+     "en": "Vairatgad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13121299",
+     "title": "Wikidata Q13121299"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.9167563,
+     17.8779971
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q13121689",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q13121689",
+    "title": {
+     "en": "Santoshgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q13121689",
+     "title": "Wikidata Q13121689"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.321,
+     17.858
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q18615537",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q18615537",
+    "title": {
+     "en": "Paranda Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q18615537",
+     "title": "Wikidata Q18615537"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     75.453193988,
+     18.27012233
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19805572",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19805572",
+    "title": {
+     "en": "Kalyangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19805572",
+     "title": "Wikidata Q19805572"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.1264734,
+     17.7784416
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19806799",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19806799",
+    "title": {
+     "en": "Chavand",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19806799",
+     "title": "Wikidata Q19806799"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.748217,
+     19.236848
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19808720",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19808720",
+    "title": {
+     "en": "Padargad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19808720",
+     "title": "Wikidata Q19808720"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.52269444,
+     19.0525
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19810046",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19810046",
+    "title": {
+     "en": "Bhorgiri Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19810046",
+     "title": "Wikidata Q19810046"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.568444444,
+     19.049555555
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19810177",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19810177",
+    "title": {
+     "en": "Manaranjan Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19810177",
+     "title": "Wikidata Q19810177"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.3922401,
+     18.8316383
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19810929",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19810929",
+    "title": {
+     "en": "Malhargad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19810929",
+     "title": "Wikidata Q19810929"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.04888889,
+     18.41222222
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19811164",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19811164",
+    "title": {
+     "en": "Mahimangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19811164",
+     "title": "Wikidata Q19811164"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.462843,
+     17.7033939
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19813839",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19813839",
+    "title": {
+     "en": "Vardhangad Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19813839",
+     "title": "Wikidata Q19813839"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.1833913,
+     17.6819467
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q19895881",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q19895881",
+    "title": {
+     "en": "Rohida Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q19895881",
+     "title": "Wikidata Q19895881"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.8208,
+     18.1022
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q20639861",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q20639861",
+    "title": {
+     "en": "Ausa Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q20639861",
+     "title": "Wikidata Q20639861"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.49965,
+     18.2411
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24908269",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24908269",
+    "title": {
+     "en": "Naldurg Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24908269",
+     "title": "Wikidata Q24908269"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     76.3,
+     17.82
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24951772",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24951772",
+    "title": {
+     "en": "Chandan Fort",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24951772",
+     "title": "Wikidata Q24951772"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     74.04480556,
+     17.84741667
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q24951841",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q24951841",
+    "title": {
+     "en": "Hadsar",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q24951841",
+     "title": "Wikidata Q24951841"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.802583,
+     19.270306
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q28173434",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q28173434",
+    "title": {
+     "en": "Mohangad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q28173434",
+     "title": "Wikidata Q28173434"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.620777777,
+     18.077527777
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q38251004",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q38251004",
+    "title": {
+     "en": "Gorakhgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q38251004",
+     "title": "Wikidata Q38251004"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.54077778,
+     19.19219444
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "Q38251281",
+   "payload": {
+    "entity": "place",
+    "scope": "india",
+    "qid": "Q38251281",
+    "title": {
+     "en": "Makrandgad",
+     "kn": null
+    },
+    "source": {
+     "url": "https://www.wikidata.org/wiki/Q38251281",
+     "title": "Wikidata Q38251281"
+    },
+    "place": "fort",
+    "year": null,
+    "coords": [
+     73.60338889,
+     17.84933333
+    ],
+    "cluster": "places:fort",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "CC0",
+      "use": "Facts may be used as data."
+     }
+    }
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "key": "Q5102308",
+   "title": "Chitradurga Fort",
+   "reasons": [
+    "Same name as places:place-chitradurga-fort."
+   ]
+  },
+  {
+   "key": "Q6418498",
+   "title": "Kittur Fort",
+   "reasons": [
+    "Same name as source:src-karnataka-tourism-kittur-fort."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2149 @@
+{
+ "agent": "scout-archive",
+ "date": "2026-12-14",
+ "summary": "80 new Internet Archive items in the last 8 days. Kept 79; 1 rejected by the checks; 0 already seen.",
+ "items": [
+  {
+   "kind": "candidate",
+   "key": "mkj.daughteroffireot0000suka",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Daughter Of Fire And Other Poems"
+    },
+    "source": {
+     "url": "https://archive.org/details/mkj.daughteroffireot0000suka",
+     "title": "Internet Archive mkj.daughteroffireot0000suka"
+    },
+    "creator": "Sukanya Maruthi",
+    "year": 2010,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.0954.ann.3140",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Watson Museum Of Antiquities"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.0954.ann.3140",
+     "title": "Internet Archive mpl.069.0954.ann.3140"
+    },
+    "creator": "Rajkot",
+    "year": 1922,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.630.154.ind.5269",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Archaeology In India"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.630.154.ind.5269",
+     "title": "Internet Archive mpl.630.154.ind.5269"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.4914604814.awa.8023",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Marathi Kannada Relationship"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.4914604814.awa.8023",
+     "title": "Internet Archive mpl.4914604814.awa.8023"
+    },
+    "creator": "Dr. Pandit Awalikar",
+    "year": 1981,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.691.2.gar.8978",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Deterioration Of Stone And Building MAterials By Algae And Lichens"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.691.2.gar.8978",
+     "title": "Internet Archive mpl.691.2.gar.8978"
+    },
+    "creator": "O. P. Agarwal",
+    "year": 1988,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.srisathyasaiseva0000srin",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sri Sathya Sai Seva Samachar : Volu 2 : No 13"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.srisathyasaiseva0000srin",
+     "title": "Internet Archive ang.srisathyasaiseva0000srin"
+    },
+    "creator": "Sri N. Subbu Krishna",
+    "year": 1978,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.mahasankalpa0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Mahasankalpa"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.mahasankalpa0000unse",
+     "title": "Internet Archive ang.mahasankalpa0000unse"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "sanchaya.vayu0000tbha",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Vayu"
+    },
+    "source": {
+     "url": "https://archive.org/details/sanchaya.vayu0000tbha",
+     "title": "Internet Archive sanchaya.vayu0000tbha"
+    },
+    "creator": "T. Bhagyalakshmi",
+    "year": 1973,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "tob.timesofbanashank0000unse_v.ii.n9",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Times Of Banashankari Sep 16-22, 2001 Vol II No 9"
+    },
+    "source": {
+     "url": "https://archive.org/details/tob.timesofbanashank0000unse_v.ii.n9",
+     "title": "Internet Archive tob.timesofbanashank0000unse_v.ii.n9"
+    },
+    "creator": null,
+    "year": 2001,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.pre.1.79",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Cleaning And Waterproof Coating Of Masonry Buildings"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.pre.1.79",
+     "title": "Internet Archive mpl.069.53.pre.1.79"
+    },
+    "creator": "Robert C . Mack",
+    "year": 1979,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mkj.profbsukanyasuka0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Prof. B. Sukanya (Sukanya Maruthi)"
+    },
+    "source": {
+     "url": "https://archive.org/details/mkj.profbsukanyasuka0000unse",
+     "title": "Internet Archive mkj.profbsukanyasuka0000unse"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.091.hoe.2.7889",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Bower Manuscript Part II"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.091.hoe.2.7889",
+     "title": "Internet Archive mpl.091.hoe.2.7889"
+    },
+    "creator": "A F. Rudolf Hoernle",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.491.44.cam.8544",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Specimens Of Languages Of India"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.491.44.cam.8544",
+     "title": "Internet Archive mpl.491.44.cam.8544"
+    },
+    "creator": "G. Campbell",
+    "year": 1986,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.091.hoe.1.7888",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Bower Manuscript Vol 1"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.091.hoe.1.7888",
+     "title": "Internet Archive mpl.091.hoe.1.7888"
+    },
+    "creator": "A. F. Budolf Hoernle",
+    "year": 1912,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75493.epi.1051",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Epigraphia Zeylanica Being Lithic And Other Inscriptions Of Ceylon"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75493.epi.1051",
+     "title": "Internet Archive mpl.411.75493.epi.1051"
+    },
+    "creator": "Don Martino De Zilva Wickremasinghe",
+    "year": 1923,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.630.95487.rep.2945",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Report On The Progress Of Agriculture In Mysore"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.630.95487.rep.2945",
+     "title": "Internet Archive mpl.630.95487.rep.2945"
+    },
+    "creator": null,
+    "year": 1926,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.091.hoe.3.7890",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Bower Manuscript Vol 3"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.091.hoe.3.7890",
+     "title": "Internet Archive mpl.091.hoe.3.7890"
+    },
+    "creator": "A. F. Budolf Hoernle",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.509.ric.4897",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Science And History"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.509.ric.4897",
+     "title": "Internet Archive mpl.509.ric.4897"
+    },
+    "creator": "Arthur Goddard",
+    "year": 1962,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.091.kay.1105",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Bakhshali Manuscript Parts 1&2"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.091.kay.1105",
+     "title": "Internet Archive mpl.091.kay.1105"
+    },
+    "creator": "G. R. Kaye",
+    "year": 1927,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.754.sri.5124",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Edicts Of Asoka (Priyadarsin)"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.754.sri.5124",
+     "title": "Internet Archive mpl.411.754.sri.5124"
+    },
+    "creator": "G . Srinivasa Murti",
+    "year": 1951,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.754.hir.175",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Descriptive Lists Of Inscriptions In The C . P . And Berar"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.754.hir.175",
+     "title": "Internet Archive mpl.411.754.hir.175"
+    },
+    "creator": "Rai Bahadur Hira Lal",
+    "year": 1916,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.494.nar.9750",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "An Introduction To Dravidian Philology"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.494.nar.9750",
+     "title": "Internet Archive mpl.494.nar.9750"
+    },
+    "creator": "C. Narayana Rao",
+    "year": 1984,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.494.8145.ked.6537",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Foreign Loan Words In Kannada"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.494.8145.ked.6537",
+     "title": "Internet Archive mpl.494.8145.ked.6537"
+    },
+    "creator": "A. Shanker Kedilaya",
+    "year": 1970,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "rbanms.rbanmsfamilymemo0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "RBANMS Family Memoir"
+    },
+    "source": {
+     "url": "https://archive.org/details/rbanms.rbanmsfamilymemo0000unse",
+     "title": "Internet Archive rbanms.rbanmsfamilymemo0000unse"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "kuh.mphil.163.vis.129800",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ಚರಿತ್ರೆ ಲೇಖನಶಾಸ್ತ್ರ: ತುಮಕೂರು ಪ್ರದೇಶದ ಅಧ್ಯಯನ"
+    },
+    "source": {
+     "url": "https://archive.org/details/kuh.mphil.163.vis.129800",
+     "title": "Internet Archive kuh.mphil.163.vis.129800"
+    },
+    "creator": "ವಿಶ್ವನಾಥ ಕೆ ಎಸ್",
+    "year": 2007,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p161",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 161"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p161",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p161"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p022",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 22"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p022",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p022"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p023",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 23"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p023",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p023"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p025",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 25"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p025",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p025"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p019",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 19"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p019",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p019"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p024",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 24"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p024",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p024"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p021",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 21"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p021",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p021"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p016",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 16"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p016",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p016"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p011",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 11"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p011",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p011"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p020",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 20"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p020",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p020"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p018",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 18"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p018",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p018"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p014",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 14"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p014",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p014"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p012",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 12"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p012",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p012"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p017",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 17"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p017",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p017"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p013",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 13"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p013",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p013"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p010",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 10"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p010",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p010"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p015",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 15"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p015",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p015"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p004",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 4"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p004",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p004"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-pro-munna-ta-halavaru-pra-pramankha-p002",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ಪ್ರೊ ಮುನ್ನ ತ ಹಲವರು\" ಪ್ರ ಪ್ರಮಂಖ"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-pro-munna-ta-halavaru-pra-pramankha-p002",
+     "title": "Internet Archive hvvs.-pro-munna-ta-halavaru-pra-pramankha-p002"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-1-7212-ma-3-ka-p001",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "೧ 7212 ಮ | 3) ಕ"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-1-7212-ma-3-ka-p001",
+     "title": "Internet Archive hvvs.-1-7212-ma-3-ka-p001"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p005",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 5"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p005",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p005"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p009",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 9"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p009",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p009"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p008",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 8"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p008",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p008"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p003",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 3"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p003",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p003"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p006",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 6"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p006",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p006"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-rangabhumi-sutta-mutta-p007",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Rangabhumi Sutta Mutta · page 7"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-rangabhumi-sutta-mutta-p007",
+     "title": "Internet Archive hvvs.-hvvs-rangabhumi-sutta-mutta-p007"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp146-147",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 146–147"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp146-147",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp146-147"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp152-153",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 152–153"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp152-153",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp152-153"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp148-149",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 148–149"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp148-149",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp148-149"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp154-155",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 154–155"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp154-155",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp154-155"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp150-151",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 150–151"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp150-151",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp150-151"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp140-141",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 140–141"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp140-141",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp140-141"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp136-137",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 136–137"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp136-137",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp136-137"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp132-133",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 132–133"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp132-133",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp132-133"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp142-143",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 142–143"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp142-143",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp142-143"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp144-145",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 144–145"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp144-145",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp144-145"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp138-139",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 138–139"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp138-139",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp138-139"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp134-135",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 134–135"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp134-135",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp134-135"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp130-131",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 130–131"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp130-131",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp130-131"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp124-125",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 124–125"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp124-125",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp124-125"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp128-129",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 128–129"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp128-129",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp128-129"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p159",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 159"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p159",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p159"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-pp126-127",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · pages 126–127"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-pp126-127",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-pp126-127"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p156",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 156"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p156",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p156"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p158",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 158"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p158",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p158"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p164",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 164"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p164",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p164"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p168",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 168"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p168",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p168"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p167",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 167"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p167",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p167"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p166",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 166"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p166",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p166"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p162",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 162"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p162",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p162"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p165",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 165"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p165",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p165"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p163",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 163"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p163",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p163"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p177",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 177"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p177",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p177"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "hvvs.-hvvs-natakada-photos-p172",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hvvs Natakada Photos · page 172"
+    },
+    "source": {
+     "url": "https://archive.org/details/hvvs.-hvvs-natakada-photos-p172",
+     "title": "Internet Archive hvvs.-hvvs-natakada-photos-p172"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "key": "mpl.411.754.sir.4015",
+   "title": "Inscriptions Of Asoka",
+   "reasons": [
+    "Same name as source:src-ia-epigraphy-in-ernet-dli-2015-53393."
+   ]
+  }
+ ]
+}
