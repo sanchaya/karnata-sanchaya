@@ -1,0 +1,2151 @@
+{
+ "agent": "scout-archive",
+ "date": "2026-12-21",
+ "summary": "80 new Internet Archive items in the last 8 days. Kept 79; 1 rejected by the checks; 0 already seen.",
+ "items": [
+  {
+   "kind": "candidate",
+   "key": "ang.tilijala0000kyat",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Tilijala"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.tilijala0000kyat",
+     "title": "Internet Archive ang.tilijala0000kyat"
+    },
+    "creator": "Kyatanahalli Ramanna",
+    "year": 1967,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "bhs.bhsridharara-jivavani",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "ಬಿ. ಎಚ್. ಶ್ರೀಧರರ ಜೀವವಾಣಿ"
+    },
+    "source": {
+     "url": "https://archive.org/details/bhs.bhsridharara-jivavani",
+     "title": "Internet Archive bhs.bhsridharara-jivavani"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "bhs.bhshridhara-s-afterglow",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "B H Shridhara's Afterglow"
+    },
+    "source": {
+     "url": "https://archive.org/details/bhs.bhshridhara-s-afterglow",
+     "title": "Internet Archive bhs.bhshridhara-s-afterglow"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.7548.ann.3578",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "South Indian Epigraphy For The Year Ending 31st March 1939"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.7548.ann.3578",
+     "title": "Internet Archive mpl.411.7548.ann.3578"
+    },
+    "creator": null,
+    "year": 1952,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.686.20954.kes-2.882.3",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "History Of Printing And Publishing In India Vol II"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.686.20954.kes-2.882.3",
+     "title": "Internet Archive mpl.686.20954.kes-2.882.3"
+    },
+    "creator": "B.S Kesavan",
+    "year": 1988,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.754.cor.7.8973",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Inscriptions Of The Paramarss, Chandellas, Kachapaghatas And Two Minor Dynasties"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.754.cor.7.8973",
+     "title": "Internet Archive mpl.411.754.cor.7.8973"
+    },
+    "creator": "Harihar Vitthal Trivedi",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75414.cor.5354",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Corpus Of Bengal Inscriptions"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75414.cor.5354",
+     "title": "Internet Archive mpl.411.75414.cor.5354"
+    },
+    "creator": "Ramaranjan Mukherji",
+    "year": 1967,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.srigodadevikarun0000ayan",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sri Godadevi Karunisi Rachisida Thiruppavai"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.srigodadevikarun0000ayan",
+     "title": "Internet Archive ang.srigodadevikarun0000ayan"
+    },
+    "creator": "Ayangar N. Srinivasayangar",
+    "year": 1946,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.7548.ann.2219",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Annual Report On South Indian Epigraphy March 1934"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.7548.ann.2219",
+     "title": "Internet Archive mpl.411.7548.ann.2219"
+    },
+    "creator": null,
+    "year": 1937,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75493.epi.3724",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Epigraphia Zeylanica Vol V Part 2"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75493.epi.3724",
+     "title": "Internet Archive mpl.411.75493.epi.3724"
+    },
+    "creator": "S . Paranavitana",
+    "year": 1963,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.har.64",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Principles Of Archaeological Stratigraphy"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.har.64",
+     "title": "Internet Archive mpl.069.53.har.64"
+    },
+    "creator": "Edward C . Harris",
+    "year": 1979,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.deepavalimattuit0000srim",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Deepavali Mattu Itara Kathegalu"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.deepavalimattuit0000srim",
+     "title": "Internet Archive ang.deepavalimattuit0000srim"
+    },
+    "creator": "Srimati Jayalakshmi R. Srinivasan",
+    "year": 1944,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.423.94814.zie7767",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Ziegler 'S English - Kannada Dictionary"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.423.94814.zie7767",
+     "title": "Internet Archive mpl.423.94814.zie7767"
+    },
+    "creator": "BY Chr Watsa",
+    "year": 1983,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.mrutyusimhasana0000tara",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Mrutyusimhasana"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.mrutyusimhasana0000tara",
+     "title": "Internet Archive ang.mrutyusimhasana0000tara"
+    },
+    "creator": "Ta. Ra. Su",
+    "year": 1964,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.kathasowrabha0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Katha Sowrabha"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.kathasowrabha0000unse",
+     "title": "Internet Archive ang.kathasowrabha0000unse"
+    },
+    "creator": null,
+    "year": 1983,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.doramattuitaraka0000govi",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Dora Mattu Itara Kategalu"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.doramattuitaraka0000govi",
+     "title": "Internet Archive ang.doramattuitaraka0000govi"
+    },
+    "creator": "Govinda Venkatesha",
+    "year": 1950,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.kudiyarananda0000csse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kudiyara Nanda"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.kudiyarananda0000csse",
+     "title": "Internet Archive ang.kudiyarananda0000csse"
+    },
+    "creator": "C. S. Setubayi",
+    "year": 1960,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487016.epi.13.1396",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Epigraphia Carnatica Vol XIII Part I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487016.epi.13.1396",
+     "title": "Internet Archive mpl.411.75487016.epi.13.1396"
+    },
+    "creator": "Dr .M. H. Krishna",
+    "year": 1934,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "flag",
+     "reasons": [],
+     "flags": [
+      "Possible duplicate of source:src-ia-epigraphy-epigraphiacarnaticavol4part2-511-a."
+     ],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.kadu0000srik",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kadu"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.kadu0000srik",
+     "title": "Internet Archive ang.kadu0000srik"
+    },
+    "creator": "Srikrishna Alanahally",
+    "year": 1971,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.754.gok.5355",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Indian Numerals"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.754.gok.5355",
+     "title": "Internet Archive mpl.411.754.gok.5355"
+    },
+    "creator": "Shobhana Laxman Gokhale",
+    "year": 1966,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.05.5482.bul.6185",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Bulletin - Catalogue of Vijayanagar Coins in the Madras Government Museum"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.05.5482.bul.6185",
+     "title": "Internet Archive mpl.069.05.5482.bul.6185"
+    },
+    "creator": "N. Sankara Narayana",
+    "year": 1977,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.alambagiridarsha0000sven",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Alambagiri Darshana"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.alambagiridarsha0000sven",
+     "title": "Internet Archive ang.alambagiridarsha0000sven"
+    },
+    "creator": "S. Venkateshappa",
+    "year": 1991,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.kannadasvapnavas0000sana",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kannada Svapnavasavadatta"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.kannadasvapnavas0000sana",
+     "title": "Internet Archive ang.kannadasvapnavas0000sana"
+    },
+    "creator": "S. Anantha Narayana",
+    "year": 1969,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.701.coo.1411",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Technical Studies Vol III"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.701.coo.1411",
+     "title": "Internet Archive mpl.701.coo.1411"
+    },
+    "creator": "Ananda K Coomaraswamy",
+    "year": 1934,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.manjeshwaradamgo0000gpra",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Manjeshwarada M. Govinda Pai Avara Kelavu Patragalu"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.manjeshwaradamgo0000gpra",
+     "title": "Internet Archive ang.manjeshwaradamgo0000gpra"
+    },
+    "creator": "G. P. Rajaratnam",
+    "year": 1971,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.annualreportofth0000unse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Annual Report ofthe National Archives of India - 1961"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.annualreportofth0000unse",
+     "title": "Internet Archive mpl.annualreportofth0000unse"
+    },
+    "creator": null,
+    "year": 1962,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.sas.1.8205",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Early inscriptions Vol I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.sas.1.8205",
+     "title": "Internet Archive mpl.411.75487.sas.1.8205"
+    },
+    "creator": "Ed. Sadhu Subrahmanya Sastri",
+    "year": 1984,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.7598.cas.7265",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Indonesian Palaeography"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.7598.cas.7265",
+     "title": "Internet Archive mpl.411.7598.cas.7265"
+    },
+    "creator": "J . G . De Casparis",
+    "year": 1975,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.phaniyamma0000mkin",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Phaniyamma"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.phaniyamma0000mkin",
+     "title": "Internet Archive ang.phaniyamma0000mkin"
+    },
+    "creator": "M. K. Indira",
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.pre.11.88",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Rehabilitating Historic Storefronts"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.pre.11.88",
+     "title": "Internet Archive mpl.069.53.pre.11.88"
+    },
+    "creator": "H . Ward Jandl",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.sriishopanishad0000acbh",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sri Ishopanishad"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.sriishopanishad0000acbh",
+     "title": "Internet Archive ang.sriishopanishad0000acbh"
+    },
+    "creator": "A. C. Bhaktivedanta Swami Prabhupada",
+    "year": 1984,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.k730.95487.sun.112962",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Karnataka Samskruthi Parampare Malike Kale"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.k730.95487.sun.112962",
+     "title": "Internet Archive mpl.k730.95487.sun.112962"
+    },
+    "creator": "A Sundara",
+    "year": 1986,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.davidcopperfield0000anpa",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "David Copperfield"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.davidcopperfield0000anpa",
+     "title": "Internet Archive ang.davidcopperfield0000anpa"
+    },
+    "creator": "A. N. Parasuram",
+    "year": 1967,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.patp.4.12319",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Inscriptions Of Raichur District Vol. IV"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.patp.4.12319",
+     "title": "Internet Archive mpl.411.75487.patp.4.12319"
+    },
+    "creator": "Channabasappa S..Patil.",
+    "year": 1998,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.kadadidaneeru0000chan",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kadadida Neeru"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.kadadidaneeru0000chan",
+     "title": "Internet Archive ang.kadadidaneeru0000chan"
+    },
+    "creator": "Chandrakant Kusnur",
+    "year": 1988,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.pan.2.6665",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Karnatak Inscriptions Vol II"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.pan.2.6665",
+     "title": "Internet Archive mpl.411.75487.pan.2.6665"
+    },
+    "creator": "Vidyaratna R. S. Panchamukhi",
+    "year": 1952,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.patanjalayogadar0000hari",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Patanjalayogadarshana"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.patanjalayogadar0000hari",
+     "title": "Internet Archive ang.patanjalayogadar0000hari"
+    },
+    "creator": "Harikrishnadas Goyandaka",
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.704.909548.mar.3698",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Iconography Of Southern India"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.704.909548.mar.3698",
+     "title": "Internet Archive mpl.704.909548.mar.3698"
+    },
+    "creator": "A C Martin",
+    "year": 1937,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.beladingalaratri0000raje",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Beladingala Ratri"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.beladingalaratri0000raje",
+     "title": "Internet Archive ang.beladingalaratri0000raje"
+    },
+    "creator": "Rajeshwari Narasimhamurthy",
+    "year": 1957,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.025.3412.8914.bji-3.8685",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A Discriptive Catalogue of Sanskrit and Prakrit Manuscripts of B. J. Institute Museum - Part III"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.025.3412.8914.bji-3.8685",
+     "title": "Internet Archive mpl.025.3412.8914.bji-3.8685"
+    },
+    "creator": "Prof. Bharati Kirtikumar Shelat, Smt. Vibhuti Vikram Bhatt",
+    "year": 1986,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.091.hoe.1.8632",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Bower Manuscript Vol 2"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.091.hoe.1.8632",
+     "title": "Internet Archive mpl.091.hoe.1.8632"
+    },
+    "creator": "A . F . Rudolf Hoernle",
+    "year": 1987,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.honninahambala0000msra",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Honnina Hambala"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.honninahambala0000msra",
+     "title": "Internet Archive ang.honninahambala0000msra"
+    },
+    "creator": "M. S. Ramaswami Iyengar",
+    "year": 1953,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.666.10954.dik.5749",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "History Of Indian Glass"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.666.10954.dik.5749",
+     "title": "Internet Archive mpl.666.10954.dik.5749"
+    },
+    "creator": "Dr M .G. Dikshit",
+    "year": 1969,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.shankaraguruvila0000veda",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Shankara Guru Vilasa"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.shankaraguruvila0000veda",
+     "title": "Internet Archive ang.shankaraguruvila0000veda"
+    },
+    "creator": "Vedanta Shivaramashastri",
+    "year": 1986,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.7591.dur.3.2927",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Epigraghia Birmanica Vol III Part I & Part II"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.7591.dur.3.2927",
+     "title": "Internet Archive mpl.411.7591.dur.3.2927"
+    },
+    "creator": "Chas . Duroiselle",
+    "year": 1923,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.091.hoe.1.8631",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Bower Manuscript Vol 2"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.091.hoe.1.8631",
+     "title": "Internet Archive mpl.091.hoe.1.8631"
+    },
+    "creator": "A . F . Rudolf Hoernle",
+    "year": 1987,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.sattavanasantapa0000kail",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sattavana Santapa Athava Trishanku Naraka"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.sattavanasantapa0000kail",
+     "title": "Internet Archive ang.sattavanasantapa0000kail"
+    },
+    "creator": "Kailasam",
+    "year": 1943,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.geetagovinda0000cbse",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Geetagovinda"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.geetagovinda0000cbse",
+     "title": "Internet Archive ang.geetagovinda0000cbse"
+    },
+    "creator": "C. B. Seetaram",
+    "year": 1961,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.srisrichaitanyac0000prab_k5",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Srisrichaitanya-Charitavali Khand : 5"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.srisrichaitanyac0000prab_k5",
+     "title": "Internet Archive ang.srisrichaitanyac0000prab_k5"
+    },
+    "creator": "Prabhudat Bhrahmachari",
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.srishankarachand0000lnsh",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sri Shankara Chandramoulishwara Sringeri"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.srishankarachand0000lnsh",
+     "title": "Internet Archive ang.srishankarachand0000lnsh"
+    },
+    "creator": "L. N. Shastri",
+    "year": 1982,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.954.87.gop.1.8383",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Vijayanagar Inscriptions Vol . I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.954.87.gop.1.8383",
+     "title": "Internet Archive mpl.954.87.gop.1.8383"
+    },
+    "creator": "B . R . Gop[al",
+    "year": 1985,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.gop.1.8157",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Corpus Of Kadamba Inscriptions Vol I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.gop.1.8157",
+     "title": "Internet Archive mpl.411.75487.gop.1.8157"
+    },
+    "creator": "Dr .B . R . Gopal",
+    "year": 1985,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75482.kar.1.8469",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A Concordance Of The Names In The Cola Inscriptions Vol I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75482.kar.1.8469",
+     "title": "Internet Archive mpl.411.75482.kar.1.8469"
+    },
+    "creator": "Noboru Karashima",
+    "year": 1978,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.599.9.bro.2.4156",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Prehistoric Man In Denmark Vol II"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.599.9.bro.2.4156",
+     "title": "Internet Archive mpl.599.9.bro.2.4156"
+    },
+    "creator": "Kurt Broste",
+    "year": 1956,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75482.kar.38471",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "A Concordance Of The Names In The Cola Inscriptions Vol III"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75482.kar.38471",
+     "title": "Internet Archive mpl.411.75482.kar.38471"
+    },
+    "creator": "Noboru Karashima",
+    "year": 1978,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.ann.4.6664",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Karnatak Inscriptions Vol IV"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.ann.4.6664",
+     "title": "Internet Archive mpl.411.75487.ann.4.6664"
+    },
+    "creator": "A . M . Annigeri",
+    "year": 1961,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.599.9.bro.1.4155",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Prehistoric Man In Denmark Vol I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.599.9.bro.1.4155",
+     "title": "Internet Archive mpl.599.9.bro.1.4155"
+    },
+    "creator": "Kurt Broste",
+    "year": 1956,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.kamarahasya0000srik",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kama Rahasya"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.kamarahasya0000srik",
+     "title": "Internet Archive ang.kamarahasya0000srik"
+    },
+    "creator": "Sri Kalamadani Gururayaru",
+    "year": 1965,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.701.hel.5255",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Essays On The Verbal And Visual Arts"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.701.hel.5255",
+     "title": "Internet Archive mpl.701.hel.5255"
+    },
+    "creator": "June Helm",
+    "year": 1967,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.kathasankalana0000drbn",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Kathasankalana"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.kathasankalana0000drbn",
+     "title": "Internet Archive ang.kathasankalana0000drbn"
+    },
+    "creator": "Dr. B. N. Chandrayya",
+    "year": 1986,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.bharatadharmabha0000nshe_p2",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Bharatadharma Bhaga-2"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.bharatadharmabha0000nshe_p2",
+     "title": "Internet Archive ang.bharatadharmabha0000nshe_p2"
+    },
+    "creator": "N. Sheshadri Sharma",
+    "year": 1929,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.sanjeevanisavitr0000srir",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Sanjeevani-Savitri"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.sanjeevanisavitr0000srir",
+     "title": "Internet Archive ang.sanjeevanisavitr0000srir"
+    },
+    "creator": "Sri Ranga",
+    "year": 1968,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.091.hoe.3.8633",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Bower manuscript Vol 3"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.091.hoe.3.8633",
+     "title": "Internet Archive mpl.091.hoe.3.8633"
+    },
+    "creator": "A. F. Rudolf Hoernle.",
+    "year": 1987,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.anandamayjeevan0000drra",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Anandamay Jeevan"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.anandamayjeevan0000drra",
+     "title": "Internet Archive ang.anandamayjeevan0000drra"
+    },
+    "creator": "Dr. Ramcharan Mahendra",
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.phoenix0000srik",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Phoenix"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.phoenix0000srik",
+     "title": "Internet Archive ang.phoenix0000srik"
+    },
+    "creator": "Srikrishna Alanahalli",
+    "year": 1974,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.anugraha0000anak",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Anugraha"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.anugraha0000anak",
+     "title": "Internet Archive ang.anugraha0000anak"
+    },
+    "creator": "A. Na. Kru",
+    "year": 1957,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.gop.5253",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Summaries Of Inscriptions (1943 -44 To 1949 - 50)"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.gop.5253",
+     "title": "Internet Archive mpl.411.75487.gop.5253"
+    },
+    "creator": "Dr . P . B . Desai",
+    "year": 1966,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.ric.3224",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Coorg Inscriptions"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.ric.3224",
+     "title": "Internet Archive mpl.411.75487.ric.3224"
+    },
+    "creator": "Lewis Rice",
+    "year": 1886,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.754.epi.3.2924",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The first Prasasti of Baijnath"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.754.epi.3.2924",
+     "title": "Internet Archive mpl.411.754.epi.3.2924"
+    },
+    "creator": null,
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75484.ven.6355",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Perur Inscriptions"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75484.ven.6355",
+     "title": "Internet Archive mpl.411.75484.ven.6355"
+    },
+    "creator": "Dr . N . Venkataramanayya",
+    "year": 1973,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.411.75487.pan.3.3779",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Karnatak Inscriptions Vol III Part I"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.411.75487.pan.3.3779",
+     "title": "Internet Archive mpl.411.75487.pan.3.3779"
+    },
+    "creator": "Vidyaratna R . S . PANCHAMUKHI",
+    "year": 1953,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.srisrichaitanyac0000prab_k4",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Srisrichaitanya-Charitavali Khand : 4"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.srisrichaitanyac0000prab_k4",
+     "title": "Internet Archive ang.srisrichaitanyac0000prab_k4"
+    },
+    "creator": "Prabhudat Bhrahmachari",
+    "year": null,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.pre.4.82",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Roofing For Historic Buildings"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.pre.4.82",
+     "title": "Internet Archive mpl.069.53.pre.4.82"
+    },
+    "creator": "Sarah M . Sweeter",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.pre.6.83",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Dangers Of Abrasive Cleaning To Historic Buildings"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.pre.6.83",
+     "title": "Internet Archive mpl.069.53.pre.6.83"
+    },
+    "creator": "Anne E . Grimmer",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.pre.7.84",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "The Preservation Of Historic Glazed Architectural Terra - Cotta"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.pre.7.84",
+     "title": "Internet Archive mpl.069.53.pre.7.84"
+    },
+    "creator": "De Teel Patterson Tiller",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.shivasharanaraka0000mjee",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Shivasharanara Kathegalu"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.shivasharanaraka0000mjee",
+     "title": "Internet Archive ang.shivasharanaraka0000mjee"
+    },
+    "creator": "M. Jeevan",
+    "year": 1958,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.pre.3.81",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Conserving Energy In Historic Buildings"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.pre.3.81",
+     "title": "Internet Archive mpl.069.53.pre.3.81"
+    },
+    "creator": "Baird M . Smith",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "mpl.069.53.pre.2.80",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Repointing Mortar Joints In Historic Brick Buildings"
+    },
+    "source": {
+     "url": "https://archive.org/details/mpl.069.53.pre.2.80",
+     "title": "Internet Archive mpl.069.53.pre.2.80"
+    },
+    "creator": "Robert C. Mack",
+    "year": null,
+    "cluster": "archive:karnatakaarchaeology",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  },
+  {
+   "kind": "candidate",
+   "key": "ang.hadedavaru0000duni",
+   "payload": {
+    "entity": "archive-item",
+    "title": {
+     "en": "Hadedavaru"
+    },
+    "source": {
+     "url": "https://archive.org/details/ang.hadedavaru0000duni",
+     "title": "Internet Archive ang.hadedavaru0000duni"
+    },
+    "creator": "Du. Nim. Belagali",
+    "year": 1972,
+    "cluster": "archive:servantsofknowledge",
+    "checks": {
+     "decision": "pass",
+     "reasons": [],
+     "flags": [],
+     "licence": {
+      "status": "ok",
+      "licence": "Each item's own rights",
+      "use": "Pointer only: identifier, title, year; no text copied."
+     }
+    }
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "key": "ang.banavasi0000kula",
+   "title": "Banavasi",
+   "reasons": [
+    "Same name as places:place-banavasi."
+   ]
+  }
+ ]
+}
