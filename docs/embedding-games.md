@@ -19,9 +19,9 @@ Use a height of about 720 px (taller for the crossword and worksheet). Progress 
 
 ## Which host to embed from
 
-- **Live site (karnata.sanchaya.net):** the server answers `/?embed=1` with `frame-ancestors *` and no `X-Frame-Options`; every other page is still unframeable (`DENY` / `frame-ancestors 'none'`). To limit which portals may frame it, set `EMBED_ANCESTORS` in the server environment to a space-separated list, for example `EMBED_ANCESTORS="https://school.example https://*.example.org"`.
+- **Live site (karnata.sanchaya.net):** the server answers `/?embed=1` with `frame-ancestors *` and no `X-Frame-Options`; `/` on its own may be framed only by the Sanchaya project wall (`https://sanchaya.org` and its preview on `https://sanchaya.github.io`); every other page is still unframeable (`DENY` / `frame-ancestors 'none'`). To limit which portals may frame it, set `EMBED_ANCESTORS` in the server environment to a space-separated list, for example `EMBED_ANCESTORS="https://school.example https://*.example.org"`.
 - **Static edition (try-karnata.sanchaya.net, GitHub Pages):** sends no framing restriction, so it works with no change.
-- Cloudflare must not add its own `X-Frame-Options` to `/?embed=1`; if a portal reports "refused to connect", check Cloudflare response header rules first.
+- Cloudflare must not add its own `X-Frame-Options` to `/` or `/?embed=1`; if a portal reports "refused to connect", check Cloudflare response header rules first.
 
 ## Files
 
