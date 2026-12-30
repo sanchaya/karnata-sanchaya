@@ -26,8 +26,8 @@ const app=express()
 if(config.trustProxy)app.set('trust proxy',1)
 app.disable('x-powered-by')
 app.use((req,res,next)=>{res.set({'X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Referrer-Policy':'strict-origin-when-cross-origin','Permissions-Policy':'camera=(), microphone=(), geolocation=()','Content-Security-Policy':"default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://tile.openstreetmap.org https://api.gbif.org; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",'X-Robots-Tag':'noai, noimageai','X-Karnata-Origin':PUBLIC_DATA_ATTRIBUTION.canonicalUrl,'Cross-Origin-Resource-Policy':'same-site'});
-  // Games embedded on other portals: only "/?embed=1" may be framed (EMBED_ANCESTORS, space-separated origins; default any site). Everything else stays unframeable.
-  if(req.path==='/'&&req.query.embed==='1'){res.removeHeader('X-Frame-Options');res.set('Content-Security-Policy',res.get('Content-Security-Policy').replace("frame-ancestors 'none'",`frame-ancestors ${process.env.EMBED_ANCESTORS||'*'}`))}
+  // "/" opens inside the Sanchaya project wall; the games ("/?embed=1") open on any portal (EMBED_ANCESTORS, space-separated origins). Everything else stays unframeable.
+  if(req.path==='/'){const ancestors=req.query.embed==='1'?process.env.EMBED_ANCESTORS||'*':'https://sanchaya.org https://sanchaya.github.io';res.removeHeader('X-Frame-Options');res.set('Content-Security-Policy',res.get('Content-Security-Policy').replace("frame-ancestors 'none'",`frame-ancestors ${ancestors}`))}
   next()})
 app.use(express.json({limit:'12mb'}))
 

@@ -168,3 +168,17 @@ test('the signed-out session check answers 200 with no user instead of a 401', a
   assert.doesNotMatch(route, /requireUser/)
   assert.match(route, /if\(!req\.user\)return res\.json\(\{user:null\}\)/)
 })
+
+test('only the front page may be framed: by the Sanchaya wall, or by any portal for the games', async () => {
+  const source = await readFile(new URL('../server/app.js', import.meta.url), 'utf8')
+  const middleware = new Function('PUBLIC_DATA_ATTRIBUTION', 'process', `return ${source.match(/app\.use\((\(req,res,next\)=>\{res\.set\(\{'X-Content-Type-Options'[\s\S]*?next\(\)\})\)/)[1]}`)({ canonicalUrl: '' }, { env: {} })
+  const framing = (path, query = {}) => {
+    const headers = {}
+    const res = { set: (name, value) => Object.assign(headers, typeof name === 'string' ? { [name]: value } : name), get: name => headers[name], removeHeader: name => delete headers[name] }
+    middleware({ path, query }, res, () => {})
+    return [headers['X-Frame-Options'], headers['Content-Security-Policy'].match(/frame-ancestors ([^;]*)/)[1]]
+  }
+  assert.deepEqual(framing('/'), [undefined, 'https://sanchaya.org https://sanchaya.github.io'])
+  assert.deepEqual(framing('/', { embed: '1' }), [undefined, '*'])
+  assert.deepEqual(framing('/api/auth/me', { embed: '1' }), ['DENY', "'none'"])
+})
